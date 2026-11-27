@@ -1,8 +1,177 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-11-20",
-  "lastSuccessfulRefresh": "2026-11-20T12:03:45Z",
+  "currentEditionId": "2026-11-27",
+  "lastSuccessfulRefresh": "2026-11-27T12:59:21Z",
   "editions": [
+    {
+      "id": "2026-11-27",
+      "date": "2026-11-27",
+      "name": "Weekly briefing - 2026-11-27",
+      "origin": "collected",
+      "outcome": "quiet",
+      "refreshedAt": "2026-11-27T12:59:21Z",
+      "windowStart": "2026-11-20T12:59:19Z",
+      "windowEnd": "2026-11-27T12:59:19Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 1430,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 9,
+            "outsideWindow": 1421
+          },
+          "bytes": 870107,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 4,
+            "outsideWindow": 16
+          },
+          "bytes": 449873,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 10
+          },
+          "bytes": 137692,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 17,
+            "outsideWindow": 13
+          },
+          "bytes": 140493,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 921345,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2026-11-27T12:59:19Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 2893378,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2026-11-27T12:59:20Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 522948,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2026-11-27T12:59:20Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 7,
+            "outsideWindow": 13
+          },
+          "bytes": 875540,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2026-11-27T12:59:20Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 65269,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2026-11-27T12:59:20Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 70533,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2026-11-27T12:59:20Z",
+          "status": "ok",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "bytes": 892,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": []
+    },
     {
       "id": "2026-11-20",
       "date": "2026-11-20",
