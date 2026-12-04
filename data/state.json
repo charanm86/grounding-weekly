@@ -1,8 +1,202 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-11-27",
-  "lastSuccessfulRefresh": "2026-11-27T12:59:21Z",
+  "currentEditionId": "2026-12-04",
+  "lastSuccessfulRefresh": "2026-12-04T13:48:19Z",
   "editions": [
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "name": "Weekly briefing - 2026-12-04",
+      "origin": "collected",
+      "outcome": "stories",
+      "refreshedAt": "2026-12-04T13:48:19Z",
+      "windowStart": "2026-11-27T13:48:17Z",
+      "windowEnd": "2026-12-04T13:48:17Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "ok",
+          "entries": 1444,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 14,
+            "outsideWindow": 1430
+          },
+          "bytes": 879500,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 5,
+            "outsideWindow": 15
+          },
+          "bytes": 614380,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 2,
+            "outsideWindow": 7
+          },
+          "bytes": 162701,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 18,
+            "outsideWindow": 12
+          },
+          "bytes": 99948,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2026-12-04T13:48:17Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 923381,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 2893449,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 2,
+            "outsideWindow": 18
+          },
+          "bytes": 537860,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 11,
+            "outsideWindow": 9
+          },
+          "bytes": 978780,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 111297,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 31280,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2026-12-04T13:48:18Z",
+          "status": "ok",
+          "entries": 27,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10,
+            "notNewPreprint": 17
+          },
+          "bytes": 61722,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": [
+        {
+          "id": "0e366b5a07238819",
+          "sourceId": "brave",
+          "kind": "Publisher update",
+          "topic": "Evaluation",
+          "publishedAt": "2026-12-02T00:00:00Z",
+          "title": "Every search API is the best… when the answers are known—Benchmarks and their limitations",
+          "excerpt": "Every search API vendor says it tops the public benchmarks. We ran 12 of them on five providers and found why so many can claim first place: benchmark questions and answers have leaked onto the Web. On real-world...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "benchmarks",
+            "search api",
+            "search-specialist source context"
+          ],
+          "evidence": "Publisher-reported; not independently tested",
+          "url": "https://brave.com/blog/search-api-benchmarks",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. Product availability and benchmark comparisons are vendor-reported, not independent verification. Relevance uses the publisher's web-search specialization; agent use is not established by this excerpt."
+        }
+      ]
+    },
     {
       "id": "2026-11-27",
       "date": "2026-11-27",
