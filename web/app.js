@@ -19,10 +19,10 @@
 
   function route(hash, data) {
     const parts = hash.replace(/^#/u, "").split("/");
-    const view = ["edition", "archive", "sources"].includes(parts[0]) ? parts[0] : "edition";
+    const view = ["edition", "ai-news", "archive", "sources"].includes(parts[0]) ? parts[0] : "edition";
     const id = view === "edition" && parts[1] ? parts[1] : data.currentEditionId;
     const edition = data.editions.find(item => item.id === id);
-    return { view, edition: edition || data.editions.find(item => item.id === data.currentEditionId), missing: !edition };
+    return { view, edition: edition || data.editions.find(item => item.id === data.currentEditionId), missing: view === "edition" && !edition };
   }
 
   function coverage(edition) {
@@ -67,6 +67,15 @@
       matches([item.title, item.excerpt, item.topic, item.kind, sources.get(item.sourceId).name], query));
   }
 
+  function filterAiStories(aiNews, query, filter) {
+    return aiNews.items.filter(item => {
+      const impact = item.webIqImpact || {};
+      if (filter === "webiq" && !impact.flagged) return false;
+      if (filter !== "all" && filter !== "webiq" && item.sourceName !== filter) return false;
+      return matches([item.title, item.summary, item.eli5, item.sourceName, impact.badge, impact.whyItMatters], query);
+    });
+  }
+
   function validateData(data) {
     if (data.schemaVersion !== 2 || !Array.isArray(data.sources) || !Array.isArray(data.editions) || !data.site) throw new Error("Unsupported or incomplete briefing data.");
     const sources = new Map(data.sources.map(source => [source.id, source]));
@@ -87,6 +96,11 @@
       }
     }
     if (data.lastSuccessfulRefresh && !Number.isFinite(new Date(data.lastSuccessfulRefresh).getTime())) throw new Error("Invalid refresh timestamp.");
+    if (!data.aiNews || data.aiNews.schemaVersion !== 1 || !Array.isArray(data.aiNews.items) || !Array.isArray(data.aiNews.digests)) throw new Error("AI news data is missing or invalid.");
+    for (const item of data.aiNews.items) {
+      validateUrl(item.url);
+      if (!item.webIqImpact || typeof item.webIqImpact.flagged !== "boolean") throw new Error("AI story impact metadata is invalid.");
+    }
     return sources;
   }
 
@@ -137,8 +151,7 @@
         const article = byId("story-template").content.firstElementChild.cloneNode(true);
         const field = name => article.querySelector('[data-field="' + name + '"]');
         for (const key of ["kind", "topic", "title", "excerpt", "evidence", "caveat"]) field(key).textContent = item[key];
-        field("excerptLabel").textContent = item.excerptLabel === "Publisher excerpt"
-          ? "Publisher RSS/Atom excerpt" : item.excerptLabel;
+        field("excerptLabel").textContent = item.excerptLabel === "Publisher excerpt" ? "Publisher RSS/Atom excerpt" : item.excerptLabel;
         field("date").textContent = item.publishedAt ? formatDate(item.publishedAt) : "Publication date uncertain";
         const reason = item.topic === "Agent products" ? "First-party agent-product launch wording: " : "Matched web-intelligence signals: ";
         field("why").textContent = item.matchedTerms.length ? reason + item.matchedTerms.join(", ") + "." : "Manually selected seed; the original qualifications are preserved below.";
@@ -155,14 +168,53 @@
       }
     }
 
+    function renderAiNews() {
+      const aiNews = data.aiNews;
+      const items = filterAiStories(aiNews, state.query, state.filter);
+      const container = byId("ai-story-list");
+      container.replaceChildren();
+      byId("ai-news-count").textContent = `${items.length} of ${aiNews.items.length} items`;
+      const run = aiNews.lastRun || {};
+      byId("ai-news-description").textContent = `${run.successCount || 0}/${(run.coverage || []).length || 0} AI collectors succeeded in the latest run. ELI5 and Web IQ impact tags are generated for every item.`;
+      const digest = aiNews.digests[0];
+      const digestBox = byId("ai-digest");
+      digestBox.replaceChildren();
+      if (digest) {
+        digestBox.append(
+          element("h3", "", "Weekly digest"),
+          element("p", "", `${digest.summary} Window: ${formatDate(digest.windowStart)} to ${formatDate(digest.windowEnd)}.`)
+        );
+      }
+      for (const item of items) {
+        const article = byId("ai-story-template").content.firstElementChild.cloneNode(true);
+        const field = name => article.querySelector('[data-field="' + name + '"]');
+        field("sourceName").textContent = item.sourceName;
+        field("sourceKind").textContent = item.sourceKind;
+        field("publishedAt").textContent = formatDate(item.publishedAt);
+        field("title").textContent = item.title;
+        field("summary").textContent = item.summary;
+        field("eli5").textContent = item.eli5;
+        field("impactBadge").textContent = item.webIqImpact.badge;
+        field("impactWhy").textContent = item.webIqImpact.whyItMatters;
+        field("sourceLink").textContent = "Open source";
+        field("sourceLink").href = validateUrl(item.url);
+        field("transcriptStatus").textContent = item.transcript?.attempted
+          ? (item.transcript.available ? `Used (${item.transcript.language || "auto"})` : "Unavailable")
+          : "N/A";
+        container.append(article);
+      }
+      if (!items.length) {
+        showEmpty(container, "No matching AI items", "Try a broader search or clear the source filter.");
+      }
+    }
+
     function sourceStatus(source) {
       const health = latest.coverage.find(item => item.sourceId === source.id);
       if (!source.feed) return { label: "Reference only - not collected", detail: source.referenceReason, status: "reference" };
       if (!health) return { label: "Collector configured - no result recorded", detail: "This snapshot does not contain a collection result for this feed.", status: "pending" };
       if (health.status !== "ok") return { label: health.status === "blocked" ? "Blocked - not collected" : "Failed - not collected", detail: `${health.message} Checked ${formatTime(health.checkedAt)}.`, status: health.status };
       const rejected = Object.entries(health.rejected).map(([reason, count]) => `${reason}: ${count}`).join("; ");
-      return { label: "Collected public feed", status: "ok",
-        detail: `${health.entries} entries examined; ${health.eligible} new candidates; ${health.selected} added on this refresh. Checked ${formatTime(health.checkedAt)}.${rejected ? " Excluded: " + rejected + "." : ""}${health.robotsNote ? " " + health.robotsNote : ""}` };
+      return { label: "Collected public feed", status: "ok", detail: `${health.entries} entries examined; ${health.eligible} new candidates; ${health.selected} added on this refresh. Checked ${formatTime(health.checkedAt)}.${rejected ? " Excluded: " + rejected + "." : ""}${health.robotsNote ? " " + health.robotsNote : ""}` };
     }
 
     function renderSources() {
@@ -220,6 +272,7 @@
       byId("clear-search").hidden = !state.query;
       if (state.view === "sources") renderSources();
       else if (state.view === "archive") renderArchive();
+      else if (state.view === "ai-news") renderAiNews();
       else renderStories();
     }
 
@@ -244,14 +297,20 @@
         if (anchor.dataset.nav === state.view) anchor.setAttribute("aria-current", "page");
         else anchor.removeAttribute("aria-current");
       });
-      for (const view of ["edition", "archive", "sources"]) byId(view + "-view").hidden = state.view !== view;
+      for (const view of ["edition", "ai-news", "archive", "sources"]) byId(view + "-view").hidden = state.view !== view;
       const select = byId("filter");
       select.replaceChildren();
       const sourceView = state.view === "sources";
-      const all = element("option", "", sourceView ? "All source types" : "All topics");
+      const aiView = state.view === "ai-news";
+      const all = element("option", "", sourceView ? "All source types" : aiView ? "All AI sources" : "All topics");
       all.value = "all";
       select.append(all);
-      const values = sourceView ? data.sources.map(source => source.kind) : edition.items.map(item => item.topic);
+      if (aiView) {
+        const webIq = element("option", "", "Web IQ impact only");
+        webIq.value = "webiq";
+        select.append(webIq);
+      }
+      const values = sourceView ? data.sources.map(source => source.kind) : aiView ? data.aiNews.items.map(item => item.sourceName) : edition.items.map(item => item.topic);
       for (const value of [...new Set(values)].sort()) {
         const option = element("option", "", value);
         option.value = value;
@@ -259,31 +318,33 @@
       }
       select.hidden = state.view === "archive";
       byId("filter-label").hidden = select.hidden;
-      byId("filter-label").textContent = sourceView ? "Source type" : "Topic";
-      byId("search").placeholder = sourceView ? "Search publications, authors or collection status" : state.view === "archive" ? "Search editions, dates or story titles" : "Search stories, topics or publishers";
-      byId("stamp-label").textContent = sourceView ? "Latest collection" : state.view === "archive" ? "Saved history" : edition.id === data.currentEditionId ? "Latest edition" : "Archived edition";
-      byId("stamp-date").textContent = state.view === "archive" ? `${data.editions.length} editions` : formatDate(sourceView ? latest.date : edition.date);
-      byId("stamp-note").textContent = sourceView ? "Collectors and references are labeled separately." : state.view === "archive" ? "Original dates and qualifications preserved." : edition.origin === "curated" ? "Qualified seed; not an automatic refresh." : `${edition.items.length} items. No filler to meet a quota.`;
+      byId("filter-label").textContent = sourceView ? "Source type" : aiView ? "AI source" : "Topic";
+      byId("search").placeholder = sourceView ? "Search publications, authors or collection status" : state.view === "archive" ? "Search editions, dates or story titles" : aiView ? "Search AI headlines, ELI5 or impact rationale" : "Search stories, topics or publishers";
+      byId("stamp-label").textContent = sourceView ? "Latest collection" : state.view === "archive" ? "Saved history" : aiView ? "AI updates" : edition.id === data.currentEditionId ? "Latest edition" : "Archived edition";
+      const aiLatest = data.aiNews.lastUpdated || edition.date;
+      byId("stamp-date").textContent = state.view === "archive" ? `${data.editions.length} editions` : formatDate(sourceView ? latest.date : aiView ? aiLatest : edition.date);
+      byId("stamp-note").textContent = sourceView ? "Collectors and references are labeled separately." : state.view === "archive" ? "Original dates and qualifications preserved." : aiView ? "Daily ingest with weekly digest and transcript attempts for YouTube." : edition.origin === "curated" ? "Qualified seed; not an automatic refresh." : `${edition.items.length} items. No filler to meet a quota.`;
       render();
     }
 
     function updateStatus() {
       const status = freshness(data);
       byId("freshness-banner").dataset.level = status.level;
-      byId("freshness-summary").textContent = status.message;
+      const aiRun = data.aiNews.lastRun || { successCount: 0, coverage: [] };
+      byId("freshness-summary").textContent = `${status.message} AI daily ingest: ${aiRun.successCount}/${(aiRun.coverage || []).length || 0} sources succeeded.`;
       byId("refresh-date").textContent = data.lastSuccessfulRefresh ? formatTime(data.lastSuccessfulRefresh) : "No successful collection recorded";
-      byId("cadence").textContent = data.site.schedule.label;
+      byId("cadence").textContent = `${data.site.schedule.label} (Grounding), daily 09:00 Asia/Kolkata (AI News)`;
       byId("next-refresh").textContent = status.due ? formatTime(status.due.toISOString()) : "After the first successful collection";
       const references = data.sources.filter(source => !source.feed).length;
-      byId("coverage-summary").textContent = `${status.health.successful}/${status.health.total} collectors succeeded on the latest refresh. Feed success does not guarantee complete topic coverage. ${references} sources are reference-only, not scanned.`;
+      byId("coverage-summary").textContent = `${status.health.successful}/${status.health.total} grounding collectors succeeded on the latest refresh. Feed success does not guarantee complete topic coverage. ${references} grounding sources are reference-only.`;
       const target = new URL(data.site.url);
       const hosted = window.location.origin === target.origin && window.location.pathname.startsWith(target.pathname);
       byId("hosting-status").textContent = hosted ? "Serving at the GitHub Pages URL" : "Local copy; Pages target configured";
-      byId("automation-status").textContent = "Weekly workflow configured; run status linked below";
-      byId("freshness-note").textContent = "The schedule is best effort, not exact-minute delivery. GitHub may delay runs or disable inactive schedules. Failed refreshes keep the last good edition; this copy cannot see later failures. Overdue means a target was missed by more than 24 hours.";
+      byId("automation-status").textContent = "Scheduled daily AI ingest + Friday grounding refresh";
+      byId("freshness-note").textContent = "Daily AI updates merge into the saved archive, and weekly digest highlights are generated from the latest 7 days. Transient source failures do not remove previously saved items.";
       byId("workflow-link").href = validateUrl(data.site.workflow);
       byId("site-link").href = validateUrl(data.site.url);
-      byId("selection-limits").textContent = `At most ${data.site.selection.maxPerSource} items per source and ${data.site.selection.maxItems} per edition. Previously archived URLs or titles are excluded.`;
+      byId("selection-limits").textContent = `At most ${data.site.selection.maxPerSource} items per source and ${data.site.selection.maxItems} per grounding edition. Previously archived URLs or titles are excluded.`;
     }
 
     function updateThemeButton() {
@@ -327,7 +388,7 @@
   }
 
   if (typeof module !== "undefined" && module.exports) {
-    module.exports = { validateUrl, validateData, route, coverage, nextFriday, freshness, editionDescription, filterStories, matches };
+    module.exports = { validateUrl, validateData, route, coverage, nextFriday, freshness, editionDescription, filterStories, filterAiStories, matches };
   }
   if (typeof document !== "undefined") boot();
 })();

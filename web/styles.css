@@ -111,6 +111,15 @@ h1, h2, h3 { line-height: 1.2; }
 .summary-block h4 { margin: 0 0 4px; font-size: 14px; line-height: 1.4; }
 .excerpt-label { color: var(--cp-text-muted); font-size: 12px; margin-bottom: 8px; }
 .story-summary { font-size: 16px; color: var(--cp-text-muted); overflow-wrap: anywhere; }
+.eli5-block { margin-top: 16px; padding: 14px; border: 1px solid var(--cp-border); border-radius: 10px; background: var(--cp-bg-elevated); }
+.eli5-block strong { display: block; margin-bottom: 6px; font-size: 12px; color: var(--cp-accent); text-transform: uppercase; letter-spacing: .06em; }
+.eli5-block p { margin: 0; font-size: 14px; color: var(--cp-text); }
+.impact-block { margin-top: 14px; }
+.impact-badge { display: inline-flex; align-items: center; padding: 3px 8px; border-radius: 999px; font-size: 12px; background: var(--cp-accent-soft); color: var(--cp-accent); }
+.impact-block p { margin: 8px 0 0; font-size: 13px; color: var(--cp-text-muted); }
+.digest-card { margin-bottom: 20px; border: 1px solid var(--cp-border); border-radius: 12px; background: var(--cp-bg-elevated); padding: 16px; }
+.digest-card h3 { margin: 0 0 6px; font-size: 16px; }
+.digest-card p { margin: 0; font-size: 14px; color: var(--cp-text-muted); }
 .why { margin-top: 20px; padding-left: 16px; border-left: 2px solid var(--cp-border-strong); font-size: 14px; }
 .why strong { display: block; margin-bottom: 4px; font-size: 12px; color: var(--cp-accent); }
 .evidence-strip { display: grid; grid-template-columns: 1fr 1.1fr; gap: 16px; padding: 16px 28px; border-top: 1px solid var(--cp-border); background: var(--cp-bg-elevated); }

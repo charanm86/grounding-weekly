@@ -1,12 +1,15 @@
 # Grounding Weekly
 
-An evidence-first weekly briefing on web intelligence: upstream tools, downstream agentic applications, research and qualified first-party agent-product launches.
+An evidence-first static site with two public tabs:
+
+1. **Grounding** (existing weekly grounding pipeline and archive).
+2. **AI News** (daily ingest from five approved sources with ELI5 and Web IQ impact tags).
 
 **Website:** https://charanm86.github.io/grounding-weekly/
 
 Each article has one visible **Summary** section using its existing concise public-source description. Collected stories are labeled **Publisher RSS/Atom excerpt**; source-summarized archive seeds retain their original dated **Seed editorial note** label, not a claim of verbatim publisher text. The reader does not generate new prose or claim a full-article review.
 
-The static reader keeps public links, archived editions, searchable sources, topic filters, evidence caveats, light/dark themes and collection health. Artificial Analysis is a prominent **reference**, not evidence that a model ranks well on grounding or citations.
+The static reader keeps public links, archived editions, searchable sources, topic filters, evidence caveats, light/dark themes and collection health. AI News adds daily source health, weekly digest highlights, transcript-aware YouTube summaries when available, and manual Web IQ flag overrides (`force_flag` / `force_unflag`).
 
 ## Setup and operation
 
@@ -15,6 +18,7 @@ Use Python 3.13+; the collector and builder use only the standard library. Node 
 ```sh
 python -m unittest discover -s tests
 node --test tests/reader.test.cjs
+python -m scripts.ai_news
 python -m scripts.refresh
 python -m scripts.build --check
 python -m scripts.check_public
@@ -22,17 +26,56 @@ node tests/browser.cjs
 python -m http.server 8000 --directory site --bind 127.0.0.1
 ```
 
-`refresh` performs a real public-source collection and builds `site/index.html`. `python -m scripts.build` rebuilds offline from saved data without changing refresh timestamps. `--check` requires the committed reader to match its source of truth. Open the local server in a browser; the HTML also works as a self-contained local file. Set `BROWSER_BIN` to an installed Chromium-family executable if the browser test cannot find one. Set `READER_URL` to the canonical Pages URL to exercise the hosted reader against the local saved snapshot; offline and synthetic safety checks still run locally.
+`scripts.ai_news` performs the daily AI-news ingest from the approved list only:
 
-Only `site/` is uploaded to Pages. Editable inputs are `config/site.json`, `config/sources.json`, `data/state.json`, and `web/`. The single data file contains immutable earlier-date snapshots and their collection health. The September 29, 2026 seed was manually curated; it is explicitly not automated coverage. Exa's September 25 date and vendor-reported benchmarks, and Parallel/Lovable's September 28 index versus September 13 JSON-LD conflict, remain qualified in that archive. Audience-number verification remains September 29, 2026, not the latest refresh date.
+- https://freshweights.com/
+- https://ruben.substack.com/
+- https://feedough.co/archive
+- https://www.youtube.com/@TwoMinutePapers/videos
+- https://www.youtube.com/@NoPriorsPodcast
 
-## Pages and Friday refresh
+It attempts YouTube transcript retrieval, generates an ELI5 for each item, applies Web IQ tagging (keyword+rationale), merges without wiping prior items, refreshes the weekly digest, and rebuilds `site/index.html`.
 
-The repository must be public, Actions enabled, and **Settings > Pages > Source** set to **GitHub Actions**. No paid runner, AI API key, external secret or long-lived PAT is required for weekly operation. Initial authorization to publish workflow files is separate from the weekly `GITHUB_TOKEN`.
+Manual override file: `config/webiq_overrides.json`
 
-The `Publish and refresh` workflow runs on `main` pushes, manually through **Actions > Publish and refresh > Run workflow**, and at cron **`30 3 * * 5`**: Friday **09:00 Asia/Kolkata / 03:30 UTC**. Pushes deploy the saved snapshot; scheduled/manual runs collect, validate, commit the source data and generated HTML, then deploy **in the same run**. A commit made with `GITHUB_TOKEN` normally does not trigger another push workflow; deployment does not depend on that. The workflow only runs for this repository's `main` branch.
+```json
+{
+  "force_flag": [{ "url": "https://example.com/post", "reason": "Direct Web IQ relevance." }],
+  "force_unflag": [{ "titleContains": "funding round", "reason": "Business-only update." }]
+}
+```
 
-GitHub schedules are **best effort, not exact-minute delivery**. Runs can be delayed or dropped during load; schedules only execute from the default branch, and GitHub can disable public-repository schedules after 60 days of inactivity. Check the linked workflow runs and re-enable a disabled schedule when necessary. The reader calculates overdue status in the browser after the next Friday target plus a 24-hour grace period; it never silently advances the saved successful-refresh time.
+`scripts.refresh` keeps the existing grounding report generation logic unchanged and rebuilds `site/index.html` from collected grounding data.
+
+`python -m scripts.build --check` requires the committed reader to match source data. Open the local server in a browser; the HTML also works as a self-contained local file. Set `BROWSER_BIN` to an installed Chromium-family executable if the browser test cannot find one. Set `READER_URL` to the canonical Pages URL to exercise the hosted reader against the local saved snapshot; offline and synthetic safety checks still run locally.
+
+Only `site/` is uploaded to Pages. Editable inputs are `config/site.json`, `config/sources.json`, `config/ai_sources.json`, `config/webiq_overrides.json`, `data/state.json`, `data/ai_state.json`, and `web/`.
+
+Grounding snapshots remain immutable archive editions. AI News state stores rolling items and weekly digests.
+
+## Pages, daily AI ingest, and Friday grounding refresh
+
+The repository must be public, Actions enabled, and **Settings > Pages > Source** set to **GitHub Actions**. No paid runner, AI API key, external secret or long-lived PAT is required. Initial authorization to publish workflow files is separate from the workflow `GITHUB_TOKEN`.
+
+The `Publish and refresh` workflow runs on `main` pushes, manually through **Actions > Publish and refresh > Run workflow**, and at cron **`30 3 * * *`** (daily 09:00 Asia/Kolkata / 03:30 UTC). Scheduled/manual runs always execute AI ingest; grounding refresh executes on Fridays (or workflow dispatch), then the same run validates, commits refreshed data, and deploys. A commit made with `GITHUB_TOKEN` normally does not trigger another push workflow; deployment does not depend on that. The workflow only runs for this repository's `main` branch.
+
+GitHub schedules are **best effort, not exact-minute delivery**. Runs can be delayed or dropped during load; schedules only execute from the default branch, and GitHub can disable public-repository schedules after 60 days of inactivity. Check workflow runs and re-enable disabled schedules when necessary.
+
+### First-run + deployment choices
+
+1. **Local first run**
+   - `python -m scripts.ai_news`
+   - `python -m scripts.refresh`
+   - `python -m scripts.build --check`
+2. **GitHub Pages** (already wired): push to `main` and verify the Pages deployment run.
+3. **Netlify / Vercel / self-host**: serve the static `site/` folder generated by the commands above.
+
+Required secrets / environment variables:
+
+- **Required for pipeline execution:** none.
+- Optional local checks:
+  - `BROWSER_BIN` for browser test executable path.
+  - `READER_URL` to test against hosted URL.
 
 Actions use verified official releases pinned by commit (checked September 30, 2026), standard public `ubuntu-latest` runners, 5-10 minute job limits, scoped permissions, serialized publishing and one-day Pages artifacts. PR validation has read-only permissions and never collects or deploys. Publisher requests run without GitHub credentials; the ephemeral token is provided only to the commit/push step.
 

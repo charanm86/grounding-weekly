@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": null,
+  "lastDigestAt": null,
+  "items": [],
+  "digests": [],
+  "lastRun": {
+    "checkedAt": null,
+    "successCount": 0,
+    "failureCount": 0,
+    "coverage": []
+  }
+}

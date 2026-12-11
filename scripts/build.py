@@ -125,6 +125,32 @@ def validate_state(state: dict, settings: dict, sources: list[dict]) -> None:
     require(state["lastSuccessfulRefresh"] == current["refreshedAt"], "Refresh timestamp does not describe the current edition.")
 
 
+def validate_ai_state(state: dict) -> None:
+    require(state.get("schemaVersion") == 1, "Unsupported AI state schema.")
+    require(isinstance(state.get("items"), list), "AI items must be a list.")
+    require(isinstance(state.get("digests"), list), "AI digests must be a list.")
+    for item in state["items"]:
+        for key in ("id", "sourceId", "sourceName", "url", "canonicalUrl", "publishedAt", "title", "summary", "eli5"):
+            require(isinstance(item.get(key), str) and bool(item[key]), f"AI story missing {key}.")
+        require(len(item["title"]) <= 300, "AI story title is too long.")
+        safe_url(item["url"])
+        safe_url(item["canonicalUrl"])
+        require(parse_date(item["publishedAt"]) is not None, "AI story has invalid publication time.")
+        impact = item.get("webIqImpact", {})
+        require(isinstance(impact.get("flagged"), bool), "AI story Web IQ flag is invalid.")
+        for key in ("badge", "whyItMatters", "rationale"):
+            require(isinstance(impact.get(key), str) and bool(impact[key]), f"AI story missing impact {key}.")
+    for digest_item in state["digests"]:
+        for key in ("id", "generatedAt", "windowStart", "windowEnd", "summary"):
+            require(isinstance(digest_item.get(key), str) and bool(digest_item[key]), f"AI digest missing {key}.")
+        require(isinstance(digest_item.get("highlights"), list), "AI digest highlights must be a list.")
+        require(isinstance(digest_item.get("totalItems"), int) and digest_item["totalItems"] >= 0, "AI digest total is invalid.")
+        require(
+            isinstance(digest_item.get("webIqImpactCount"), int) and digest_item["webIqImpactCount"] >= 0,
+            "AI digest Web IQ count is invalid.",
+        )
+
+
 def embedded_json(payload: dict) -> str:
     text = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     for before, after in (("&", "\\u0026"), ("<", "\\u003c"), (">", "\\u003e"), ("\u2028", "\\u2028"), ("\u2029", "\\u2029")):
@@ -138,11 +164,13 @@ def digest(text: str) -> str:
 
 def render(state: dict, settings: dict, sources: list[dict], root: Path = ROOT) -> str:
     validate_state(state, settings, sources)
+    ai_state = read_json(root / "data" / "ai_state.json")
+    validate_ai_state(ai_state)
     template = (root / "web" / "template.html").read_text(encoding="utf-8")
     styles = (root / "web" / "styles.css").read_text(encoding="utf-8")
     app = (root / "web" / "app.js").read_text(encoding="utf-8")
     require("</script" not in app.lower(), "Reader script contains an unsafe HTML terminator.")
-    payload = dict(state, site=settings, sources=sources)
+    payload = dict(state, site=settings, sources=sources, aiNews=ai_state)
     values = {
         "THEME": THEME_SCRIPT,
         "STYLE": styles,
