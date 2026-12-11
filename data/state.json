@@ -1,8 +1,248 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-12-04",
-  "lastSuccessfulRefresh": "2026-12-04T13:48:19Z",
+  "currentEditionId": "2026-12-12",
+  "lastSuccessfulRefresh": "2026-12-11T19:59:39Z",
   "editions": [
+    {
+      "id": "2026-12-12",
+      "date": "2026-12-12",
+      "name": "Weekly briefing - 2026-12-12",
+      "origin": "collected",
+      "outcome": "stories",
+      "refreshedAt": "2026-12-11T19:59:39Z",
+      "windowStart": "2026-12-04T19:59:38Z",
+      "windowEnd": "2026-12-11T19:59:38Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 1459,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 12,
+            "outsideWindow": 1446
+          },
+          "bytes": 888888,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 9,
+            "outsideWindow": 11
+          },
+          "bytes": 716353,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "outsideWindow": 9
+          },
+          "bytes": 142719,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 26,
+            "outsideWindow": 4
+          },
+          "bytes": 77831,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 923381,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 2893684,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 2,
+            "outsideWindow": 18
+          },
+          "bytes": 530674,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 10,
+            "outsideWindow": 9
+          },
+          "bytes": 845808,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 9
+          },
+          "bytes": 57233,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2026-12-11T19:59:38Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 44645,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2026-12-11T19:59:39Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 8,
+            "notNewPreprint": 22
+          },
+          "bytes": 67791,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": [
+        {
+          "id": "166e81b126044e04",
+          "sourceId": "towards-ai",
+          "kind": "Analysis / discovery",
+          "topic": "Web grounding",
+          "publishedAt": "2026-12-11T14:31:01Z",
+          "title": "How One Word Made My LLM Router Skip Its Second Opinion",
+          "excerpt": "A news word made my small router sure enough about confidential questions to skip the larger model. Live routing runs, five per question, web search disabled. Image by author. This article was written with the help...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "web search"
+          ],
+          "evidence": "Publisher excerpt; follow the original evidence",
+          "url": "https://pub.towardsai.net/how-one-word-made-my-llm-router-skip-its-second-opinion-6797fb164c68",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source."
+        },
+        {
+          "id": "123c1a98fb81ded4",
+          "sourceId": "latent-space",
+          "kind": "Analysis / discovery",
+          "topic": "Agentic applications",
+          "publishedAt": "2026-12-08T15:00:00Z",
+          "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+          "excerpt": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "agents",
+            "internet",
+            "travel"
+          ],
+          "evidence": "Publisher excerpt; follow the original evidence",
+          "url": "https://latent.space/p/time-travel",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source."
+        },
+        {
+          "id": "6e720a665ec56d08",
+          "sourceId": "openai",
+          "kind": "Publisher update",
+          "topic": "Agentic search",
+          "publishedAt": "2026-12-08T08:00:00Z",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "ai search"
+          ],
+          "evidence": "Publisher-reported; not independently tested",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. Product availability and benchmark comparisons are vendor-reported, not independent verification."
+        },
+        {
+          "id": "69dccb0d214dd30c",
+          "sourceId": "brave",
+          "kind": "Publisher update",
+          "topic": "Agentic search",
+          "publishedAt": "2026-12-07T00:00:00Z",
+          "title": "Brave Search now offers new sites with no-AI, Safe Search, and school-safe defaults, giving schools and families better control over their AI experience",
+          "excerpt": "Brave Search now offers dedicated sites for searching without AI, with Strict Safe Search, or both—giving schools and families an easy alternative to Google's forced AI search experience.",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "ai search"
+          ],
+          "evidence": "Publisher-reported; not independently tested",
+          "url": "https://brave.com/blog/search-subdomains",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. Product availability and benchmark comparisons are vendor-reported, not independent verification."
+        }
+      ]
+    },
     {
       "id": "2026-12-04",
       "date": "2026-12-04",
