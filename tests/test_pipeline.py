@@ -530,6 +530,8 @@ class BuildAndPreservationTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         for name in ("config", "web"):
             shutil.copytree(build.ROOT / name, self.root / name)
+        (self.root / "data").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(build.ROOT / "data" / "ai_state.json", self.root / "data" / "ai_state.json")
         self.initial = seed()
         self.page = build.render(self.initial, SETTINGS, SOURCES, self.root)
         build.publish_files(self.initial, self.page, self.root)

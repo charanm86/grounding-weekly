@@ -232,6 +232,24 @@ async function main() {
     assert.equal(await protocol.evaluate("document.querySelectorAll('#source-list .source-row').length"), 1);
     await protocol.evaluate("document.getElementById('clear-search').click(); document.getElementById('filter').value = 'Medium'; document.getElementById('filter').dispatchEvent(new Event('change'))");
     assert.equal(await protocol.evaluate("document.querySelectorAll('#source-list .source-row').length"), 2);
+
+    const ai = data.aiNews;
+    const flagged = ai.items.filter(item => item.webIqImpact.flagged);
+    await protocol.evaluate("location.hash = '#ai-news'");
+    await protocol.wait("!document.getElementById('ai-news-view').hidden && document.getElementById('edition-view').hidden");
+    assert.equal(await protocol.evaluate("document.querySelector('[data-nav=\"ai-news\"]').getAttribute('aria-current')"), "page");
+    assert.equal(await protocol.evaluate("document.querySelectorAll('#ai-story-list .ai-story').length"), ai.items.length);
+    assert.deepEqual(await protocol.evaluate("[...document.querySelectorAll('#ai-story-list [data-field=\"eli5\"]')].map(node => node.textContent)"), ai.items.map(item => item.eli5));
+    assert.equal(await protocol.evaluate("[...document.querySelectorAll('#ai-story-list [data-field=\"impact\"]')].filter(node => !node.hidden && node.getClientRects().length > 0).length"), flagged.length);
+    assert.equal(await protocol.evaluate("document.querySelectorAll('#ai-digests .digest-card').length"), Math.min(2, ai.digests.length));
+    await protocol.evaluate("document.getElementById('filter').value = 'webiq'; document.getElementById('filter').dispatchEvent(new Event('change'))");
+    assert.equal(await protocol.evaluate("document.querySelectorAll('#ai-story-list .ai-story').length"), flagged.length);
+    await protocol.evaluate("document.getElementById('filter').value = 'all'; document.getElementById('filter').dispatchEvent(new Event('change'))");
+    await protocol.send("Emulation.setDeviceMetricsOverride", { width: 320, height: 740, deviceScaleFactor: 1, mobile: true });
+    assert.equal(await protocol.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), true);
+    await protocol.send("Emulation.setDeviceMetricsOverride", { width: 1440, height: 1000, deviceScaleFactor: 1, mobile: false });
+    await protocol.evaluate("location.hash = '#sources'");
+    await protocol.wait("!document.getElementById('sources-view').hidden");
     await protocol.send("Emulation.setDeviceMetricsOverride", { width: 360, height: 800, deviceScaleFactor: 1, mobile: true });
     assert.equal(await protocol.evaluate("document.documentElement.scrollWidth <= window.innerWidth"), true);
     await protocol.evaluate("location.hash = '#edition/" + seed.id + "'");

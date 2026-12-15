@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "30 3 * * 5"
+    - cron: "30 3 * * *"
   workflow_dispatch:
 
 permissions: {}
@@ -41,7 +41,14 @@ jobs:
           python -m scripts.check_public
       - name: Collect public feeds and build the same snapshot
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        run: python -m scripts.refresh
+        shell: bash
+        run: |
+          set -euo pipefail
+          # AI News failures keep the previous AI items and must not block the grounding refresh.
+          python -m scripts.ai_news || echo "::warning::AI News ingest failed; the previous AI News content was kept."
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "5" ]; then
+            python -m scripts.refresh
+          fi
       - name: Validate the exact snapshot to publish
         run: |
           python -m scripts.build --check
@@ -54,7 +61,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git add -- data/state.json site/index.html
+          git add -- data/state.json data/ai_state.json site/index.html
           if ! git diff --cached --quiet; then
             git -c user.name=charanm86 \
               -c user.email=124228417+charanm86@users.noreply.github.com \

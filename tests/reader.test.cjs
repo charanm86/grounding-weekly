@@ -10,6 +10,7 @@ const data = {
   ...read("data/state.json"),
   site: read("config/site.json"),
   sources: read("config/sources.json"),
+  aiNews: read("data/ai_state.json"),
 };
 const curated = data.editions.find(edition => edition.origin === "curated");
 const fixed = {
@@ -34,6 +35,7 @@ test("archive routes are bookmarkable and home selects the actual current editio
   const selected = reader.route("#edition/" + curated.id, fixed);
   assert.equal(selected.edition.id, curated.id);
   assert.equal(reader.route("#edition", fixed).edition.id, fixed.currentEditionId);
+  assert.equal(reader.route("#ai-news", fixed).view, "ai-news");
   assert.equal(reader.route("#archive", fixed).view, "archive");
   assert.equal(reader.route("#sources", fixed).view, "sources");
   assert.equal(reader.route("#edition/unknown", fixed).missing, true);
@@ -68,15 +70,32 @@ test("upstream infrastructure and downstream applications remain distinct filter
   assert.equal(reader.filterStories(edition, sources, "", "Agent products").length, 0);
 });
 
-test("article template labels one existing description as Summary without adding impact analysis", () => {
+test("ai news filtering supports source and webiq-only views", () => {
+  const ai = {
+    schemaVersion: 1,
+    items: [
+      { title: "A", summary: "S", eli5: "E", sourceName: "Src 1", webIqImpact: { flagged: true, matchedKeywords: ["grounding"], whyItMatters: "Why" } },
+      { title: "B", summary: "S2", eli5: "E2", sourceName: "Src 2", webIqImpact: { flagged: false, matchedKeywords: [], whyItMatters: "" } },
+    ],
+  };
+  assert.equal(reader.filterAiStories(ai, "", "all").length, 2);
+  assert.equal(reader.filterAiStories(ai, "", "webiq").length, 1);
+  assert.equal(reader.filterAiStories(ai, "", "Src 2").length, 1);
+  assert.equal(reader.filterAiStories(ai, "grounding", "all").length, 1);
+  assert.equal(reader.filterAiStories(ai, "web iq impact", "all").length, 1);
+});
+
+test("grounding template keeps summary label and ai template exposes eli5 + impact fields", () => {
   const template = fs.readFileSync(path.join(root, "web/template.html"), "utf8");
   const story = template.match(/<template id="story-template">([\s\S]*?)<\/template>/u)[1];
+  const aiStory = template.match(/<template id="ai-story-template">([\s\S]*?)<\/template>/u)[1];
   assert.equal((story.match(/class="summary-block"/gu) || []).length, 1);
   assert.equal((story.match(/<h4>Summary<\/h4>/gu) || []).length, 1);
   assert.equal((story.match(/data-field="excerpt"/gu) || []).length, 1);
   assert.equal((story.match(/data-field="excerptLabel"/gu) || []).length, 1);
-  const js = fs.readFileSync(path.join(root, "web/app.js"), "utf8");
-  assert.doesNotMatch(template + js, /Web IQ|why it matters|Microsoft (?:impact|strategy)/iu);
+  assert.match(aiStory, /data-field="eli5"/u);
+  assert.match(aiStory, /class="impact-badge">Web IQ impact</u);
+  assert.match(aiStory, /data-field="impactWhy"/u);
 });
 
 test("weekly status distinguishes partial, current, overdue and uncollected", () => {

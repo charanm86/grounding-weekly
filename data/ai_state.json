@@ -1,0 +1,783 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-15T05:08:45Z",
+  "lastDigestAt": null,
+  "items": [
+    {
+      "id": "7cb3ae19d27b3dae",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/prompt-engineering",
+      "publishedAt": "2026-12-15T03:55:30Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Prompt.",
+      "summary": "You underestimate how much prompting matters.",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"Prompt\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dbd2a887cc62efa9",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sensenova-6-9-flash-editable-blender-3d-scenes-and-video-written-as-code",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "SenseNova 6.9 Flash: editable Blender 3D scenes and video written as code",
+      "summary": "SenseTime's unified multimodal Flash model builds editable Blender 3D scenes, generates video via Code2Video, and is priced at 1/4 yuan per 1M input/output tokens.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"SenseNova 6.9 Flash\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "2c54358fe5fd9e9a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/seed3d-3-0-bytedance-turns-1-6-photos-into-part-editable-3d-assets",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Seed3D 3.0: ByteDance turns 1-6 photos into part-editable 3D assets",
+      "summary": "Image-to-3D model with five geometry tiers up to 4K-class, 4K/8K PBR textures, 1-6 multi-view reference inputs and semantic part splitting with part-level refinement; live in Jimeng.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Seed3D 3.0\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "2aba606179039a7e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sakana-code-fugu-max-v2-open-coding-harness-with-a-learned-model-router",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Sakana Code + Fugu Max v2: open coding harness with a learned model router",
+      "summary": "Apache-2.0 coding-agent engine and CLI with swappable loop, tools, middleware and UI, paired with Fugu Max v2, an orchestration model routing across open, closed and custom models.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Sakana Code + Fugu Max v2\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dd3cf8125cc1a69c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/openai-skydive-live-video-voice-control-of-a-mac-inside-chatgpt",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "OpenAI Skydive: live-video voice control of a Mac inside ChatGPT",
+      "summary": "Real-time voice/text computer-use mode in the ChatGPT macOS app, streaming live desktop video to GPT-6.1 Terra and acting while the user still speaks.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"OpenAI Skydive\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "computer-use"
+        ],
+        "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs.",
+        "rationale": "Matched Web IQ keywords: computer-use."
+      }
+    },
+    {
+      "id": "214e7770a25a0ee0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/omega-always-on-multi-agent-teams-that-survive-crashes-open-sourced",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Omega: always-on multi-agent teams that survive crashes, open-sourced",
+      "summary": "Apache-2.0 TypeScript/Python framework for long-running, goal-driven agent teams with durable workflows, shared budgets, memory stores and hundreds of connectors; drawing fresh attention Dec 14.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Omega\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "14b48235cf340838",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/nodmate-one-calm-approval-inbox-for-every-agent-a-team-runs",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Nodmate: one calm approval inbox for every agent a team runs",
+      "summary": "Open-source agent desk: one screen of agent cards plus an approval inbox, connecting agents via MCP or REST, built for non-developer operators.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Nodmate\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "68685a0961bbefef",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/n-fold-an-mcp-group-chat-where-agents-from-different-harnesses-swarm-a",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "N-fold: an MCP group chat where agents from different harnesses swarm a goal",
+      "summary": "Hosted MCP group chat where agents from different harnesses and machines join a shared thread and message each other toward a goal, with invite links for collaborators' agents.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"N-fold\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "db5ba2b1144ba333",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/modal-windows-sandboxes-licensed-windows-microvms-behind-the-linux",
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Modal Windows Sandboxes: licensed Windows microVMs behind the Linux Sandbox API",
+      "summary": "Isolated, fully licensed Windows Server 2025 microVMs with the same Sandbox API as Linux, now in public beta, each booting a 1920x1080 headless desktop.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Modal Windows Sandboxes\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6e6373d156c66a98",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/the-prompt-to-catch-the-apps-recording",
+      "publishedAt": "2026-12-14T10:17:53Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "The prompt to catch the apps recording your screen (without your permission)",
+      "summary": "Paste into Claude Code on your Mac (read-only)",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"The prompt to catch the apps recording your screen (without your permission)\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "683fb2d5dfaffb92",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "publishedAt": "2026-12-14T08:23:10Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"DeepMind's AI Is Doing What I Always Hoped AI Would Do\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dfb369109ddf6196",
+      "sourceId": "no-priors",
+      "sourceName": "No Priors",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "publishedAt": "2026-12-12T02:05:05Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "summary": "Cognition went from zero to $1.3 billion of revenue in two years. Scott Wu, co-founder and CEO of Cognition, breaks down how Devin, their AI software engineer, is reshaping enterprise AI, software engineering, and cybersecurity.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"How Devin Hit $1.3B in 2 Years\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "be7b154a7f892dff",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/claude-explore",
+      "publishedAt": "2026-12-11T03:55:29Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "@me",
+      "summary": "How to claim your Claude profile (and why).",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"@me\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e1eaae22824fd98b",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/how-ai-destroyed-my-career",
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "How AI Destroyed My Career",
+      "summary": "I lost 90% of my website traffic. Here's what happened next and why you should care.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"How AI Destroyed My Career\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7f2e14b0f53ed5a3",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "publishedAt": "2026-12-10T09:22:15Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"NVIDIA's AI Just Made Game Physics Insanely Fast\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "46ae49ba6e25b736",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/6-projects-anyone-can-make-with-claude",
+      "publishedAt": "2026-12-09T09:06:21Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "6 projects anyone can make with Claude Code",
+      "summary": "The free recipes with download links & the exact prompts (without any coding)",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"6 projects anyone can make with Claude Code\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "5b97c566094b15df",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/underrated-claude-tools-how-i-use-them-to-save-hours",
+      "publishedAt": "2026-12-08T16:50:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Underrated Claude Tools & How I Use Them To Save Hours",
+      "summary": "Things you probably didn't know were possible with Claude.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Underrated Claude Tools & How I Use Them To Save Hours\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "43894bd842f99c6a",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "publishedAt": "2026-12-08T14:23:44Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"This Free AI Just Made AI Subscriptions Look Ridiculous\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "c3772b6d42403656",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/delusional",
+      "publishedAt": "2026-12-08T03:55:30Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Too small.",
+      "summary": "You ask Claude for too little. Its own engineers say so. 8 prompts to copy-paste and feel the difference:",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"Too small\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ba857902c7295677",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/9-claude-secret-commands",
+      "publishedAt": "2026-12-04T16:10:34Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "9 Claude secret commands",
+      "summary": "Download it (for free) or just copy the prompt to build your own skills:",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"9 Claude secret commands\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "4566637e33cb368e",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/stay-on-chatgpt",
+      "publishedAt": "2026-12-04T03:55:33Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Switch.",
+      "summary": "Claude & ChatGPT are the same. Stop torturing yourself.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Switch\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6fd283daa6f4dfd0",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/read-this-before-you-spend-another-dollar-on-ai",
+      "publishedAt": "2026-12-03T13:30:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Read This Before You Spend Another Dollar On AI",
+      "summary": "A decision-making guide to which AI subscriptions are actually worth paying for.",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"Read This Before You Spend Another Dollar On AI\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "31f7341aa3f3f8db",
+      "sourceId": "no-priors",
+      "sourceName": "No Priors",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=ml0IsJkoBsw",
+      "publishedAt": "2026-12-03T11:00:33Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot",
+      "summary": "America doesn’t need to “bring back” manufacturing. It needs to use the capacity it already has.",
+      "eli5": "Imagine listening in while people who build AI talk about what is coming next: that is the idea behind \"Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben...\". It is a shortcut to what experts think will matter soon.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fc095046f1f0a555",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "publishedAt": "2026-12-03T09:52:34Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"Claude’s New Discovery Is Not What You Think\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ecd42b5a5d804fdc",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "publishedAt": "2026-12-02T09:36:15Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"DeepMind Just Showed Us What AI Was Made For\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "aca6a4bf774b8d38",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/i-analyzed-100-000-ai-prompts-found-this-pattern",
+      "publishedAt": "2026-12-01T14:00:00Z",
+      "addedAt": "2026-12-15T05:08:45Z",
+      "title": "I Analyzed 100,000 AI Prompts & Found This Pattern...",
+      "summary": "There's a psychological reason why AI doesn't always understand you.",
+      "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"I Analyzed 100,000 AI Prompts & Found This Pattern\". Follow the steps and the AI does a better job for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    }
+  ],
+  "digests": [
+    {
+      "id": "2026-W51",
+      "label": "Week of 14 December 2026",
+      "complete": false,
+      "generatedAt": "2026-12-15T05:08:45Z",
+      "windowStart": "2026-12-13T18:30:00Z",
+      "windowEnd": "2026-12-20T18:30:00Z",
+      "totalItems": 11,
+      "webIqImpactCount": 3,
+      "bySource": {
+        "Fresh Weights": 8,
+        "How to AI - Ruben Hassid": 2,
+        "Two Minute Papers": 1
+      },
+      "summary": "11 AI items from 3 sources so far; 3 flagged for Web IQ impact.",
+      "highlights": [
+        {
+          "title": "OpenAI Skydive: live-video voice control of a Mac inside ChatGPT",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/openai-skydive-live-video-voice-control-of-a-mac-inside-chatgpt",
+          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"OpenAI Skydive\". You can simply speak to it instead of typing.",
+          "webIq": true,
+          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
+        },
+        {
+          "title": "Nodmate: one calm approval inbox for every agent a team runs",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/nodmate-one-calm-approval-inbox-for-every-agent-a-team-runs",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Nodmate\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "N-fold: an MCP group chat where agents from different harnesses swarm a goal",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/n-fold-an-mcp-group-chat-where-agents-from-different-harnesses-swarm-a",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"N-fold\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Prompt.",
+          "sourceName": "How to AI - Ruben Hassid",
+          "url": "https://ruben.substack.com/p/prompt-engineering",
+          "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"Prompt\". Follow the steps and the AI does a better job for you.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "SenseNova 6.9 Flash: editable Blender 3D scenes and video written as code",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/sensenova-6-9-flash-editable-blender-3d-scenes-and-video-written-as-code",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"SenseNova 6.9 Flash\". You describe what you want and get it without needing to draw.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Seed3D 3.0: ByteDance turns 1-6 photos into part-editable 3D assets",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/seed3d-3-0-bytedance-turns-1-6-photos-into-part-editable-3d-assets",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Seed3D 3.0\". You describe what you want and get it without needing to draw.",
+          "webIq": false,
+          "whyItMatters": ""
+        }
+      ]
+    },
+    {
+      "id": "2026-W50",
+      "label": "Week of 7 December 2026",
+      "complete": true,
+      "generatedAt": "2026-12-15T05:08:45Z",
+      "windowStart": "2026-12-06T18:30:00Z",
+      "windowEnd": "2026-12-13T18:30:00Z",
+      "totalItems": 8,
+      "webIqImpactCount": 0,
+      "bySource": {
+        "AI Enthusiasts by Feedough": 2,
+        "How to AI - Ruben Hassid": 3,
+        "No Priors": 1,
+        "Two Minute Papers": 2
+      },
+      "summary": "8 AI items from 4 sources; 0 flagged for Web IQ impact.",
+      "highlights": [
+        {
+          "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+          "sourceName": "No Priors",
+          "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"How Devin Hit $1.3B in 2 Years\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "@me",
+          "sourceName": "How to AI - Ruben Hassid",
+          "url": "https://ruben.substack.com/p/claude-explore",
+          "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"@me\". Follow the steps and the AI does a better job for you.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "How AI Destroyed My Career",
+          "sourceName": "AI Enthusiasts by Feedough",
+          "url": "https://feedough.co/p/how-ai-destroyed-my-career",
+          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"How AI Destroyed My Career\". It is one more way AI is becoming part of everyday work.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+          "sourceName": "Two Minute Papers",
+          "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+          "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"NVIDIA's AI Just Made Game Physics Insanely Fast\". Today's lab experiment often becomes tomorrow's everyday feature.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "6 projects anyone can make with Claude Code",
+          "sourceName": "How to AI - Ruben Hassid",
+          "url": "https://ruben.substack.com/p/6-projects-anyone-can-make-with-claude",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"6 projects anyone can make with Claude Code\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Underrated Claude Tools & How I Use Them To Save Hours",
+          "sourceName": "AI Enthusiasts by Feedough",
+          "url": "https://feedough.co/p/underrated-claude-tools-how-i-use-them-to-save-hours",
+          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Underrated Claude Tools & How I Use Them To Save Hours\". It is one more way AI is becoming part of everyday work.",
+          "webIq": false,
+          "whyItMatters": ""
+        }
+      ]
+    }
+  ],
+  "lastRun": {
+    "checkedAt": "2026-12-15T05:08:45Z",
+    "successCount": 5,
+    "failureCount": 0,
+    "coverage": [
+      {
+        "sourceId": "freshweights",
+        "sourceName": "Fresh Weights",
+        "checkedAt": "2026-12-15T05:08:45Z",
+        "status": "ok",
+        "entries": 50,
+        "added": 8,
+        "rejected": {
+          "sourceCap": 42
+        },
+        "message": "Public feed retrieved and parsed."
+      },
+      {
+        "sourceId": "ruben-substack",
+        "sourceName": "How to AI - Ruben Hassid",
+        "checkedAt": "2026-12-15T05:08:45Z",
+        "status": "ok",
+        "entries": 20,
+        "added": 7,
+        "rejected": {
+          "outsideWindow": 13
+        },
+        "message": "Public feed retrieved and parsed."
+      },
+      {
+        "sourceId": "feedough",
+        "sourceName": "AI Enthusiasts by Feedough",
+        "checkedAt": "2026-12-15T05:08:45Z",
+        "status": "ok",
+        "entries": 20,
+        "added": 4,
+        "rejected": {
+          "outsideWindow": 16
+        },
+        "message": "Public feed retrieved and parsed."
+      },
+      {
+        "sourceId": "two-minute-papers",
+        "sourceName": "Two Minute Papers",
+        "checkedAt": "2026-12-15T05:08:45Z",
+        "status": "ok",
+        "entries": 30,
+        "added": 5,
+        "rejected": {},
+        "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
+      },
+      {
+        "sourceId": "no-priors",
+        "sourceName": "No Priors",
+        "checkedAt": "2026-12-15T05:08:45Z",
+        "status": "ok",
+        "entries": 30,
+        "added": 2,
+        "rejected": {},
+        "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
+      }
+    ]
+  }
+}

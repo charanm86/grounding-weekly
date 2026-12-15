@@ -1,0 +1,42 @@
+[
+  {
+    "id": "freshweights",
+    "name": "Fresh Weights",
+    "kind": "Launch tracker",
+    "adapter": "rss",
+    "originUrl": "https://freshweights.com/",
+    "feed": "https://freshweights.com/feed.xml"
+  },
+  {
+    "id": "ruben-substack",
+    "name": "How to AI - Ruben Hassid",
+    "kind": "Substack",
+    "adapter": "rss",
+    "originUrl": "https://ruben.substack.com/",
+    "feed": "https://ruben.substack.com/feed"
+  },
+  {
+    "id": "feedough",
+    "name": "AI Enthusiasts by Feedough",
+    "kind": "Newsletter",
+    "adapter": "rss",
+    "originUrl": "https://feedough.co/archive",
+    "feed": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml"
+  },
+  {
+    "id": "two-minute-papers",
+    "name": "Two Minute Papers",
+    "kind": "YouTube",
+    "adapter": "youtube",
+    "originUrl": "https://www.youtube.com/@TwoMinutePapers/videos",
+    "listUrl": "https://www.youtube.com/@TwoMinutePapers/videos"
+  },
+  {
+    "id": "no-priors",
+    "name": "No Priors",
+    "kind": "YouTube",
+    "adapter": "youtube",
+    "originUrl": "https://www.youtube.com/@NoPriorsPodcast",
+    "listUrl": "https://www.youtube.com/@NoPriorsPodcast/videos"
+  }
+]

@@ -111,6 +111,25 @@ h1, h2, h3 { line-height: 1.2; }
 .summary-block h4 { margin: 0 0 4px; font-size: 14px; line-height: 1.4; }
 .excerpt-label { color: var(--cp-text-muted); font-size: 12px; margin-bottom: 8px; }
 .story-summary { font-size: 16px; color: var(--cp-text-muted); overflow-wrap: anywhere; }
+.eli5-block { margin-top: 16px; padding: 14px 16px; border: 1px solid var(--cp-border); border-radius: 10px; background: var(--cp-bg-elevated); }
+.eli5-block strong { display: block; margin-bottom: 6px; font-size: 12px; color: var(--cp-accent); text-transform: uppercase; letter-spacing: .06em; }
+.eli5-block p { margin: 0; font-size: 15px; color: var(--cp-text); overflow-wrap: anywhere; }
+.ai-story .summary-block { margin-top: 16px; }
+.impact-block { margin: -4px 0 4px; }
+.impact-badge { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--cp-accent-soft); color: var(--cp-accent); border: 1px solid var(--cp-accent); }
+.impact-block p { margin: 8px 0 0; font-size: 14px; color: var(--cp-text); }
+.small-badge { padding: 0 6px; font-size: 11px; }
+.digests { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.digest-card { border: 1px solid var(--cp-border); border-left: 3px solid var(--cp-accent); border-radius: 12px; background: var(--cp-bg-elevated); padding: 18px 20px; min-width: 0; }
+.digest-card h3 { margin: 6px 0; font-size: 18px; letter-spacing: -.02em; }
+.digest-card > p:not(.eyebrow) { font-size: 14px; color: var(--cp-text-muted); }
+.digest-highlights { margin: 12px 0 0; padding-left: 20px; font-size: 13px; }
+.digest-highlights li + li { margin-top: 6px; }
+.digest-highlights a { overflow-wrap: anywhere; }
+.digest-source { color: var(--cp-text-soft); }
+.ai-health { margin-top: 24px; border: 1px solid var(--cp-border); border-radius: 12px; background: var(--cp-bg-elevated); padding: 0 20px; }
+.ai-health summary { cursor: pointer; padding: 12px 0; color: var(--cp-text-muted); font-size: 13px; }
+.ai-health ul { margin: 0 0 16px; padding-left: 0; list-style: none; display: grid; gap: 10px; font-size: 13px; color: var(--cp-text-muted); overflow-wrap: anywhere; }
 .why { margin-top: 20px; padding-left: 16px; border-left: 2px solid var(--cp-border-strong); font-size: 14px; }
 .why strong { display: block; margin-bottom: 4px; font-size: 12px; color: var(--cp-accent); }
 .evidence-strip { display: grid; grid-template-columns: 1fr 1.1fr; gap: 16px; padding: 16px 28px; border-top: 1px solid var(--cp-border); background: var(--cp-bg-elevated); }
@@ -193,6 +212,7 @@ h1, h2, h3 { line-height: 1.2; }
   .brand { font-size: 16px; gap: 8px; }
   .theme-button { padding: 8px; }
   .section-top { flex-wrap: wrap; gap: 8px; }
+  .nav a { padding: 8px 2px; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
