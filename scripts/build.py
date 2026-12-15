@@ -17,7 +17,8 @@ from pathlib import Path
 from scripts.collector import canonical_url, parse_date, safe_url, title_key
 
 ROOT = Path(__file__).resolve().parent.parent
-OUTPUTS = ("data/state.json", "site/index.html")
+AI_STATE = "data/ai_state.json"
+OUTPUTS = ("data/state.json", "site/index.html", AI_STATE)
 JOURNAL = ".refresh-transaction.json"
 THEME_SCRIPT = """\n    (() => {
       const param = new URLSearchParams(window.location.search).get("clawpilotTheme");
@@ -125,25 +126,37 @@ def validate_state(state: dict, settings: dict, sources: list[dict]) -> None:
     require(state["lastSuccessfulRefresh"] == current["refreshedAt"], "Refresh timestamp does not describe the current edition.")
 
 
+AI_TRANSCRIPT_STATUSES = {"not-applicable", "used", "blocked", "no-captions", "failed"}
+
+
 def validate_ai_state(state: dict) -> None:
     require(state.get("schemaVersion") == 1, "Unsupported AI state schema.")
     require(isinstance(state.get("items"), list), "AI items must be a list.")
     require(isinstance(state.get("digests"), list), "AI digests must be a list.")
+    seen_ids, seen_urls = set(), set()
     for item in state["items"]:
-        for key in ("id", "sourceId", "sourceName", "url", "canonicalUrl", "publishedAt", "title", "summary", "eli5"):
+        for key in ("id", "sourceId", "sourceName", "sourceKind", "url", "publishedAt", "title", "summary", "eli5"):
             require(isinstance(item.get(key), str) and bool(item[key]), f"AI story missing {key}.")
         require(len(item["title"]) <= 300, "AI story title is too long.")
-        safe_url(item["url"])
-        safe_url(item["canonicalUrl"])
+        require(len(item["summary"]) <= 400 and len(item["eli5"]) <= 600, "AI story text exceeds its limit.")
+        url = canonical_url(item["url"])
+        require(item["id"] not in seen_ids and url not in seen_urls, "An AI story was stored more than once.")
+        seen_ids.add(item["id"])
+        seen_urls.add(url)
         require(parse_date(item["publishedAt"]) is not None, "AI story has invalid publication time.")
-        impact = item.get("webIqImpact", {})
-        require(isinstance(impact.get("flagged"), bool), "AI story Web IQ flag is invalid.")
-        for key in ("badge", "whyItMatters", "rationale"):
-            require(isinstance(impact.get(key), str) and bool(impact[key]), f"AI story missing impact {key}.")
+        transcript = item.get("transcript")
+        require(isinstance(transcript, dict) and transcript.get("status") in AI_TRANSCRIPT_STATUSES, "AI story transcript status is invalid.")
+        impact = item.get("webIqImpact")
+        require(isinstance(impact, dict) and isinstance(impact.get("flagged"), bool), "AI story Web IQ flag is invalid.")
+        require(isinstance(impact.get("matchedKeywords"), list), "AI story Web IQ keywords are invalid.")
+        if impact["flagged"]:
+            require(isinstance(impact.get("whyItMatters"), str) and bool(impact["whyItMatters"]), "Flagged AI story needs a why-it-matters line.")
     for digest_item in state["digests"]:
         for key in ("id", "generatedAt", "windowStart", "windowEnd", "summary"):
             require(isinstance(digest_item.get(key), str) and bool(digest_item[key]), f"AI digest missing {key}.")
         require(isinstance(digest_item.get("highlights"), list), "AI digest highlights must be a list.")
+        for highlight in digest_item["highlights"]:
+            safe_url(highlight["url"])
         require(isinstance(digest_item.get("totalItems"), int) and digest_item["totalItems"] >= 0, "AI digest total is invalid.")
         require(
             isinstance(digest_item.get("webIqImpactCount"), int) and digest_item["webIqImpactCount"] >= 0,
@@ -162,9 +175,10 @@ def digest(text: str) -> str:
     return base64.b64encode(hashlib.sha256(text.encode("utf-8")).digest()).decode("ascii")
 
 
-def render(state: dict, settings: dict, sources: list[dict], root: Path = ROOT) -> str:
+def render(state: dict, settings: dict, sources: list[dict], root: Path = ROOT, ai_state: dict | None = None) -> str:
     validate_state(state, settings, sources)
-    ai_state = read_json(root / "data" / "ai_state.json")
+    if ai_state is None:
+        ai_state = read_json(root / AI_STATE)
     validate_ai_state(ai_state)
     template = (root / "web" / "template.html").read_text(encoding="utf-8")
     styles = (root / "web" / "styles.css").read_text(encoding="utf-8")
@@ -238,15 +252,20 @@ def workspace_lock(root: Path):
         lock.unlink()
 
 
-def publish_files(state: dict, page: str, root: Path = ROOT) -> None:
-    values = (json.dumps(state, ensure_ascii=False, indent=2) + "\n", page)
+def publish_files(state: dict, page: str, root: Path = ROOT, ai_state: dict | None = None) -> None:
+    values = {
+        "data/state.json": json.dumps(state, ensure_ascii=False, indent=2) + "\n",
+        "site/index.html": page,
+    }
+    if ai_state is not None:
+        values[AI_STATE] = json.dumps(ai_state, ensure_ascii=False, indent=2) + "\n"
     originals = {}
     for name in OUTPUTS:
         path = root.joinpath(*name.split("/"))
         originals[name] = base64.b64encode(path.read_bytes()).decode("ascii") if path.exists() else None
     atomic_write(root / JOURNAL, json.dumps(originals).encode("utf-8"))
     try:
-        for name, value in zip(OUTPUTS, values):
+        for name, value in values.items():
             atomic_write(root.joinpath(*name.split("/")), value.encode("utf-8"))
         (root / JOURNAL).unlink()
     except OSError:

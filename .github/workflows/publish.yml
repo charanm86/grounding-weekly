@@ -44,7 +44,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          python -m scripts.ai_news
+          # AI News failures keep the previous AI items and must not block the grounding refresh.
+          python -m scripts.ai_news || echo "::warning::AI News ingest failed; the previous AI News content was kept."
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "5" ]; then
             python -m scripts.refresh
           fi

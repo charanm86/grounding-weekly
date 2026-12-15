@@ -9,49 +9,55 @@ An evidence-first static site with two public tabs:
 
 Each article has one visible **Summary** section using its existing concise public-source description. Collected stories are labeled **Publisher RSS/Atom excerpt**; source-summarized archive seeds retain their original dated **Seed editorial note** label, not a claim of verbatim publisher text. The reader does not generate new prose or claim a full-article review.
 
-The static reader keeps public links, archived editions, searchable sources, topic filters, evidence caveats, light/dark themes and collection health. AI News adds daily source health, weekly digest highlights, transcript-aware YouTube summaries when available, and manual Web IQ flag overrides (`force_flag` / `force_unflag`).
+The static reader keeps public links, archived editions, searchable sources, topic filters, evidence caveats, light/dark themes and collection health. Artificial Analysis is a prominent **reference**, not evidence that a model ranks well on grounding or citations. The Grounding tab's selection rules, sources and weekly cadence are unchanged by AI News.
 
 ## Setup and operation
 
-Use Python 3.13+; the collector and builder use only the standard library. Node 24+ and an installed Chrome/Chromium/Edge are used for reader checks, not by the website.
+Use Python 3.13+; the collectors and builder use only the standard library. Node 24+ and an installed Chrome/Chromium/Edge are used for reader checks, not by the website.
 
 ```sh
 python -m unittest discover -s tests
 node --test tests/reader.test.cjs
-python -m scripts.ai_news
-python -m scripts.refresh
+python -m scripts.ai_news          # daily AI News ingest (network)
+python -m scripts.refresh          # weekly Grounding collection (network)
 python -m scripts.build --check
 python -m scripts.check_public
 node tests/browser.cjs
 python -m http.server 8000 --directory site --bind 127.0.0.1
 ```
 
-`scripts.ai_news` performs the daily AI-news ingest from the approved list only:
+`refresh` performs the real Grounding collection and builds `site/index.html`. `python -m scripts.build` rebuilds offline from saved data without changing refresh timestamps. `--check` requires the committed reader to match its source of truth. Open the local server in a browser; the HTML also works as a self-contained local file. Set `BROWSER_BIN` to an installed Chromium-family executable if the browser test cannot find one. Set `READER_URL` to the canonical Pages URL to exercise the hosted reader against the local saved snapshot; offline and synthetic safety checks still run locally.
 
-- https://freshweights.com/
-- https://ruben.substack.com/
-- https://feedough.co/archive
-- https://www.youtube.com/@TwoMinutePapers/videos
-- https://www.youtube.com/@NoPriorsPodcast
+Only `site/` is uploaded to Pages. Editable inputs are `config/site.json`, `config/sources.json`, `config/ai_sources.json`, `config/webiq_overrides.json`, `data/state.json`, `data/ai_state.json` and `web/`. Grounding snapshots remain immutable archive editions; AI News keeps rolling items plus one digest per week.
 
-It attempts YouTube transcript retrieval, generates an ELI5 for each item, applies Web IQ tagging (keyword+rationale), merges without wiping prior items, refreshes the weekly digest, and rebuilds `site/index.html`.
+## AI News tab
 
-Manual override file: `config/webiq_overrides.json`
+`python -m scripts.ai_news` collects **only** these approved sources (enforced in code; `config/ai_sources.json` cannot add others):
+
+| Source | How it is read |
+|---|---|
+| https://freshweights.com/ | Publisher RSS (`/feed.xml`) |
+| https://ruben.substack.com/ | Substack RSS (`/feed`) |
+| https://feedough.co/archive | The archive's advertised beehiiv RSS feed |
+| https://www.youtube.com/@TwoMinutePapers/videos | Public channel `/videos` page, then each new `/watch` page |
+| https://www.youtube.com/@NoPriorsPodcast | Public channel `/videos` page, then each new `/watch` page |
+
+Every request uses the Grounding collector's bounded client: `robots.txt` is checked, HTTPS only, size and time limits, no cookies or credentials. Each run keeps items published in the last 14 days, adds at most 8 new items per source (newest first), deduplicates by canonical URL and normalized title against everything stored, and keeps up to 600 items.
+
+- **ELI5:** every item gets a deterministic Explain-like-I'm-5 line (an everyday analogy plus why someone would care), generated from its title and summary. No AI API or key is used.
+- **YouTube transcripts:** a transcript is attempted for every new video, but YouTube's `robots.txt` disallows its caption and feed endpoints (`/api/`, `/feeds/videos.xml`), so the collector does not fetch them. The card says so, and the summary and ELI5 use the cleaned video description instead (links, sponsor reads and chapter markers removed). If the robots policy ever permits the caption URL, the transcript is used automatically.
+- **Web IQ impact:** a word-boundary keyword rubric flags items about web search, grounding, deep research, browser/computer-use agents, retrieval, crawling/indexing, citations, web data extraction, tool protocols (MCP) or search providers, plus agents combined with live-web context. Flagged cards show a **Web IQ impact** badge and a one-line why-it-matters; the matched keywords are under "How this was tagged". The rubric and overrides are re-applied to all stored items on every run.
+- **Weekly digest:** one digest per Monday-Sunday week (Asia/Kolkata), refreshed by each daily run. The tab shows this week so far and last week's complete digest, with Web IQ-flagged items listed first. `python -m scripts.ai_news --digest-only` re-tags items and rebuilds digests from stored content without network access.
+- **Failures:** each source fails independently and is listed under "AI source health". Earlier items are never removed because a source failed. If all five fail, nothing is written and the previous site stays. In the workflow, an AI News failure is logged as a warning and does not block the Grounding refresh or deployment.
+
+Manual Web IQ overrides live in `config/webiq_overrides.json`. Match by `url` or case-insensitive `titleContains`; every rule needs a `reason`, which becomes the card's why-it-matters line for `force_flag`. `force_unflag` wins if both match. Run `python -m scripts.ai_news --digest-only` (or wait for the next daily run) to apply changes.
 
 ```json
 {
-  "force_flag": [{ "url": "https://example.com/post", "reason": "Direct Web IQ relevance." }],
-  "force_unflag": [{ "titleContains": "funding round", "reason": "Business-only update." }]
+  "force_flag": [{ "url": "https://example.com/post", "reason": "New grounding API that competes with ours." }],
+  "force_unflag": [{ "titleContains": "funding round", "reason": "Business news only." }]
 }
 ```
-
-`scripts.refresh` keeps the existing grounding report generation logic unchanged and rebuilds `site/index.html` from collected grounding data.
-
-`python -m scripts.build --check` requires the committed reader to match source data. Open the local server in a browser; the HTML also works as a self-contained local file. Set `BROWSER_BIN` to an installed Chromium-family executable if the browser test cannot find one. Set `READER_URL` to the canonical Pages URL to exercise the hosted reader against the local saved snapshot; offline and synthetic safety checks still run locally.
-
-Only `site/` is uploaded to Pages. Editable inputs are `config/site.json`, `config/sources.json`, `config/ai_sources.json`, `config/webiq_overrides.json`, `data/state.json`, `data/ai_state.json`, and `web/`.
-
-Grounding snapshots remain immutable archive editions. AI News state stores rolling items and weekly digests.
 
 ## Pages, daily AI ingest, and Friday grounding refresh
 

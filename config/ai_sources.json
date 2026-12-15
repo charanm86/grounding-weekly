@@ -2,36 +2,41 @@
   {
     "id": "freshweights",
     "name": "Fresh Weights",
+    "kind": "Launch tracker",
+    "adapter": "rss",
     "originUrl": "https://freshweights.com/",
-    "feed": "https://freshweights.com/feed.xml",
-    "kind": "Website"
+    "feed": "https://freshweights.com/feed.xml"
   },
   {
     "id": "ruben-substack",
-    "name": "Ruben Substack",
+    "name": "How to AI - Ruben Hassid",
+    "kind": "Substack",
+    "adapter": "rss",
     "originUrl": "https://ruben.substack.com/",
-    "feed": "https://ruben.substack.com/feed",
-    "kind": "Substack"
+    "feed": "https://ruben.substack.com/feed"
   },
   {
-    "id": "feedough-archive",
-    "name": "Feedough Archive",
+    "id": "feedough",
+    "name": "AI Enthusiasts by Feedough",
+    "kind": "Newsletter",
+    "adapter": "rss",
     "originUrl": "https://feedough.co/archive",
-    "feed": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
-    "kind": "Newsletter"
+    "feed": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml"
   },
   {
     "id": "two-minute-papers",
     "name": "Two Minute Papers",
+    "kind": "YouTube",
+    "adapter": "youtube",
     "originUrl": "https://www.youtube.com/@TwoMinutePapers/videos",
-    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg",
-    "kind": "YouTube"
+    "listUrl": "https://www.youtube.com/@TwoMinutePapers/videos"
   },
   {
-    "id": "no-priors-podcast",
-    "name": "No Priors Podcast",
+    "id": "no-priors",
+    "name": "No Priors",
+    "kind": "YouTube",
+    "adapter": "youtube",
     "originUrl": "https://www.youtube.com/@NoPriorsPodcast",
-    "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSI7h9hydQ40K5MJHnCrQvw",
-    "kind": "YouTube"
+    "listUrl": "https://www.youtube.com/@NoPriorsPodcast/videos"
   }
 ]

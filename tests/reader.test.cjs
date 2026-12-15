@@ -74,14 +74,15 @@ test("ai news filtering supports source and webiq-only views", () => {
   const ai = {
     schemaVersion: 1,
     items: [
-      { title: "A", summary: "S", eli5: "E", sourceName: "Src 1", webIqImpact: { flagged: true, badge: "Web IQ impact", whyItMatters: "Why" } },
-      { title: "B", summary: "S2", eli5: "E2", sourceName: "Src 2", webIqImpact: { flagged: false, badge: "General AI update", whyItMatters: "Why not" } },
+      { title: "A", summary: "S", eli5: "E", sourceName: "Src 1", webIqImpact: { flagged: true, matchedKeywords: ["grounding"], whyItMatters: "Why" } },
+      { title: "B", summary: "S2", eli5: "E2", sourceName: "Src 2", webIqImpact: { flagged: false, matchedKeywords: [], whyItMatters: "" } },
     ],
   };
   assert.equal(reader.filterAiStories(ai, "", "all").length, 2);
   assert.equal(reader.filterAiStories(ai, "", "webiq").length, 1);
   assert.equal(reader.filterAiStories(ai, "", "Src 2").length, 1);
-  assert.equal(reader.filterAiStories(ai, "why not", "all").length, 1);
+  assert.equal(reader.filterAiStories(ai, "grounding", "all").length, 1);
+  assert.equal(reader.filterAiStories(ai, "web iq impact", "all").length, 1);
 });
 
 test("grounding template keeps summary label and ai template exposes eli5 + impact fields", () => {
@@ -93,7 +94,7 @@ test("grounding template keeps summary label and ai template exposes eli5 + impa
   assert.equal((story.match(/data-field="excerpt"/gu) || []).length, 1);
   assert.equal((story.match(/data-field="excerptLabel"/gu) || []).length, 1);
   assert.match(aiStory, /data-field="eli5"/u);
-  assert.match(aiStory, /data-field="impactBadge"/u);
+  assert.match(aiStory, /class="impact-badge">Web IQ impact</u);
   assert.match(aiStory, /data-field="impactWhy"/u);
 });
 

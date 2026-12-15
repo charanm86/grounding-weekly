@@ -68,12 +68,16 @@
           </section>
           <section id="ai-news-view" aria-labelledby="ai-news-heading" hidden>
             <div class="section-top">
-              <h2 id="ai-news-heading">AI news</h2>
+              <h2 id="ai-news-heading">AI News</h2>
               <span class="result-count mono" id="ai-news-count" role="status" aria-live="polite"></span>
             </div>
             <p class="section-description" id="ai-news-description"></p>
-            <div class="digest-card" id="ai-digest"></div>
+            <div id="ai-digests" class="digests"></div>
             <div id="ai-story-list" class="stories"></div>
+            <details class="ai-health">
+              <summary>AI source health</summary>
+              <ul id="ai-health-list"></ul>
+            </details>
           </section>
           <section id="archive-view" aria-labelledby="archive-heading" hidden>
             <div class="section-top">
@@ -155,7 +159,7 @@
     </article>
   </template>
   <template id="ai-story-template">
-    <article class="story">
+    <article class="story ai-story">
       <div class="story-content">
         <div class="story-tags">
           <span class="tag accent" data-field="sourceName"></span>
@@ -163,20 +167,24 @@
           <span class="small muted" data-field="publishedAt"></span>
         </div>
         <h3 data-field="title"></h3>
-        <p class="story-summary" data-field="summary"></p>
+        <div class="impact-block" data-field="impact" hidden>
+          <span class="impact-badge">Web IQ impact</span>
+          <p data-field="impactWhy"></p>
+        </div>
         <div class="eli5-block">
-          <strong>ELI5</strong>
+          <strong>Explain like I'm 5</strong>
           <p data-field="eli5"></p>
         </div>
-        <div class="impact-block">
-          <span class="impact-badge" data-field="impactBadge"></span>
-          <p data-field="impactWhy"></p>
+        <div class="summary-block">
+          <h4>Summary</h4>
+          <p class="story-summary" data-field="summary"></p>
         </div>
       </div>
       <div class="evidence-strip">
         <div><small>Original source</small><a data-field="sourceLink" target="_blank" rel="noopener noreferrer"></a></div>
         <div><small>Transcript</small><span class="status-text" data-field="transcriptStatus"></span></div>
       </div>
+      <details class="story-notes"><summary>How this was tagged</summary><p data-field="impactRationale"></p></details>
     </article>
   </template>
   <script id="briefing-data" type="application/json">@@DATA@@</script>
