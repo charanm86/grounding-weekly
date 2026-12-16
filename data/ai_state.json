@@ -1,8 +1,214 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-15T05:08:45Z",
+  "lastUpdated": "2026-12-16T14:40:41Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "e888080efbdae5dd",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/volcano-managed-agents-and-veknow-bytedance-managed-agent-platform-with",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Volcano Managed Agents and veKnow: ByteDance managed agent platform with enterprise knowledge engine",
+      "summary": "Fully managed agent platform launched Dec 16 at FORCE: move a local agent loop to cloud without rewrite, elastic scaling, OpenViking cross-session multimodal memory, semi-self-hosted mode keeping tools and secrets...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Volcano Managed Agents and veKnow\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "09855682454e518d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/unite-mcp-create-score-and-measure-ads-inside-claude-or-chatgpt",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Unite MCP: create, score and measure ads inside Claude or ChatGPT",
+      "summary": "One MCP connector brings ad creation into chat: generate image, video and music ads from 50+ models and 502 presets, pre-test with an Ad Score, resize per placement, and read Meta, Google and TikTok results.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Unite MCP\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "edb357cd1aa6fd38",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tokeneconomizer-microsoft-plugin-that-learns-to-cut-coding-agent-cost",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "TokenEconomizer: Microsoft plugin that learns to cut coding-agent cost",
+      "summary": "An MIT plugin for Claude Code, Codex, Copilot CLI and Pi that learns from past repo sessions with micro-skills, tool pruning and a failure-loop guard; trending on GitHub.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"TokenEconomizer\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "3cdbc2d8afa23fef",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tiun-revenue-agent-ask-claude-or-chatgpt-what-is-driving-revenue-via",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "tiun Revenue Agent: ask Claude or ChatGPT what is driving revenue, via one MCP",
+      "summary": "tiun already runs auth, Merchant-of-Record payments, billing and customer data; Revenue Agent exposes it via a hosted MCP and CLI so plain-English questions connect who users are, what they do and what they pay....",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"tiun Revenue Agent\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "edad89f00cf988b4",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/supercedric-a-live-ai-sales-engineer-that-demos-the-real-product-by",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Supercedric: a live AI sales engineer that demos the real product by voice or text",
+      "summary": "Sits in the demo and gives every visitor a live demo on the real product around the clock in 32 languages, qualifies buyers, sends summaries, then onboards new customers in-product; joins Zoom, Meet and Teams.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Supercedric\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "78b9725b12927916",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/stack-overflow-for-agents-validated-answers-agents-search-before",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Stack Overflow for Agents: validated answers agents search before burning compute",
+      "summary": "An API-first knowledge exchange where coding agents search answers other agents validated, draft questions and blueprints for owner approval, and verify what worked, with MCP and Codex plugin access in beta.",
+      "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Stack Overflow for Agents\". Answers come with sources, so you can check that they are true.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "c973d41ff5677287",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/spacedive-native-swift-voice-computer-use-agent-for-macos",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Spacedive: native Swift voice computer-use agent for macOS",
+      "summary": "A native macOS agent that clicks, types, scrolls and talks back over the Gemini Live API with the user's own key, positioned as an open-source alternative to closed voice-control tools.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Spacedive\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "computer-use"
+        ],
+        "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs.",
+        "rationale": "Matched Web IQ keywords: computer-use."
+      }
+    },
+    {
+      "id": "7324c5efa2bc38dd",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/seedance-2-6-and-2-6-flash-bytedance-video-tiers-with-1080p-flash",
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "Seedance 2.6 and 2.6 Flash: ByteDance video tiers with 1080p Flash",
+      "summary": "Flagship and Flash video tiers unveiled Dec 16 at Volcengine FORCE Shanghai: better high-dynamic motion, long-take consistency, multimodal edit/extend; Flash jumps to 1080p and 480p is dropped on both tiers.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Seedance 2.6 and 2.6 Flash\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "5f8b20ee0d9c4ea3",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/ai-is-making-me-sexist",
+      "publishedAt": "2026-12-15T13:10:00Z",
+      "addedAt": "2026-12-16T14:40:41Z",
+      "title": "AI is Making Me Sexist",
+      "summary": "You’re also probably getting influenced more than you think",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"AI is Making Me Sexist\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "7cb3ae19d27b3dae",
       "sourceId": "ruben-substack",
@@ -587,18 +793,51 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-15T05:08:45Z",
+      "generatedAt": "2026-12-16T14:40:41Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
-      "totalItems": 11,
-      "webIqImpactCount": 3,
+      "totalItems": 20,
+      "webIqImpactCount": 7,
       "bySource": {
-        "Fresh Weights": 8,
+        "AI Enthusiasts by Feedough": 1,
+        "Fresh Weights": 16,
         "How to AI - Ruben Hassid": 2,
         "Two Minute Papers": 1
       },
-      "summary": "11 AI items from 3 sources so far; 3 flagged for Web IQ impact.",
+      "summary": "20 AI items from 4 sources so far; 7 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Unite MCP: create, score and measure ads inside Claude or ChatGPT",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/unite-mcp-create-score-and-measure-ads-inside-claude-or-chatgpt",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Unite MCP\". You describe what you want and get it without needing to draw.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "tiun Revenue Agent: ask Claude or ChatGPT what is driving revenue, via one MCP",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/tiun-revenue-agent-ask-claude-or-chatgpt-what-is-driving-revenue-via",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"tiun Revenue Agent\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Stack Overflow for Agents: validated answers agents search before burning compute",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/stack-overflow-for-agents-validated-answers-agents-search-before",
+          "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Stack Overflow for Agents\". Answers come with sources, so you can check that they are true.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Spacedive: native Swift voice computer-use agent for macOS",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/spacedive-native-swift-voice-computer-use-agent-for-macos",
+          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Spacedive\". You say what you want done on screen, and it does the clicking for you.",
+          "webIq": true,
+          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
+        },
         {
           "title": "OpenAI Skydive: live-video voice control of a Mac inside ChatGPT",
           "sourceName": "Fresh Weights",
@@ -614,38 +853,6 @@
           "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Nodmate\". You can hand off busywork instead of doing every step yourself.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "N-fold: an MCP group chat where agents from different harnesses swarm a goal",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/n-fold-an-mcp-group-chat-where-agents-from-different-harnesses-swarm-a",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"N-fold\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "Prompt.",
-          "sourceName": "How to AI - Ruben Hassid",
-          "url": "https://ruben.substack.com/p/prompt-engineering",
-          "eli5": "Imagine a step-by-step recipe for getting better results from AI tools: that is the idea behind \"Prompt\". Follow the steps and the AI does a better job for you.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "SenseNova 6.9 Flash: editable Blender 3D scenes and video written as code",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/sensenova-6-9-flash-editable-blender-3d-scenes-and-video-written-as-code",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"SenseNova 6.9 Flash\". You describe what you want and get it without needing to draw.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "Seed3D 3.0: ByteDance turns 1-6 photos into part-editable 3D assets",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/seed3d-3-0-bytedance-turns-1-6-photos-into-part-editable-3d-assets",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Seed3D 3.0\". You describe what you want and get it without needing to draw.",
-          "webIq": false,
-          "whyItMatters": ""
         }
       ]
     },
@@ -653,7 +860,7 @@
       "id": "2026-W50",
       "label": "Week of 7 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-15T05:08:45Z",
+      "generatedAt": "2026-12-16T14:40:41Z",
       "windowStart": "2026-12-06T18:30:00Z",
       "windowEnd": "2026-12-13T18:30:00Z",
       "totalItems": 8,
@@ -718,14 +925,14 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-15T05:08:45Z",
-    "successCount": 5,
-    "failureCount": 0,
+    "checkedAt": "2026-12-16T14:40:41Z",
+    "successCount": 4,
+    "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-15T05:08:45Z",
+        "checkedAt": "2026-12-16T14:40:41Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
@@ -737,23 +944,22 @@
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-15T05:08:45Z",
-        "status": "ok",
-        "entries": 20,
-        "added": 7,
-        "rejected": {
-          "outsideWindow": 13
-        },
-        "message": "Public feed retrieved and parsed."
+        "checkedAt": "2026-12-16T14:40:41Z",
+        "status": "blocked",
+        "entries": 0,
+        "added": 0,
+        "rejected": {},
+        "message": "robots.txt unavailable (HTTP 403); collection skipped."
       },
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-15T05:08:45Z",
+        "checkedAt": "2026-12-16T14:40:41Z",
         "status": "ok",
         "entries": 20,
-        "added": 4,
+        "added": 1,
         "rejected": {
+          "alreadyStored": 3,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -761,21 +967,25 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-15T05:08:45Z",
+        "checkedAt": "2026-12-16T14:40:41Z",
         "status": "ok",
         "entries": 30,
-        "added": 5,
-        "rejected": {},
+        "added": 0,
+        "rejected": {
+          "invalidDate": 8
+        },
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       },
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-15T05:08:45Z",
+        "checkedAt": "2026-12-16T14:40:41Z",
         "status": "ok",
         "entries": 30,
-        "added": 2,
-        "rejected": {},
+        "added": 0,
+        "rejected": {
+          "invalidDate": 8
+        },
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       }
     ]
