@@ -1,8 +1,190 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-16T14:40:41Z",
+  "lastUpdated": "2026-12-17T10:13:09Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "99a438ecea1f2916",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/workbuddy-enterprise-aicc-tencent-confidential-computing-models-for",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "WorkBuddy Enterprise AICC: Tencent confidential-computing models for sensitive office data",
+      "summary": "GLM-5.3, GLM-5.2 and DeepSeek-V4.1-Flash running on Tencent Cloud trusted inference: encrypt client-side, decrypt only inside a TEE, re-encrypt on exit; admins can pin teams to confidential models.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"WorkBuddy Enterprise AICC\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "32d36132247b422d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/willow-notetaker-meeting-notes-without-a-bot-joining-the-call",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "Willow Notetaker: meeting notes without a bot joining the call",
+      "summary": "Mac app capturing microphone and system audio locally, detecting meetings, and producing live speaker-separated transcripts, summaries and action items reachable from other AI tools via MCP.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Willow Notetaker\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "0d8cfd226bfa411a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/stoic-browser-a-signed-in-workspace-per-agent-credentials-never-shown",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "Stoic Browser: a signed-in workspace per agent, credentials never shown to the model",
+      "summary": "Desktop browser where each product gets an isolated workspace with its own logins, cookies and history; coding CLIs and local models chat per tab and an MCP server drives workspaces under presets and expiring...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stoic Browser\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "ae9da65d3dcdec73",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sparrowcrm-unified-context-ai-crm-from-the-surveysparrow-team",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "SparrowCRM: unified-context AI CRM from the SurveySparrow team",
+      "summary": "AI-first CRM that fills records automatically from calls, emails, notes and meetings; a research agent briefs reps before each call while agents handle follow-ups, hygiene and lead routing.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"SparrowCRM\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "research agent"
+        ],
+        "whyItMatters": "Deep-research agents are among the heaviest consumers of web grounding.",
+        "rationale": "Matched Web IQ keywords: research agent."
+      }
+    },
+    {
+      "id": "d4c4d23c20d79658",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/siri-llm-route-siri-to-a-self-chosen-llm-no-server-needed",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "siri-llm: route Siri to a self-chosen LLM, no server needed",
+      "summary": "JavaScript module for Surge, Loon, Quantumult X, Stash and Shadowrocket redirecting Siri Q&A, image generation, writing tools and visual intelligence to a user-chosen LLM provider.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"siri-llm\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "062e5a78263777b1",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sign-in-with-claude-beta-anthropic-becomes-an-identity-provider-for",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "Sign in with Claude beta: Anthropic becomes an identity provider for plugins and apps",
+      "summary": "OIDC plus PKCE login with a Claude account across 22 launch partners including Airtable, Supabase, Vercel and Zapier, on Free to Team plans; authentication only, no credits.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Sign in with Claude beta\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "5c8533a9e7aec1d0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/popost-turn-a-viral-post-link-into-an-editable-project-inside-coding",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "Popost: turn a viral post link into an editable project inside coding agents",
+      "summary": "Agent skill and CLI for 20+ coding agents: paste a TikTok, Instagram or YouTube link and remake it as an editable project from 200+ templates.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Popost\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f564d9c349673be2",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/polyact-parallel-coding-agent-whose-threads-share-one-log",
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "addedAt": "2026-12-17T10:13:09Z",
+      "title": "PolyAct: parallel coding agent whose threads share one log",
+      "summary": "Apache-2.0 CLI forked from Codex CLI; parallel threads share context while a scheduler assigns and reviews work.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"PolyAct\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "e888080efbdae5dd",
       "sourceId": "freshweights",
@@ -793,19 +975,43 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-16T14:40:41Z",
+      "generatedAt": "2026-12-17T10:13:09Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
-      "totalItems": 20,
-      "webIqImpactCount": 7,
+      "totalItems": 28,
+      "webIqImpactCount": 10,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 16,
+        "Fresh Weights": 24,
         "How to AI - Ruben Hassid": 2,
         "Two Minute Papers": 1
       },
-      "summary": "20 AI items from 4 sources so far; 7 flagged for Web IQ impact.",
+      "summary": "28 AI items from 4 sources so far; 10 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Willow Notetaker: meeting notes without a bot joining the call",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/willow-notetaker-meeting-notes-without-a-bot-joining-the-call",
+          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Willow Notetaker\". You can simply speak to it instead of typing.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Stoic Browser: a signed-in workspace per agent, credentials never shown to the model",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/stoic-browser-a-signed-in-workspace-per-agent-credentials-never-shown",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stoic Browser\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "SparrowCRM: unified-context AI CRM from the SurveySparrow team",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/sparrowcrm-unified-context-ai-crm-from-the-surveysparrow-team",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"SparrowCRM\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Deep-research agents are among the heaviest consumers of web grounding."
+        },
         {
           "title": "Unite MCP: create, score and measure ads inside Claude or ChatGPT",
           "sourceName": "Fresh Weights",
@@ -829,30 +1035,6 @@
           "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Stack Overflow for Agents\". Answers come with sources, so you can check that they are true.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "Spacedive: native Swift voice computer-use agent for macOS",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/spacedive-native-swift-voice-computer-use-agent-for-macos",
-          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Spacedive\". You say what you want done on screen, and it does the clicking for you.",
-          "webIq": true,
-          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
-        },
-        {
-          "title": "OpenAI Skydive: live-video voice control of a Mac inside ChatGPT",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/openai-skydive-live-video-voice-control-of-a-mac-inside-chatgpt",
-          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"OpenAI Skydive\". You can simply speak to it instead of typing.",
-          "webIq": true,
-          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
-        },
-        {
-          "title": "Nodmate: one calm approval inbox for every agent a team runs",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/nodmate-one-calm-approval-inbox-for-every-agent-a-team-runs",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Nodmate\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         }
       ]
     },
@@ -860,7 +1042,7 @@
       "id": "2026-W50",
       "label": "Week of 7 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-16T14:40:41Z",
+      "generatedAt": "2026-12-17T10:13:09Z",
       "windowStart": "2026-12-06T18:30:00Z",
       "windowEnd": "2026-12-13T18:30:00Z",
       "totalItems": 8,
@@ -925,14 +1107,14 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-16T14:40:41Z",
+    "checkedAt": "2026-12-17T10:13:09Z",
     "successCount": 4,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-16T14:40:41Z",
+        "checkedAt": "2026-12-17T10:13:09Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
@@ -944,7 +1126,7 @@
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-16T14:40:41Z",
+        "checkedAt": "2026-12-17T10:13:09Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -954,12 +1136,12 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-16T14:40:41Z",
+        "checkedAt": "2026-12-17T10:13:09Z",
         "status": "ok",
         "entries": 20,
-        "added": 1,
+        "added": 0,
         "rejected": {
-          "alreadyStored": 3,
+          "alreadyStored": 4,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -967,7 +1149,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-16T14:40:41Z",
+        "checkedAt": "2026-12-17T10:13:09Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -979,7 +1161,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-16T14:40:41Z",
+        "checkedAt": "2026-12-17T10:13:09Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
