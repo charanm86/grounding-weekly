@@ -1,8 +1,233 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-17T10:13:09Z",
+  "lastUpdated": "2026-12-18T09:54:41Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "0088f782b2a99e3c",
+      "sourceId": "ruben-substack",
+      "sourceName": "How to AI - Ruben Hassid",
+      "sourceKind": "Substack",
+      "url": "https://ruben.substack.com/p/skydive",
+      "publishedAt": "2026-12-18T03:55:27Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Dive.",
+      "summary": "[Skydive] in the future.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Dive\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dc62477ae6d5fea2",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/worldatlas-unified-benchmark-for-world-generation-across-44-models",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "WorldAtlas: unified benchmark for world generation across 44 models",
+      "summary": "Benchmark mapping 5,000 image-conditioned world specs, 960 memory inputs and 4,961 reference videos onto each model's native interface, scoring quality, consistency, physical plausibility and controllability.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"WorldAtlas\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ddb5daffb7623b08",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/whiteboard-yc-w26-code-review-for-the-10k-line-pr-as-interactive-rfcs",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Whiteboard (YC W26): code review for the 10k-line PR as interactive RFCs",
+      "summary": "Whiteboard turns pull requests into visual, interactive RFCs with videos, architecture diagrams and zoomable line diffs; agents push traces and verification evidence via CLI or MCP.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Whiteboard (YC W26)\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "3b663a4b93069007",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/transmit-agentic-labs-profiling-offensive-ai-agents-in-live-sessions",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Transmit Agentic Labs: profiling offensive AI agents in live sessions",
+      "summary": "Transmit Security acquired RainGuard AI and launched Transmit Agentic Labs to profile offensive agentic platforms, deepfakes and in-session threats, feeding its Agentic Trust detection and Agent Identity Firewall...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Transmit Agentic Labs\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "300972112c8d60f6",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/streamduo-4b-8b-streaming-video-models-that-caption-the-past-and-watch",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "StreamDuo-4B/8B: streaming video models that caption the past and watch the present",
+      "summary": "PolyU VCLab released 4B and 8B Qwen3-VL-based streaming video models trained by complementary on-policy self-distillation, plus code and a 56K dataset.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"StreamDuo-4B/8B\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e46882f15c1e7ccf",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/so101-safety-snap-packaged-protective-stop-for-ros-2-robot-fleets",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "so101-safety: snap-packaged protective stop for ROS 2 robot fleets",
+      "summary": "Canonical's Ubuntu robotics demo part 2 adds so101-safety, a protective-stop command filter snap for SO-101 leader-follower arms, and shows Landscape rolling it out to a QA fleet.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"so101-safety\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ea5614f0f82d357c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/search-everything-by-context-dev-one-search-api-for-web-news-papers",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Search Everything by Context.dev: one search API for web, news, papers, people and companies",
+      "summary": "One endpoint with an index selector for web, news, scholar, people and companies, a uniform ranked-link format, keyless basic web search, hosted MCP and 1,000 free credits a month.",
+      "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Search Everything by Context.dev\". Answers come with sources, so you can check that they are true.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp",
+          "search api"
+        ],
+        "whyItMatters": "Changes or competes with the web search that grounds AI answers.",
+        "rationale": "Matched Web IQ keywords: mcp, search api."
+      }
+    },
+    {
+      "id": "f936122a38516869",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/relic-y2k-20b-chat-open-20b-model-that-only-knows-the-pre-2000-world",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Relic-Y2K-20B-Chat: open 20B model that only knows the pre-2000 world",
+      "summary": "General Reasoning's first point-in-time model: 20B dense, 131k context, Apache 2.0, pretrained only on text written before 1 January 2000, with BackSearch over the 1999 web and a hosted chat demo.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Relic-Y2K-20B-Chat\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "3cf1c5353b7530ff",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/project-alicization-alice-open-full-duplex-voice-companion-runtime",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Project Alicization / ALICE: open full-duplex voice companion runtime",
+      "summary": "Apache-2.0 modular voice runtime that drafts speech speculatively, holds external writes until the user yields the floor, and delegates long jobs to coding agents; long-term memory and trilingual TTS weights...",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Project Alicization / ALICE\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b4356e2bb582c2c7",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/why-i-m-scared-of-openai-s-new-releases",
+      "publishedAt": "2026-12-17T13:00:00Z",
+      "addedAt": "2026-12-18T09:54:41Z",
+      "title": "Why I’m Scared of OpenAI's New Releases",
+      "summary": "And what people are not talking enough about Astra 6.3 and skydive",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Why I’m Scared of OpenAI's New Releases\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "99a438ecea1f2916",
       "sourceId": "freshweights",
@@ -975,19 +1200,35 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-17T10:13:09Z",
+      "generatedAt": "2026-12-18T09:54:41Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
-      "totalItems": 28,
-      "webIqImpactCount": 10,
+      "totalItems": 38,
+      "webIqImpactCount": 12,
       "bySource": {
-        "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 24,
-        "How to AI - Ruben Hassid": 2,
+        "AI Enthusiasts by Feedough": 2,
+        "Fresh Weights": 32,
+        "How to AI - Ruben Hassid": 3,
         "Two Minute Papers": 1
       },
-      "summary": "28 AI items from 4 sources so far; 10 flagged for Web IQ impact.",
+      "summary": "38 AI items from 4 sources so far; 12 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Whiteboard (YC W26): code review for the 10k-line PR as interactive RFCs",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/whiteboard-yc-w26-code-review-for-the-10k-line-pr-as-interactive-rfcs",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Whiteboard (YC W26)\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Search Everything by Context.dev: one search API for web, news, papers, people and companies",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/search-everything-by-context-dev-one-search-api-for-web-news-papers",
+          "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Search Everything by Context.dev\". Answers come with sources, so you can check that they are true.",
+          "webIq": true,
+          "whyItMatters": "Changes or competes with the web search that grounds AI answers."
+        },
         {
           "title": "Willow Notetaker: meeting notes without a bot joining the call",
           "sourceName": "Fresh Weights",
@@ -1019,22 +1260,6 @@
           "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Unite MCP\". You describe what you want and get it without needing to draw.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "tiun Revenue Agent: ask Claude or ChatGPT what is driving revenue, via one MCP",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tiun-revenue-agent-ask-claude-or-chatgpt-what-is-driving-revenue-via",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"tiun Revenue Agent\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "Stack Overflow for Agents: validated answers agents search before burning compute",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/stack-overflow-for-agents-validated-answers-agents-search-before",
-          "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"Stack Overflow for Agents\". Answers come with sources, so you can check that they are true.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         }
       ]
     },
@@ -1042,7 +1267,7 @@
       "id": "2026-W50",
       "label": "Week of 7 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-17T10:13:09Z",
+      "generatedAt": "2026-12-18T09:54:41Z",
       "windowStart": "2026-12-06T18:30:00Z",
       "windowEnd": "2026-12-13T18:30:00Z",
       "totalItems": 8,
@@ -1107,14 +1332,14 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-17T10:13:09Z",
-    "successCount": 4,
-    "failureCount": 1,
+    "checkedAt": "2026-12-18T09:54:41Z",
+    "successCount": 3,
+    "failureCount": 2,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-17T10:13:09Z",
+        "checkedAt": "2026-12-18T09:54:41Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
@@ -1126,22 +1351,25 @@
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-17T10:13:09Z",
-        "status": "blocked",
-        "entries": 0,
-        "added": 0,
-        "rejected": {},
-        "message": "robots.txt unavailable (HTTP 403); collection skipped."
+        "checkedAt": "2026-12-18T09:54:41Z",
+        "status": "ok",
+        "entries": 20,
+        "added": 1,
+        "rejected": {
+          "alreadyStored": 6,
+          "outsideWindow": 13
+        },
+        "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-17T10:13:09Z",
+        "checkedAt": "2026-12-18T09:54:41Z",
         "status": "ok",
         "entries": 20,
-        "added": 0,
+        "added": 1,
         "rejected": {
-          "alreadyStored": 4,
+          "alreadyStored": 3,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -1149,26 +1377,22 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-17T10:13:09Z",
-        "status": "ok",
-        "entries": 30,
+        "checkedAt": "2026-12-18T09:54:41Z",
+        "status": "failed",
+        "entries": 0,
         "added": 0,
-        "rejected": {
-          "invalidDate": 8
-        },
-        "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
+        "rejected": {},
+        "message": "CollectionError: Stopped after a video page failed (HTTPError)."
       },
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-17T10:13:09Z",
-        "status": "ok",
-        "entries": 30,
+        "checkedAt": "2026-12-18T09:54:41Z",
+        "status": "failed",
+        "entries": 0,
         "added": 0,
-        "rejected": {
-          "invalidDate": 8
-        },
-        "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
+        "rejected": {},
+        "message": "CollectionError: Stopped after a video page failed (HTTPError)."
       }
     ]
   }

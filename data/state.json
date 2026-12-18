@@ -1,8 +1,233 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-12-12",
-  "lastSuccessfulRefresh": "2026-12-11T19:59:39Z",
+  "currentEditionId": "2026-12-18",
+  "lastSuccessfulRefresh": "2026-12-18T09:54:43Z",
   "editions": [
+    {
+      "id": "2026-12-18",
+      "date": "2026-12-18",
+      "name": "Weekly briefing - 2026-12-18",
+      "origin": "collected",
+      "outcome": "stories",
+      "refreshedAt": "2026-12-18T09:54:43Z",
+      "windowStart": "2026-12-11T09:54:42Z",
+      "windowEnd": "2026-12-18T09:54:42Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 1474,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 16,
+            "outsideWindow": 1458
+          },
+          "bytes": 907346,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 6,
+            "outsideWindow": 14
+          },
+          "bytes": 568896,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 9
+          },
+          "bytes": 161819,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 27,
+            "outsideWindow": 3
+          },
+          "bytes": 101941,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 923381,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 2778780,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 3,
+            "outsideWindow": 17
+          },
+          "bytes": 552101,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10,
+            "outsideWindow": 10
+          },
+          "bytes": 943881,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 45498,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2026-12-18T09:54:42Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 9
+          },
+          "bytes": 82887,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2026-12-18T09:54:43Z",
+          "status": "ok",
+          "entries": 55,
+          "eligible": 2,
+          "selected": 2,
+          "rejected": {
+            "offTopic": 27,
+            "notNewPreprint": 26
+          },
+          "bytes": 127212,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": [
+        {
+          "id": "256cab1d49aa1916",
+          "sourceId": "arxiv-ir",
+          "kind": "Research / preprint",
+          "topic": "Web grounding",
+          "publishedAt": "2026-12-18T05:00:00Z",
+          "title": "From Relevance to Utility: Yuanbao Search for LLM Agents",
+          "excerpt": "arXiv:2612.29115v1 Announce Type: new Abstract: Yuanbao Search is a Tencent-built search engine designed for LLM agents rather than human browsing. Conventional search systems primarily optimize human-centric...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "search engine"
+          ],
+          "evidence": "Preprint; peer review not established",
+          "url": "https://arxiv.org/abs/2612.29115",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. A preprint is research, not a verified product capability or a claim of peer review."
+        },
+        {
+          "id": "d77e98f03e1fcc8d",
+          "sourceId": "arxiv-ir",
+          "kind": "Research / preprint",
+          "topic": "Evaluation",
+          "publishedAt": "2026-12-18T05:00:00Z",
+          "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+          "excerpt": "arXiv:2612.28703v1 Announce Type: new Abstract: As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "benchmark",
+            "live-web"
+          ],
+          "evidence": "Preprint; peer review not established",
+          "url": "https://arxiv.org/abs/2612.28703",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. A preprint is research, not a verified product capability or a claim of peer review."
+        },
+        {
+          "id": "e806a7025fb8f116",
+          "sourceId": "data-science-collective",
+          "kind": "Analysis / discovery",
+          "topic": "Deep research",
+          "publishedAt": "2026-12-16T10:51:20Z",
+          "title": "Best AI Agent Platforms for Production Compared: Bedrock AgentCore, Vertex AI Agent Engine…",
+          "excerpt": "Best AI Agent Platforms for Production Compared: Bedrock AgentCore, Vertex AI Agent Engine, LangGraph Platform, Temporal and Trigger.dev (2027) Imagine a research agent that makes 40 LLM and tool calls and crashes on...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "research agent"
+          ],
+          "evidence": "Publisher excerpt; follow the original evidence",
+          "url": "https://medium.com/data-science-collective/best-ai-agent-platforms-for-production-compared-bedrock-agentcore-vertex-ai-agent-engine-5eb1c200966d",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source."
+        }
+      ]
+    },
     {
       "id": "2026-12-12",
       "date": "2026-12-12",
