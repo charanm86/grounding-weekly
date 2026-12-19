@@ -1,8 +1,184 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-18T09:54:41Z",
+  "lastUpdated": "2026-12-19T09:28:48Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "b41b60b848b9e3d8",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xmax-x2-2-real-time-video-model-that-edits-a-live-camera-feed-in-about",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Xmax X2.2: real-time video model that edits a live camera feed in about 200ms",
+      "summary": "Xmax AI launched X2.2 on 19 Dec 2026, editing characters, outfits, backgrounds and styles on a live stream, with virtual try-on and lip sync.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Xmax X2.2\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "62acd69b271ffcd8",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/wandeo-ai-director-that-records-the-real-product-to-make-launch-videos",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Wandeo: AI director that records the real product to make launch videos",
+      "summary": "Wandeo launched on Product Hunt on 18 Dec 2026, reading a website, repo or docs to plan a story, record the live product in a built-in browser and deliver a voiced, scored video with lip-synced dubbing.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Wandeo\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ab58c0c02782b2e6",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vesper-remote-desktop-for-a-headless-mac-with-claude-code-and-codex",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Vesper: remote desktop for a headless Mac with Claude Code and Codex built in",
+      "summary": "Vesper launched 19 Dec 2026 for iPhone, iPad and Mac, giving a phone a phone-shaped virtual display for a Mac and surfacing which coding agent is waiting.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Vesper\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7bac132798e55bce",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/swytchcode-agent-policies-allow-deny-or-approve-every-agent-api-call-in",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Swytchcode Agent Policies: allow, deny or approve every agent API call in git",
+      "summary": "Swytchcode Agent Policies launched on Product Hunt on 18 Dec 2026, enforcing spending caps, rate limits and argument-level rules before an agent's API call executes, with Slack or Telegram approval for risky calls....",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Swytchcode Agent Policies\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "1e10f77ff03f956d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/snap-by-brila-film-a-shop-on-a-phone-get-a-live-one-page-website-in",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Snap by Brila: film a shop on a phone, get a live one-page website in minutes",
+      "summary": "Snap by Brila launched on Product Hunt 18 Dec 2026, using GPT-6.3 Astra to watch and listen to a walkthrough video and build a hosted static site.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Snap by Brila\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6b0dad9f33466cd1",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sloth-humanizer-flags-only-the-ai-sounding-sentences-and-offers-three",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Sloth Humanizer: flags only the AI-sounding sentences and offers three rewrites each",
+      "summary": "Sloth Humanizer launched on Product Hunt 19 Dec 2026, benchmarking a draft against strong writing in its field and flagging sentences that sound generated.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Sloth Humanizer\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e7b3369da210607e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/revolte-2-0-always-on-software-factory-where-agents-stop-at-human",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Revolte 2.0: always-on software factory where agents stop at human approval gates",
+      "summary": "Revolte 2.0 launched on Product Hunt on 18 Dec 2026, turning framework upgrades, vulnerability fixes, flaky tests and story-to-PR work into governed agent workflows with per-step model choice.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Revolte 2.0\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e914e0ecba90a385",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/rattle-anthropic-s-rust-like-language-where-ai-written-code-carries",
+      "publishedAt": "2026-12-19T00:00:00Z",
+      "addedAt": "2026-12-19T09:28:48Z",
+      "title": "Rattle: Anthropic's Rust-like language where AI-written code carries proofs to the x86 bytes",
+      "summary": "Anthropic published Rattle on GitHub on 17 Dec 2026 under Apache 2.0: a dependently-typed Rust-like language, the AnTT proof assistant and a formal x86/Linux model, spreading across Hacker News and X on 18 Dec.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Rattle\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "0088f782b2a99e3c",
       "sourceId": "ruben-substack",
@@ -1200,18 +1376,18 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-18T09:54:41Z",
+      "generatedAt": "2026-12-19T09:28:48Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
-      "totalItems": 38,
+      "totalItems": 46,
       "webIqImpactCount": 12,
       "bySource": {
         "AI Enthusiasts by Feedough": 2,
-        "Fresh Weights": 32,
+        "Fresh Weights": 40,
         "How to AI - Ruben Hassid": 3,
         "Two Minute Papers": 1
       },
-      "summary": "38 AI items from 4 sources so far; 12 flagged for Web IQ impact.",
+      "summary": "46 AI items from 4 sources so far; 12 flagged for Web IQ impact.",
       "highlights": [
         {
           "title": "Whiteboard (YC W26): code review for the 10k-line PR as interactive RFCs",
@@ -1267,7 +1443,7 @@
       "id": "2026-W50",
       "label": "Week of 7 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-18T09:54:41Z",
+      "generatedAt": "2026-12-19T09:28:48Z",
       "windowStart": "2026-12-06T18:30:00Z",
       "windowEnd": "2026-12-13T18:30:00Z",
       "totalItems": 8,
@@ -1332,44 +1508,42 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-18T09:54:41Z",
+    "checkedAt": "2026-12-19T09:28:48Z",
     "successCount": 3,
     "failureCount": 2,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-18T09:54:41Z",
+        "checkedAt": "2026-12-19T09:28:48Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "sourceCap": 42
+          "alreadyStored": 3,
+          "sourceCap": 39
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-18T09:54:41Z",
-        "status": "ok",
-        "entries": 20,
-        "added": 1,
-        "rejected": {
-          "alreadyStored": 6,
-          "outsideWindow": 13
-        },
-        "message": "Public feed retrieved and parsed."
+        "checkedAt": "2026-12-19T09:28:48Z",
+        "status": "blocked",
+        "entries": 0,
+        "added": 0,
+        "rejected": {},
+        "message": "robots.txt unavailable (HTTP 403); collection skipped."
       },
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-18T09:54:41Z",
+        "checkedAt": "2026-12-19T09:28:48Z",
         "status": "ok",
         "entries": 20,
-        "added": 1,
+        "added": 0,
         "rejected": {
-          "alreadyStored": 3,
+          "alreadyStored": 4,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -1377,22 +1551,24 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-18T09:54:41Z",
+        "checkedAt": "2026-12-19T09:28:48Z",
         "status": "failed",
         "entries": 0,
         "added": 0,
         "rejected": {},
-        "message": "CollectionError: Stopped after a video page failed (HTTPError)."
+        "message": "CollectionError: YouTube page did not include its data block (possible consent or bot check)."
       },
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-18T09:54:41Z",
-        "status": "failed",
-        "entries": 0,
+        "checkedAt": "2026-12-19T09:28:48Z",
+        "status": "ok",
+        "entries": 30,
         "added": 0,
-        "rejected": {},
-        "message": "CollectionError: Stopped after a video page failed (HTTPError)."
+        "rejected": {
+          "invalidDate": 8
+        },
+        "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       }
     ]
   }
