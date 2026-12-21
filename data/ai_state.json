@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-21T07:56:38Z",
+  "lastUpdated": "2026-12-21T10:57:24Z",
   "lastDigestAt": null,
   "items": [
     {
@@ -14,6 +14,50 @@
       "title": "ZizkaDB: hash-chained compliance database for agent decisions",
       "summary": "An open-source compliance database that records every AI agent decision linked to its cause, checksummed and hash-chained for auditor verification.",
       "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"ZizkaDB\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "a3b4769f1cda298b",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "ZDTaichu5.1-4B: open embodied model that plans, writes robot code and self-corrects",
+      "summary": "4B-class multimodal embodied foundation model from CAS and Wuhan AI Research Institute: text, multi-view image and video in; reasoning, structured plans and executable Python robot code out.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"ZDTaichu5.1-4B\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "211afe52bb710340",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xinference-5-1-strata-engine-runs-qwen4-35b-a3b-across-gpu-plus-system",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Xinference 5.1: Strata engine runs Qwen4-35B-A3B across GPU plus system RAM",
+      "summary": "Native Strata backend serving Qwen4-35B-A3B split across GPU and pinned system RAM when VRAM is short, validated on a single 24GB RTX 3090 Ti, plus multi-GPU prefix-cache sharing across vLLM, SGLang and TensorRT-LLM....",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Xinference 5.1\". Apps built on it can become smarter, faster or cheaper.",
       "transcript": {
         "status": "not-applicable",
         "language": null
@@ -70,6 +114,116 @@
       }
     },
     {
+      "id": "e6e930de7185f457",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/ubtech-thinker-rsi-humanoid-that-notices-failed-grasps-and-recovers-mid",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "UBTECH Thinker-RSI: humanoid that notices failed grasps and recovers mid-task",
+      "summary": "Recursive-self-improvement harness for whole-body humanoid control, pairing a planning and checking agent with VLA skills and a low-level controller; vendor trials show Walker C1 pick-and-place rising from 6% to 44%...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"UBTECH Thinker-RSI\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7a225cd0b5836c3c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tabxllm-8b-tabular-foundation-model-that-predicts-with-zero-labelled",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "TabXLLM: 8B tabular foundation model that predicts with zero labelled rows",
+      "summary": "HKUST (Guangzhou) 8B model on a Qwen3-8B base, trained with structural-prior RL exploiting row and column permutation invariance; zero-shot and 32-shot in-context classification and regression, with weights, code and...",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TabXLLM\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "67ffa95c68238d9e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/seeitfail-prove-a-test-catches-the-regression-it-claims-to-guard",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "seeitfail: prove a test catches the regression it claims to guard",
+      "summary": "Zero-dependency mutation checker: a spec names a small code break and the exact test failure expected; the tool runs the command on untouched code first, applies the break, verifies the right test fails for the right...",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"seeitfail\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f2a67105a754b1ad",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/scx-cyber-five-sovereign-cybersecurity-models-with-a-governed-agent",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "SCX Cyber: five sovereign cybersecurity models with a governed agent harness",
+      "summary": "Australian SCX.ai launched five task-split security models for triage, monitoring, code review, assessment and remediation, running in the customer environment or a zero-trust harness with isolated VMs, append-only...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"SCX Cyber\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "1f98ea7ae492a520",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sage-a1-5-27b-shanghai-ai-lab-agent-model-with-93-2-gaia-in-a-27b-dense",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Sage-A1.5-27B: Shanghai AI Lab agent model with 93.2 GAIA in a 27B dense checkpoint",
+      "summary": "Apache 2.0 dense 27B built on Qwen3.8-27B, native 262K context with a YaRN recipe to 524K, sub-agent orchestration with per-sub-agent context and verification; lab-reported GAIA 93.2, DeepSWE 61.1 and BrowseComp...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Sage-A1.5-27B\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
       "id": "59bf30f95e6381e8",
       "sourceId": "freshweights",
       "sourceName": "Fresh Weights",
@@ -89,6 +243,31 @@
         "matchedKeywords": [],
         "whyItMatters": "",
         "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "1819e805dffeaec9",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/reverse-api-engineer-captured-web-traffic-becomes-a-typed-api-client",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Reverse API Engineer: captured web traffic becomes a typed API client",
+      "summary": "MIT Python tool that captures browser traffic as HAR and writes a typed client in ten languages, installable as a skill for coding agents, with manual, agent and engineer modes; trending again with hundreds of stars...",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Reverse API Engineer\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "agents",
+          "web"
+        ],
+        "whyItMatters": "Agents that use live web information increase demand for reliable grounding.",
+        "rationale": "Matched Web IQ keywords: agents, web."
       }
     },
     {
@@ -1687,6 +1866,226 @@
       }
     },
     {
+      "id": "69b0e889bd8827aa",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://arxiv.org/abs/2611.41809",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "FormalGen",
+      "summary": "AI is moving from open-ended reasoning to formal mathematical reasoning that a proof checker can verify.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"FormalGen\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "83f48decba65a4e6",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/waiting-for-godel-do-self-improving-agents-improve-at-improving-2612.06167",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Waiting for Gödel",
+      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"Waiting for Gödel\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "271641fea42893c1",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/training-language-models-to-orchestrate-their-own-exploration-2612.13552",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "LOrE",
+      "summary": "Much of the recent progress in LLM reasoning comes from scaling test-time compute through longer chains of thought.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"LOrE\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "bba46a00e9aeafb6",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/programmatic-discovery-of-physical-dynamics-2612.11280",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "AutoSim",
+      "summary": "Science often advances when theory and measurement disagree, and that theory, whether a mathematical model or a computer simulation, has historically been written by hand.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"AutoSim\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6003cb3b12df9a82",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/on-the-science-of-autonomous-research-and-discovery-i-2612.15488",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Science of Autoresearch",
+      "summary": "In autoresearch, one agent or a team of agents hill-climbs a code optimization task. Researchers from Meta Superintelligence Labs present a framework for evaluating these Multiagent Autonomous Research Systems (MARS).",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Science of Autoresearch\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "505db507edcc514c",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/intelligence-as-a-resource-2612.04545",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Intelligence as a Resource",
+      "summary": "Much of the discussion on AI safety, economics, and governance pictures AI systems as either creature-like minds or single rational agents.",
+      "eli5": "Imagine a lock and alarm system that keeps AI tools from doing unsafe things: that is the idea behind \"Intelligence as a Resource\". It helps people trust AI helpers with real work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "bd8ddbf4f4cfab04",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/i-told-you-not-to-coding-agents-break-owner-rules-they-can-still-see-2612.09551",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Coding Agents Break Rules",
+      "summary": "Researchers at Hanyang University show that coding agents break plain-language owner rules even while the rule sits in their context.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Coding Agents Break Rules\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "baf2734af4acf32c",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/harnesstax-how-much-does-the-harness-matter-for-coding-agents-2612.05657",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "HarnessTax",
+      "summary": "This study runs eight models in three production coding-agent harnesses (Claude Code, Codex, and Pi) on SWE-bench Lite, Terminal-Bench 2.0 and 4.0, and Terminal-Bench Science 0.1. For a fixed model, the harness barely changes success rate, but changes cost a lot.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"HarnessTax\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b812baabdc39b35f",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/are-they-really-multi-agent-architectures-claims-and-containers-in-langgraph-sys-2612.05071",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Multi-Agent Claims in LangGraph",
+      "summary": "An empirical study of 443 open-source LangGraph systems that ship deployment files finds that 67.3% are fixed workflows or single-agent apps, and 40.7% of the systems that describe their architecture claim more agents than the code contains.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Multi-Agent Claims in LangGraph\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "3c9e25b56b11967b",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/ai-agents-can-self-govern-2612.07908",
+      "publishedAt": "2026-12-13T17:14:46Z",
+      "addedAt": "2026-12-21T10:57:24Z",
+      "title": "Self-Governing Agent Swarms",
+      "summary": "Agent swarms rely on shared infrastructure to communicate, coordinate, and build on each other’s work, and the same infrastructure can also enable collective misbehavior.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Self-Governing Agent Swarms\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
       "id": "dfb369109ddf6196",
       "sourceId": "no-priors",
       "sourceName": "No Priors",
@@ -2022,16 +2421,24 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-21T07:56:38Z",
+      "generatedAt": "2026-12-21T10:57:24Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 8,
-      "webIqImpactCount": 2,
+      "totalItems": 16,
+      "webIqImpactCount": 3,
       "bySource": {
-        "Fresh Weights": 8
+        "Fresh Weights": 16
       },
-      "summary": "8 AI items from 1 sources so far; 2 flagged for Web IQ impact.",
+      "summary": "16 AI items from 1 sources so far; 3 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Reverse API Engineer: captured web traffic becomes a typed API client",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/reverse-api-engineer-captured-web-traffic-becomes-a-typed-api-client",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Reverse API Engineer\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
+        },
         {
           "title": "Morgen MCP: plan the day by asking Claude or ChatGPT",
           "sourceName": "Fresh Weights",
@@ -2057,26 +2464,18 @@
           "whyItMatters": ""
         },
         {
-          "title": "Xibe: 47ms terminal coding agent in one 23MB binary",
+          "title": "ZDTaichu5.1-4B: open embodied model that plans, writes robot code and self-corrects",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/xibe-47ms-terminal-coding-agent-in-one-23mb-binary",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Xibe\". Programmers spend less time typing and more time deciding what to build.",
+          "url": "https://freshweights.com/launch/zdtaichu5-1-4b-open-embodied-model-that-plans-writes-robot-code-and",
+          "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"ZDTaichu5.1-4B\". Robots can learn new jobs by watching instead of being programmed step by step.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "Vespin: Slack-style workspace for parallel coding agents",
+          "title": "Xinference 5.1: Strata engine runs Qwen4-35B-A3B across GPU plus system RAM",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/vespin-slack-style-workspace-for-parallel-coding-agents",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Vespin\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "Rocky: AI code review on a team's own models and cloud",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/rocky-ai-code-review-on-a-team-s-own-models-and-cloud",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Rocky\". Programmers spend less time typing and more time deciding what to build.",
+          "url": "https://freshweights.com/launch/xinference-5-1-strata-engine-runs-qwen4-35b-a3b-across-gpu-plus-system",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Xinference 5.1\". Apps built on it can become smarter, faster or cheaper.",
           "webIq": false,
           "whyItMatters": ""
         }
@@ -2086,7 +2485,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-21T07:56:38Z",
+      "generatedAt": "2026-12-21T10:57:24Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -2220,40 +2619,37 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-21T07:56:38Z",
-    "successCount": 6,
-    "failureCount": 0,
+    "checkedAt": "2026-12-21T10:57:24Z",
+    "successCount": 5,
+    "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-21T07:56:38Z",
+        "checkedAt": "2026-12-21T10:57:24Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 8,
-          "sourceCap": 34
+          "alreadyStored": 15,
+          "sourceCap": 27
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-21T07:56:38Z",
-        "status": "ok",
-        "entries": 20,
+        "checkedAt": "2026-12-21T10:57:24Z",
+        "status": "blocked",
+        "entries": 0,
         "added": 0,
-        "rejected": {
-          "alreadyStored": 6,
-          "outsideWindow": 14
-        },
-        "message": "Public feed retrieved and parsed."
+        "rejected": {},
+        "message": "robots.txt unavailable (HTTP 403); collection skipped."
       },
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-21T07:56:38Z",
+        "checkedAt": "2026-12-21T10:57:24Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -2266,33 +2662,37 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-21T07:56:38Z",
+        "checkedAt": "2026-12-21T10:57:24Z",
         "status": "ok",
         "entries": 30,
-        "added": 2,
-        "rejected": {},
+        "added": 0,
+        "rejected": {
+          "invalidDate": 8
+        },
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       },
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-21T07:56:38Z",
+        "checkedAt": "2026-12-21T10:57:24Z",
         "status": "ok",
         "entries": 30,
-        "added": 1,
-        "rejected": {},
+        "added": 0,
+        "rejected": {
+          "invalidDate": 8
+        },
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       },
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-21T07:56:38Z",
+        "checkedAt": "2026-12-21T10:57:24Z",
         "status": "ok",
         "entries": 80,
         "added": 10,
         "rejected": {
-          "outsideWindow": 60,
-          "sourceCap": 10
+          "alreadyStored": 10,
+          "outsideWindow": 60
         },
         "message": "Public feed retrieved; 8 \"Top AI Papers of the Week\" editions split into papers. LinkedIn's robots.txt prohibits automated access, so the identical weekly edition is read from DAIR.AI's public Substack feed."
       }
