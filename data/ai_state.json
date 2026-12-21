@@ -1,8 +1,408 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-20T09:37:10Z",
+  "lastUpdated": "2026-12-21T07:56:38Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "5b2b9f9832f29e0b",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/zizkadb-hash-chained-compliance-database-for-agent-decisions",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "ZizkaDB: hash-chained compliance database for agent decisions",
+      "summary": "An open-source compliance database that records every AI agent decision linked to its cause, checksummed and hash-chained for auditor verification.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"ZizkaDB\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "192c0585bc250522",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xibe-47ms-terminal-coding-agent-in-one-23mb-binary",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Xibe: 47ms terminal coding agent in one 23MB binary",
+      "summary": "Open-source terminal coding-agent harness in C++26, shipped as one ~23MB static binary, ready to type in a reported 47ms and idling at 21MB RAM.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Xibe\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "0af57303fa3ff743",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vespin-slack-style-workspace-for-parallel-coding-agents",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Vespin: Slack-style workspace for parallel coding agents",
+      "summary": "Open-source Slack-style workspace for running many coding agents in parallel, coordinated by a persistent Chief of Staff agent with a decision-only inbox.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Vespin\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "59bf30f95e6381e8",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/rocky-ai-code-review-on-a-team-s-own-models-and-cloud",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Rocky: AI code review on a team's own models and cloud",
+      "summary": "AI code review that reviews, tests and browser-checks GitHub pull requests using a team's own models and cloud.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Rocky\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7c8bbd448866671f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/perch-coding-agents-in-the-mac-notch-with-local-approvals",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Perch: coding agents in the Mac notch with local approvals",
+      "summary": "A macOS notch app that shows when Claude Code, Codex, OpenCode, pi or Cursor finish or need input, and lets a developer answer or jump back to the exact session.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Perch\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "398f859e53192da6",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/morgen-mcp-plan-the-day-by-asking-claude-or-chatgpt",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Morgen MCP: plan the day by asking Claude or ChatGPT",
+      "summary": "Official Morgen MCP server connecting Claude, ChatGPT, Cursor and Claude Code to Morgen calendars and tasks for natural-language day planning.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Morgen MCP\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "e6f9a6e3a1f71270",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/mcp-kavach-static-scanner-for-mcp-configs-skills-and-hidden-injection",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "mcp-kavach: static scanner for MCP configs, skills and hidden injection",
+      "summary": "Open-source scanner that reads MCP server configs, agent configs and skill files and reports leaked secrets, tool poisoning, invisible-Unicode prompt injection and unpinned supply-chain risks, each with a fix.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"mcp-kavach\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "ffa39a90cbb285a6",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/hue-simulated-gmail-slack-and-salesforce-worlds-for-agent-testing",
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Hue: simulated Gmail, Slack and Salesforce worlds for agent testing",
+      "summary": "Simulated, stateful clones of Gmail, Slack, Salesforce, Notion and other workplace apps for testing AI agents without touching live accounts.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Hue\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6e4a369af6164f07",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/more-agents-more-echo-why-llm-multi-agent-systems-overlook-what-only-one-agent-k-2612.24280",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Multi-Agent Echo",
+      "summary": "When the facts supporting the right answer are spread across agents, and misleading facts are shared by all of them, multi-agent systems follow the shared facts; with 17 Gemma agents, accuracy fell to 10.2%.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Multi-Agent Echo\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "3c6ee36c3d101323",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/mind-and-moral-status-attribution-in-large-language-models-2612.19509",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Mind and Moral Status",
+      "summary": "In humans, mind attribution (ascribing consciousness, emotion, and agency to an entity) shapes moral judgment. LLMs increasingly help make decisions about people, animals, and AI systems, so their view of which entities have minds matters if it also informs their moral judgments.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Mind and Moral Status\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f198d941f185cd4e",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/memctrl-do-users-have-control-over-their-agents-memory-2612.16892",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "MemCtrl",
+      "summary": "As people delegate more everyday tasks to AI agents, large amounts of personal information end up stored in agent memory. Most prior work tries to improve retention and personalization and assumes that everything should be memorized when capacity allows.",
+      "eli5": "Imagine giving an AI a notebook so it remembers what happened before: that is the idea behind \"MemCtrl\". You do not have to repeat yourself every time you start again.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f9b97ef904b724ab",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/harness-model-co-design-at-the-architectural-level-via-programmable-latent-conte-2612.15697",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Activation Contexts",
+      "summary": "An agent harness can only pass information to the model as text tokens. Context space is limited, so the harness has to cut long trajectories, summarize them, have subagents return only their final answers, and show only a few passages.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Activation Contexts\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "93a66f1f1cf6ac4c",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/from-language-to-weights-models-can-inspect-and-control-their-own-learning-2612.20352",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "CORE Alignment",
+      "summary": "Models can learn from their own experience with reward signals, but reward alone does not show which strategies a model has learned, and it may pick up exploits alongside useful skills.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"CORE Alignment\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "381b532b7f5e5906",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/do-we-need-specialized-prompt-optimizers-anymore-a-prompt-harness-for-turning-co-2612.22663",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "PS-Harness",
+      "summary": "Automatic prompt optimization usually relies on search algorithms built specifically for instruction space.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"PS-Harness\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7393445c4900a2e1",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/concordia-island-a-sandbox-world-for-evaluating-psychology-with-generative-agent-2612.16981",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Concordia Island",
+      "summary": "Generative agents can simulate human behavior in lab experiments and surveys, but it is unclear whether they can sustain coherent lives and psychological responses in a town with real-world complexity.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Concordia Island\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dde68fde158b7da5",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/budget-distribution-reinforcement-learning-bdrl-2612.18022",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Budget-Distribution RL",
+      "summary": "Reinforcement learning from verifiable rewards usually optimizes single-attempt success (pass@1), yet deployed systems often draw several samples per prompt, and that number varies from request to request.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"Budget-Distribution RL\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "2ca53315a73e409c",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/anchoropt-structured-runtime-optimization-in-agent-harnesses-2612.25069",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "AnchorOpt",
+      "summary": "IBM Research and MIT propose AnchorOpt, which learns small controllers at specific decision points in an agent harness, such as tool calls, memory writes, and error recovery steps.",
+      "eli5": "Imagine giving an AI a notebook so it remembers what happened before: that is the idea behind \"AnchorOpt\". You do not have to repeat yourself every time you start again.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "66fa3bb6a7b27c1e",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/agensh-1-5-advancing-the-cost-performance-pareto-frontier-with-multi-agent-intel-2612.26966",
+      "publishedAt": "2026-12-20T17:59:52Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "Agensh 1.5",
+      "summary": "Microsoft Research’s Agensh 1.5 is a self-organized multi-agent harness for long coding tasks with no central orchestrator, where agents claim sub-tasks, merge work into a shared Gitea repo, and message each other in Mattermost.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Agensh 1.5\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "4b3b053d97687ea5",
       "sourceId": "freshweights",
@@ -585,6 +985,28 @@
       }
     },
     {
+      "id": "8198c55d2475889e",
+      "sourceId": "no-priors",
+      "sourceName": "No Priors",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=mWmSEsssR9Y",
+      "publishedAt": "2026-12-17T11:00:15Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity",
+      "summary": "AI didn’t just get faster this year—we may have seen decades, if not a century, of progress in a single month. So what happens when that speed hits biology, robotics, hardware, and cybersecurity all at once?",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"What's Next in AI for 2027? RSI, Biology, Robotics & Cybersecurity\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
       "id": "99a438ecea1f2916",
       "sourceId": "freshweights",
       "sourceName": "Fresh Weights",
@@ -758,6 +1180,28 @@
       "transcript": {
         "status": "not-applicable",
         "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "a67a1c619408d445",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "publishedAt": "2026-12-16T10:26:22Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"DeepSeek’s New AI\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
       },
       "webIqImpact": {
         "flagged": false,
@@ -964,6 +1408,28 @@
       "transcript": {
         "status": "not-applicable",
         "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "2a51e3d32efe56ca",
+      "sourceId": "two-minute-papers",
+      "sourceName": "Two Minute Papers",
+      "sourceKind": "YouTube",
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "publishedAt": "2026-12-15T12:39:27Z",
+      "addedAt": "2026-12-21T07:56:38Z",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "summary": "The video page has no written summary beyond links; open it for the details.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"OpenAI’s GPT 6.3 Astra Is Getting Harder To Control\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "blocked",
+        "language": "en"
       },
       "webIqImpact": {
         "flagged": false,
@@ -1553,21 +2019,87 @@
   ],
   "digests": [
     {
+      "id": "2026-W52",
+      "label": "Week of 21 December 2026",
+      "complete": false,
+      "generatedAt": "2026-12-21T07:56:38Z",
+      "windowStart": "2026-12-20T18:30:00Z",
+      "windowEnd": "2026-12-27T18:30:00Z",
+      "totalItems": 8,
+      "webIqImpactCount": 2,
+      "bySource": {
+        "Fresh Weights": 8
+      },
+      "summary": "8 AI items from 1 sources so far; 2 flagged for Web IQ impact.",
+      "highlights": [
+        {
+          "title": "Morgen MCP: plan the day by asking Claude or ChatGPT",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/morgen-mcp-plan-the-day-by-asking-claude-or-chatgpt",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Morgen MCP\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "mcp-kavach: static scanner for MCP configs, skills and hidden injection",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/mcp-kavach-static-scanner-for-mcp-configs-skills-and-hidden-injection",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"mcp-kavach\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "ZizkaDB: hash-chained compliance database for agent decisions",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/zizkadb-hash-chained-compliance-database-for-agent-decisions",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"ZizkaDB\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Xibe: 47ms terminal coding agent in one 23MB binary",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/xibe-47ms-terminal-coding-agent-in-one-23mb-binary",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Xibe\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Vespin: Slack-style workspace for parallel coding agents",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/vespin-slack-style-workspace-for-parallel-coding-agents",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Vespin\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Rocky: AI code review on a team's own models and cloud",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/rocky-ai-code-review-on-a-team-s-own-models-and-cloud",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Rocky\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": false,
+          "whyItMatters": ""
+        }
+      ]
+    },
+    {
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
-      "complete": false,
-      "generatedAt": "2026-12-20T09:37:10Z",
+      "complete": true,
+      "generatedAt": "2026-12-21T07:56:38Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
-      "totalItems": 54,
+      "totalItems": 67,
       "webIqImpactCount": 14,
       "bySource": {
         "AI Enthusiasts by Feedough": 2,
         "Fresh Weights": 48,
         "How to AI - Ruben Hassid": 3,
-        "Two Minute Papers": 1
+        "No Priors": 1,
+        "Top AI Papers of the Week - DAIR.AI": 10,
+        "Two Minute Papers": 3
       },
-      "summary": "54 AI items from 4 sources so far; 14 flagged for Web IQ impact.",
+      "summary": "67 AI items from 6 sources; 14 flagged for Web IQ impact.",
       "highlights": [
         {
           "title": "SpannerCG: Google code graphs cut coding-agent tokens up to 50%",
@@ -1688,14 +2220,14 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-20T09:37:10Z",
-    "successCount": 4,
-    "failureCount": 1,
+    "checkedAt": "2026-12-21T07:56:38Z",
+    "successCount": 6,
+    "failureCount": 0,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-20T09:37:10Z",
+        "checkedAt": "2026-12-21T07:56:38Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
@@ -1708,17 +2240,20 @@
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-20T09:37:10Z",
-        "status": "blocked",
-        "entries": 0,
+        "checkedAt": "2026-12-21T07:56:38Z",
+        "status": "ok",
+        "entries": 20,
         "added": 0,
-        "rejected": {},
-        "message": "robots.txt unavailable (HTTP 403); collection skipped."
+        "rejected": {
+          "alreadyStored": 6,
+          "outsideWindow": 14
+        },
+        "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-20T09:37:10Z",
+        "checkedAt": "2026-12-21T07:56:38Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -1731,26 +2266,35 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-20T09:37:10Z",
+        "checkedAt": "2026-12-21T07:56:38Z",
         "status": "ok",
         "entries": 30,
-        "added": 0,
-        "rejected": {
-          "invalidDate": 8
-        },
+        "added": 2,
+        "rejected": {},
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
       },
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-20T09:37:10Z",
+        "checkedAt": "2026-12-21T07:56:38Z",
         "status": "ok",
         "entries": 30,
-        "added": 0,
-        "rejected": {
-          "invalidDate": 8
-        },
+        "added": 1,
+        "rejected": {},
         "message": "Public channel and video pages read; transcripts attempted where robots.txt permits."
+      },
+      {
+        "sourceId": "dair-ai-papers",
+        "sourceName": "Top AI Papers of the Week - DAIR.AI",
+        "checkedAt": "2026-12-21T07:56:38Z",
+        "status": "ok",
+        "entries": 80,
+        "added": 10,
+        "rejected": {
+          "outsideWindow": 60,
+          "sourceCap": 10
+        },
+        "message": "Public feed retrieved; 8 \"Top AI Papers of the Week\" editions split into papers. LinkedIn's robots.txt prohibits automated access, so the identical weekly edition is read from DAIR.AI's public Substack feed."
       }
     ]
   }

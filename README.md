@@ -3,7 +3,7 @@
 An evidence-first static site with two public tabs:
 
 1. **Grounding** (existing weekly grounding pipeline and archive).
-2. **AI News** (daily ingest from five approved sources with ELI5 and Web IQ impact tags).
+2. **AI News** (daily ingest from six approved sources with ELI5 and Web IQ impact tags).
 
 **Website:** https://charanm86.github.io/grounding-weekly/
 
@@ -41,14 +41,16 @@ Only `site/` is uploaded to Pages. Editable inputs are `config/site.json`, `conf
 | https://feedough.co/archive | The archive's advertised beehiiv RSS feed |
 | https://www.youtube.com/@TwoMinutePapers/videos | Public channel `/videos` page, then each new `/watch` page |
 | https://www.youtube.com/@NoPriorsPodcast | Public channel `/videos` page, then each new `/watch` page |
+| https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-mxqve/ (DAIR.AI "Top AI Papers of the Week") | The identical weekly edition from DAIR.AI's public Substack feed, `https://nlp.elvissaravia.com/feed` (see below) |
 
-Every request uses the Grounding collector's bounded client: `robots.txt` is checked, HTTPS only, size and time limits, no cookies or credentials. Each run keeps items published in the last 14 days, adds at most 8 new items per source (newest first), deduplicates by canonical URL and normalized title against everything stored, and keeps up to 600 items.
+Every request uses the Grounding collector's bounded client: `robots.txt` is checked, HTTPS only, size and time limits, no cookies or credentials. Each run keeps items published in the last 14 days, adds at most 8 new items per source (newest first; a source can set `maxNewPerRun`, up to 20), deduplicates by canonical URL and normalized title against everything stored, and keeps up to 600 items.
 
+- **DAIR.AI Top AI Papers of the Week:** LinkedIn's `robots.txt` disallows all automated access except approved crawlers, so the LinkedIn page itself is never fetched. DAIR.AI (Elvis Saravia) publishes the same edition on a public Substack, and the `paper-digest` adapter reads only posts titled "Top AI Papers of the Week" from that feed. Each numbered paper becomes its own item, linked to its DAIR.AI Academy paper page, with the paper's intro paragraph as the summary. `maxNewPerRun` is 10 so a full edition fits in one run. If an edition has no numbered sections (layout change), the source is reported as failed rather than silently empty.
 - **ELI5:** every item gets a deterministic Explain-like-I'm-5 line (an everyday analogy plus why someone would care), generated from its title and summary. No AI API or key is used.
 - **YouTube transcripts:** a transcript is attempted for every new video, but YouTube's `robots.txt` disallows its caption and feed endpoints (`/api/`, `/feeds/videos.xml`), so the collector does not fetch them. The card says so, and the summary and ELI5 use the cleaned video description instead (links, sponsor reads and chapter markers removed). If the robots policy ever permits the caption URL, the transcript is used automatically.
 - **Web IQ impact:** a word-boundary keyword rubric flags items about web search, grounding, deep research, browser/computer-use agents, retrieval, crawling/indexing, citations, web data extraction, tool protocols (MCP) or search providers, plus agents combined with live-web context. Flagged cards show a **Web IQ impact** badge and a one-line why-it-matters; the matched keywords are under "How this was tagged". The rubric and overrides are re-applied to all stored items on every run.
 - **Weekly digest:** one digest per Monday-Sunday week (Asia/Kolkata), refreshed by each daily run. The tab shows this week so far and last week's complete digest, with Web IQ-flagged items listed first. `python -m scripts.ai_news --digest-only` re-tags items and rebuilds digests from stored content without network access.
-- **Failures:** each source fails independently and is listed under "AI source health". Earlier items are never removed because a source failed. If all five fail, nothing is written and the previous site stays. In the workflow, an AI News failure is logged as a warning and does not block the Grounding refresh or deployment.
+- **Failures:** each source fails independently and is listed under "AI source health". Earlier items are never removed because a source failed. If every source fails, nothing is written and the previous site stays. In the workflow, an AI News failure is logged as a warning and does not block the Grounding refresh or deployment. Substack (Ruben Hassid and the DAIR.AI mirror) and YouTube sometimes refuse GitHub-hosted runners; such a day is recorded as blocked or failed and the source is retried on the next daily run. Because items stay eligible for 14 days, a weekly edition only needs one successful run.
 
 Manual Web IQ overrides live in `config/webiq_overrides.json`. Match by `url` or case-insensitive `titleContains`; every rule needs a `reason`, which becomes the card's why-it-matters line for `force_flag`. `force_unflag` wins if both match. Run `python -m scripts.ai_news --digest-only` (or wait for the next daily run) to apply changes.
 

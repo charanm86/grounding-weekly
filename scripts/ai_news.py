@@ -4,12 +4,14 @@ RSS sources use the same bounded, robots-respecting client as the grounding coll
 channels are read from their public /videos and /watch pages, which YouTube's robots.txt allows.
 Its feed and caption endpoints are disallowed, so transcripts are only attempted through URLs the
 publisher's robots policy permits; otherwise the video description is summarized instead.
+Paper-digest sources split each weekly "top papers" edition into one item per numbered paper.
 """
 
 from __future__ import annotations
 
 import argparse
 import copy
+import html
 import http.client
 import json
 import re
@@ -24,7 +26,7 @@ from pathlib import Path
 from scripts import build
 from scripts.check_public import problems
 from scripts.collector import (
-    MAX_FEED_BYTES, UTC, CollectionError, PublicClient, RobotsDenied,
+    CONTENT, MAX_ENTRIES, MAX_FEED_BYTES, UTC, CollectionError, FeedTreeBuilder, PublicClient, RobotsDenied,
     canonical_url, iso, parse_date, parse_feed, plain_text, safe_url, story_id, title_key,
 )
 
@@ -36,7 +38,9 @@ APPROVED_SOURCES = {
     "https://feedough.co/archive",
     "https://www.youtube.com/@TwoMinutePapers/videos",
     "https://www.youtube.com/@NoPriorsPodcast",
+    "https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-mxqve/",
 }
+ADAPTERS = {"rss", "youtube", "paper-digest"}
 WINDOW_DAYS = 14
 MAX_NEW_PER_SOURCE = 8
 MAX_STORED = 600
@@ -60,7 +64,7 @@ ELI5_RULES = (
     (r"\b(?:computer[- ]use|browser (?:use|agents?)|desktop|clicks?)\b",
      "a helper that uses a computer for you, clicking and typing the way a person would",
      "You say what you want done on screen, and it does the clicking for you."),
-    (r"\b(?:search|grounding|grounded|retriev\w*|citations?|answer engines?)\b",
+    (r"\b(?:web search|search (?:engines?|apis?|results)|ai search|grounding|grounded|retriev\w*|citations?|answer engines?)\b",
      "a very fast librarian who finds the right web pages and shows where each answer came from",
      "Answers come with sources, so you can check that they are true."),
     (r"\b(?:voice|speech|audio|transcri\w*|tts|text-to-speech)\b",
@@ -84,7 +88,7 @@ ELI5_RULES = (
     (r"\b(?:agents?|agentic|assistants?|automat\w*|workflows?|coworkers?)\b",
      "a digital helper you hand a job to, which then works through the steps on its own",
      "You can hand off busywork instead of doing every step yourself."),
-    (r"\b(?:prompt\w*|guide|tutorial|how to|step[- ]by[- ]step|tips?|commands?)\b",
+    (r"^prompt\b|\b(?:prompting|prompt engineering|prompts? to|guide|tutorial|how to|step[- ]by[- ]step|tips?|commands?)\b",
      "a step-by-step recipe for getting better results from AI tools",
      "Follow the steps and the AI does a better job for you."),
     (r"\b(?:models?|llms?|weights|parameters|benchmarks?|reasoning)\b",
@@ -100,6 +104,8 @@ ELI5_SOURCE_DEFAULTS = {
                   "It is a shortcut to what experts think will matter soon."),
     "two-minute-papers": ("scientists showing off a new trick they taught computers",
                           "Today's lab experiment often becomes tomorrow's everyday feature."),
+    "dair-ai-papers": ("scientists showing off a new trick they taught computers",
+                       "Today's lab experiment often becomes tomorrow's everyday feature."),
 }
 ELI5_DEFAULT = ("a new AI tool or idea that helps people get things done faster",
                 "It is one more way AI is becoming part of everyday work.")
@@ -119,7 +125,7 @@ WEBIQ_RULES = tuple((label, re.compile(pattern, re.I), why) for label, pattern, 
      "Retrieval quality sets the ceiling for grounded-answer quality."),
     ("crawling / indexing", r"\b(?:crawl\w*|web index\w*|indexing)\b",
      "Affects the web coverage and freshness that grounding depends on."),
-    ("citations / trust", r"\b(?:citations?|attribution|fact[- ]check\w*|hallucinat\w*)\b",
+    ("citations / trust", r"\b(?:citations?|source attribution|answer attribution|fact[- ]check\w*|hallucinat\w*)\b",
      "Raises the bar for evidence, citations and answer trustworthiness."),
     ("web data extraction", r"\b(?:scrap(?:e|er|ers|ing)|web data|structured data|web extraction)\b",
      "Changes how web content is turned into agent-ready data."),
@@ -147,9 +153,13 @@ def load_sources(root: Path = ROOT) -> list[dict]:
         for key in ("name", "kind"):
             build.require(isinstance(source.get(key), str) and bool(source[key]), f"AI source missing {key}.")
         build.require(safe_url(source["originUrl"]) in APPROVED_SOURCES, f"AI source is not on the approved list: {source['originUrl']}")
-        build.require(source.get("adapter") in {"rss", "youtube"}, "Unknown AI source adapter.")
-        target = source["feed"] if source["adapter"] == "rss" else source["listUrl"]
+        build.require(source.get("adapter") in ADAPTERS, "Unknown AI source adapter.")
+        target = source["listUrl"] if source["adapter"] == "youtube" else source["feed"]
         build.require(safe_url(target).startswith("https://"), "AI source fetch URLs must use HTTPS.")
+        if source["adapter"] == "paper-digest":
+            build.require(isinstance(source.get("editionTitle"), str) and bool(source["editionTitle"]), "Paper-digest sources need an editionTitle.")
+        cap = source.get("maxNewPerRun", MAX_NEW_PER_SOURCE)
+        build.require(isinstance(cap, int) and 1 <= cap <= 20, "maxNewPerRun must be between 1 and 20.")
     return sources
 
 
@@ -394,6 +404,59 @@ def collect_youtube(source: dict, client: PublicClient, known: set[str], start: 
     return entries, len(videos), notes
 
 
+# --- Weekly paper-digest adapter ------------------------------------------------------------
+
+HEADING = re.compile(r"<h([1-4])\b[^>]*>(.*?)</h\1>", re.S | re.I)
+NUMBERED = re.compile(r"^\s*(\d{1,2})[.)]\s+(\S.*)$")
+PAPER_LINK = re.compile(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>\s*Paper\s*</a>', re.I)
+PARAGRAPH = re.compile(r"<p\b[^>]*>(.*?)</p>", re.S | re.I)
+INTRO_MIN_CHARS = 40
+
+
+def rss_items(raw: bytes) -> list[ET.Element]:
+    """RSS 2.0 items with full content, under the same XML safety rules as the grounding collector."""
+    if len(raw) > MAX_FEED_BYTES:
+        raise CollectionError("Feed exceeds the byte limit.")
+    if re.search(br"<!\s*(?:DOCTYPE|ENTITY)\b", raw, re.I):
+        raise CollectionError("DTD/entity declarations are not accepted.")
+    try:
+        root = ET.fromstring(raw, parser=ET.XMLParser(target=FeedTreeBuilder()))
+    except (ET.ParseError, LookupError) as error:
+        raise CollectionError("Response is not a valid RSS document.") from error
+    if root.tag != "rss" or root.find("channel") is None:
+        raise CollectionError("Response is not an RSS 2.0 feed.")
+    items = root.findall("channel/item")
+    if len(items) > MAX_ENTRIES:
+        raise CollectionError(f"Feed exceeds {MAX_ENTRIES} entries.")
+    return items
+
+
+def paper_entries(raw: bytes, source: dict) -> tuple[list[dict], int]:
+    """Split each matching weekly edition into one entry per numbered paper section."""
+    entries, editions = [], 0
+    for node in rss_items(raw):
+        if source["editionTitle"].casefold() not in plain_text(node.findtext("title") or "").casefold():
+            continue
+        editions += 1
+        body = node.findtext(CONTENT + "encoded") or ""
+        headings = list(HEADING.finditer(body))
+        for index, heading in enumerate(headings):
+            numbered = NUMBERED.match(plain_text(heading.group(2)))
+            if not numbered:
+                continue  # e.g. "Message from the Editor"
+            end = headings[index + 1].start() if index + 1 < len(headings) else len(body)
+            section = body[heading.end():end]
+            link = PAPER_LINK.search(section)
+            intro = next((text for text in map(plain_text, PARAGRAPH.findall(section)) if len(text) >= INTRO_MIN_CHARS), "")
+            entries.append({
+                "title": numbered.group(2)[:300],
+                "rawUrl": html.unescape(link.group(1)) if link else "",
+                "rawDate": (node.findtext("pubDate") or "").strip(),
+                "excerpt": intro,
+            })
+    return entries, editions
+
+
 # --- Collection and assembly ----------------------------------------------------------------
 
 def collect_source(source: dict, known: set[str], now: datetime) -> tuple[list[dict], dict]:
@@ -410,9 +473,18 @@ def collect_source(source: dict, known: set[str], now: datetime) -> tuple[list[d
             message = "Public channel and video pages read; transcripts attempted where robots.txt permits."
             if notes:
                 message += " " + " ".join(notes)
+        elif source["adapter"] == "paper-digest":
+            entries, editions = paper_entries(client.request(source["feed"], MAX_FEED_BYTES), source)
+            if editions and not entries:
+                raise CollectionError("Matching editions had no numbered paper sections; the publisher layout may have changed.")
+            examined = len(entries)
+            message = (f"Public feed retrieved; {editions} \"{source['editionTitle']}\" editions split into papers."
+                       if editions else f"Public feed retrieved; no \"{source['editionTitle']}\" editions in the feed.")
         else:
             entries = parse_feed(client.request(source["feed"], MAX_FEED_BYTES), {"id": source["id"], "feed": source["feed"]})
             examined, message = len(entries), "Public feed retrieved and parsed."
+        if source.get("note"):
+            message += " " + source["note"]
     except RobotsDenied as error:
         health.update(status="blocked", message=str(error))
         return [], health
@@ -544,10 +616,11 @@ def assemble(previous: dict, sources: list[dict], results: list[tuple[list[dict]
                 seen_titles.add(title_key(item["title"]))
                 candidates.append(item)
         candidates.sort(key=lambda item: (item["publishedAt"], item["url"]), reverse=True)
-        if len(candidates) > MAX_NEW_PER_SOURCE:
-            rejected["sourceCap"] += len(candidates) - MAX_NEW_PER_SOURCE
-        added.extend(candidates[:MAX_NEW_PER_SOURCE])
-        health["added"] = min(len(candidates), MAX_NEW_PER_SOURCE)
+        cap = source.get("maxNewPerRun", MAX_NEW_PER_SOURCE)
+        if len(candidates) > cap:
+            rejected["sourceCap"] += len(candidates) - cap
+        added.extend(candidates[:cap])
+        health["added"] = min(len(candidates), cap)
         health["rejected"] = dict(sorted(rejected.items()))
     state = copy.deepcopy(previous)
     state["items"] = sorted(added + state["items"], key=lambda item: (item["publishedAt"], item["url"]), reverse=True)[:MAX_STORED]
