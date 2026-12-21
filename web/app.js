@@ -208,7 +208,7 @@
       const run = aiNews.lastRun;
       const flagged = aiNews.items.filter(item => item.webIqImpact.flagged).length;
       byId("ai-news-description").textContent = aiNews.lastUpdated
-        ? `Updated daily from five fixed sources. Last update ${formatTime(aiNews.lastUpdated)}: ${run.successCount}/${run.coverage.length} sources succeeded. ${flagged} stored items are flagged for Web IQ impact. Every item has an Explain-like-I'm-5 summary.`
+        ? `Updated daily from ${run.coverage.length} approved sources. Last update ${formatTime(aiNews.lastUpdated)}: ${run.successCount}/${run.coverage.length} sources succeeded. ${flagged} stored items are flagged for Web IQ impact. Every item has an Explain-like-I'm-5 summary.`
         : "No AI News collection has run yet. Run python -m scripts.ai_news or the scheduled workflow.";
       const digests = byId("ai-digests");
       digests.replaceChildren(...aiNews.digests.slice(0, 2).map(renderDigest));

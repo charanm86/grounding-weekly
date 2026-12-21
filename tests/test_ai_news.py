@@ -42,7 +42,7 @@ def tagged(title, summary=""):
 
 
 class SourceAndRubricTests(unittest.TestCase):
-    def test_only_the_five_approved_sources_can_be_configured(self):
+    def test_only_approved_sources_can_be_configured(self):
         self.assertEqual({item["originUrl"] for item in SOURCES}, ai_news.APPROVED_SOURCES)
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
@@ -58,7 +58,8 @@ class SourceAndRubricTests(unittest.TestCase):
         self.assertTrue(flagged["flagged"])
         self.assertIn("web search", flagged["matchedKeywords"])
         self.assertTrue(flagged["whyItMatters"])
-        for title in ("New research on protein folding", "Background removal for photos", "Coding agent gets faster"):
+        for title in ("New research on protein folding", "Background removal for photos", "Coding agent gets faster",
+                      "Mind attribution in language models"):
             with self.subTest(title=title):
                 self.assertFalse(tagged(title)["flagged"])
         live = tagged("An agent that watches the news", "")
@@ -89,6 +90,8 @@ class SourceAndRubricTests(unittest.TestCase):
         podcast = ai_news.eli5(source("no-priors"), "Jensen on the next decade", "A conversation.", False)
         self.assertIn("people who build AI", podcast)
         self.assertIn("transcript", ai_news.eli5(source("no-priors"), "Episode", "Talk.", True))
+        paper = ai_news.eli5(source("dair-ai-papers"), "PS-Harness", "Optimizers rely on search algorithms and samples per prompt.", False)
+        self.assertIn("scientists", paper)
 
     def test_summary_drops_a_trailing_partial_sentence(self):
         excerpt = "An open framework for long-running agent teams with durable workflows. Why it ma..."
@@ -138,6 +141,69 @@ class YouTubeAdapterTests(unittest.TestCase):
         self.assertEqual(ai_news.attempt_transcript(client, [])["status"], "no-captions")
 
 
+def paper_section(number, name, intro, link=True):
+    figure = f'<div class="captioned-image-container"><figure><img src="https://substackcdn.com/{number}.png" alt="{name}"></figure></div>'
+    links = (f'<p><a href="https://academy.dair.ai/papers/{number}?x=1&amp;y=2" rel="">Paper</a> | '
+             f'<a href="https://x.com/dair_ai/status/{number}">Tweet</a></p>') if link else ""
+    return (f"<h2>{number}. {name}</h2>{figure}<p>{intro}</p>"
+            "<ul><li><p><strong>Why it matters:</strong> A detail.</p></li></ul>" + links)
+
+
+def paper_feed(*posts):
+    items = "".join(
+        f"<item><title>{title}</title><link>https://nlp.elvissaravia.com/p/{index}</link>"
+        f"<pubDate>{collector.iso(NOW - timedelta(days=1))}</pubDate><description>Short teaser.</description>"
+        f"<content:encoded><![CDATA[{body}]]></content:encoded></item>"
+        for index, (title, body) in enumerate(posts)
+    )
+    return ('<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>'
+            + items + "</channel></rss>").encode()
+
+
+INTRO = "Researchers show that web search agents with a retrieval budget write grounded answers with fewer citations missing."
+
+
+class PaperDigestTests(unittest.TestCase):
+    def test_numbered_papers_become_entries_and_other_posts_are_ignored(self):
+        body = (paper_section(1, "Search Budget", INTRO) + "<h2>Message from the Editor</h2><p>Try our new course on agents and tools.</p>"
+                + paper_section(2, "Linkless", "A second paper intro that is long enough to be used.", link=False))
+        raw = paper_feed(("\U0001f916 AI Agents Weekly: news", paper_section(1, "Not a paper", INTRO)),
+                         ("\U0001f947Top AI Papers of the Week", body))
+        entries, editions = ai_news.paper_entries(raw, source("dair-ai-papers"))
+        self.assertEqual(editions, 1)
+        self.assertEqual([item["title"] for item in entries], ["Search Budget", "Linkless"])
+        self.assertEqual(entries[0]["rawUrl"], "https://academy.dair.ai/papers/1?x=1&y=2")
+        self.assertEqual(entries[0]["excerpt"], INTRO)
+        self.assertEqual(entries[1]["rawUrl"], "")
+        with self.assertRaises(collector.CollectionError):
+            ai_news.paper_entries(b'<!DOCTYPE rss [<!ENTITY a "x">]><rss/>', source("dair-ai-papers"))
+
+    def test_papers_are_tagged_and_a_full_edition_fits_one_run(self):
+        papers = "".join(paper_section(number, f"Paper {number}", INTRO if number == 1 else f"Intro paragraph number {number} about model training.")
+                         for number in range(1, 11))
+        entries, _ = ai_news.paper_entries(paper_feed(("Top AI Papers of the Week", papers)), source("dair-ai-papers"))
+        self.assertEqual(len(entries), 10)
+        self.assertGreater(source("dair-ai-papers")["maxNewPerRun"], ai_news.MAX_NEW_PER_SOURCE)
+        state = ai_news.assemble(empty_state(), SOURCES, results({"dair-ai-papers": entries}), NOW, NO_OVERRIDES)
+        coverage = {item["sourceId"]: item for item in state["lastRun"]["coverage"]}
+        self.assertEqual(coverage["dair-ai-papers"]["added"], 10)
+        first = next(item for item in state["items"] if item["title"] == "Paper 1")
+        self.assertEqual((first["sourceKind"], first["url"]), ("Research digest", "https://academy.dair.ai/papers/1?x=1&y=2"))
+        self.assertTrue(first["webIqImpact"]["flagged"])
+        self.assertIn("Imagine", first["eli5"])
+
+    def test_layout_change_is_reported_as_a_failure(self):
+        raw = paper_feed(("Top AI Papers of the Week", "<p>An edition without numbered headings.</p>"))
+        with patch.object(ai_news.PublicClient, "request", return_value=raw):
+            entries, status = ai_news.collect_source(source("dair-ai-papers"), set(), NOW)
+        self.assertEqual((entries, status["status"]), ([], "failed"))
+        self.assertIn("layout may have changed", status["message"])
+        with patch.object(ai_news.PublicClient, "request", return_value=paper_feed(("Other post", "<p>Text.</p>"))):
+            entries, status = ai_news.collect_source(source("dair-ai-papers"), set(), NOW)
+        self.assertEqual((entries, status["status"]), ([], "ok"))
+        self.assertIn("LinkedIn", status["message"])
+
+
 class AssemblyTests(unittest.TestCase):
     def test_window_dedupe_cap_privacy_and_transcript_summary(self):
         fresh = [entry(f"Launch {number}", f"https://freshweights.com/launch/{number}", NOW - timedelta(hours=number))
@@ -172,7 +238,7 @@ class AssemblyTests(unittest.TestCase):
         failed = {item["id"]: "failed" for item in SOURCES if item["id"] != "freshweights"}
         second = ai_news.assemble(first, SOURCES, results(statuses=failed), NOW + timedelta(days=1), NO_OVERRIDES)
         self.assertEqual([item["url"] for item in second["items"]], ["https://feedough.co/p/post"])
-        self.assertEqual(second["lastRun"]["failureCount"], 4)
+        self.assertEqual(second["lastRun"]["failureCount"], len(SOURCES) - 1)
         with self.assertRaisesRegex(collector.CollectionError, "Zero successful"):
             ai_news.assemble(first, SOURCES, results(statuses={item["id"]: "failed" for item in SOURCES}), NOW, NO_OVERRIDES)
 

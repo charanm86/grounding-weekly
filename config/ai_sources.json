@@ -38,5 +38,16 @@
     "adapter": "youtube",
     "originUrl": "https://www.youtube.com/@NoPriorsPodcast",
     "listUrl": "https://www.youtube.com/@NoPriorsPodcast/videos"
+  },
+  {
+    "id": "dair-ai-papers",
+    "name": "Top AI Papers of the Week - DAIR.AI",
+    "kind": "Research digest",
+    "adapter": "paper-digest",
+    "originUrl": "https://www.linkedin.com/pulse/top-ai-papers-week-dair-ai-mxqve/",
+    "feed": "https://nlp.elvissaravia.com/feed",
+    "editionTitle": "Top AI Papers of the Week",
+    "maxNewPerRun": 10,
+    "note": "LinkedIn's robots.txt prohibits automated access, so the identical weekly edition is read from DAIR.AI's public Substack feed."
   }
 ]
