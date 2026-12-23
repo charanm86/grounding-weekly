@@ -1,8 +1,208 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-22T10:33:42Z",
+  "lastUpdated": "2026-12-23T10:33:51Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "085233aa43be6097",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/zonos3-small-open-61b-audio-language-model-for-tts-asr-and-translation",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "ZONOS3-Small: open 61B audio-language model for TTS, ASR and translation",
+      "summary": "Apache-2.0 MoE audio-language model, 61B total / 3.9B active, unifying TTS, ASR, speech translation and audio understanding in one checkpoint, with weights, training datasets and inference engine released together....",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"ZONOS3-Small\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "73d2e3eb4b5e27b1",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xpeng-yoyo-robotaxi-opens-to-the-public-in-guangzhou",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "XPENG YOYO robotaxi opens to the public in Guangzhou",
+      "summary": "XPENG opened its L4 robotaxi service to the general public via a WeChat mini-program, initially in parts of Guangzhou's Tianhe and Huangpu districts, 08:00-21:00.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"XPENG YOYO robotaxi opens to the public in Guangzhou\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b95cf98f896b14c0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/x-square-xcocobot-wheeled-dual-arm-service-robot-built-around-the-wall",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "X Square XCOCOBOT: wheeled dual-arm service robot built around the WALL-B world model",
+      "summary": "Service robot launched 22 Dec, the first hardware natively designed around the WALL-B unified world model, with 1.8 m reach and 6 kg dual-arm payload.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"X Square XCOCOBOT\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "83f7416379d482b0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/wiz-ai-unison-on-premises-speech-to-speech-voice-model-for-regulated",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "WIZ.AI Unison: on-premises speech-to-speech voice model for regulated industries",
+      "summary": "Real-time end-to-end voice model deployable on premises, launching as Unison Manila in Filipino, Taglish and English for banking, insurance, telecoms and government.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"WIZ.AI Unison\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "380e22be2548b7bc",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/ubtech-x-siemens-humanoid-walking-policy-co-simulated-with-structural",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "UBTECH x Siemens: humanoid walking policy co-simulated with structural deformation",
+      "summary": "UBTECH linked its Thinker-Sim training platform with Siemens Simcenter multibody and finite-element analysis, feeding leg structural deformation back into the humanoid walking control loop.",
+      "eli5": "Imagine scientists showing off a new trick they taught computers: that is the idea behind \"UBTECH x Siemens\". Today's lab experiment often becomes tomorrow's everyday feature.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fc2efbdf9ab8fd48",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tokcan-sovereign-canadian-inference-api-with-zero-data-retention",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "TokCAN: sovereign Canadian inference API with zero data retention",
+      "summary": "AutoInference serves open-source models on GPUs in Canada with zero data retention; a credits programme offers C$1,000 to 101 Canadians.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"TokCAN\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f7ce73a204570a29",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/skydive-neo-open-full-duplex-voice-agent-that-listens-sees-the-gui-and",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "Skydive-Neo: open full-duplex voice agent that listens, sees the GUI and acts",
+      "summary": "Native full-duplex voice computer-use agent: causal audio adapter and slot-selective CrossLink ports on a frozen 27B VLM with a 128K interleaved causal spine.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Skydive-Neo\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "computer-use"
+        ],
+        "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs.",
+        "rationale": "Matched Web IQ keywords: computer-use."
+      }
+    },
+    {
+      "id": "d9e32b398f95b62b",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sglang-v1-0-1-day-0-serving-for-21-new-models-online-nvfp4-quantization",
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "SGLang v1.0.1: day-0 serving for 21 new models, online NVFP4 quantization",
+      "summary": "Open-source LLM and multimodal serving framework release with 2,256 PRs from 485 contributors, support for 21 new models including Qwen4-35B-A3B and Tencent Hy4, and online NVFP4 quantization.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"SGLang v1.0.1\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "22d4cf2b0d597329",
+      "sourceId": "feedough",
+      "sourceName": "AI Enthusiasts by Feedough",
+      "sourceKind": "Newsletter",
+      "url": "https://feedough.co/p/your-ai-wrapped-2026-is-here",
+      "publishedAt": "2026-12-22T16:45:00Z",
+      "addedAt": "2026-12-23T10:33:51Z",
+      "title": "Your AI Wrapped 2026 Is Here",
+      "summary": "The breakthroughs, billion-dollar bets, bizarre incidents and everything that changed in AI this year.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Your AI Wrapped 2026 Is Here\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "deb6efdb399c83aa",
       "sourceId": "freshweights",
@@ -2600,16 +2800,25 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-22T10:33:42Z",
+      "generatedAt": "2026-12-23T10:33:51Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 24,
-      "webIqImpactCount": 4,
+      "totalItems": 33,
+      "webIqImpactCount": 5,
       "bySource": {
-        "Fresh Weights": 24
+        "AI Enthusiasts by Feedough": 1,
+        "Fresh Weights": 32
       },
-      "summary": "24 AI items from 1 sources so far; 4 flagged for Web IQ impact.",
+      "summary": "33 AI items from 2 sources so far; 5 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Skydive-Neo: open full-duplex voice agent that listens, sees the GUI and acts",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/skydive-neo-open-full-duplex-voice-agent-that-listens-sees-the-gui-and",
+          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Skydive-Neo\". You can simply speak to it instead of typing.",
+          "webIq": true,
+          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
+        },
         {
           "title": "SEO MCP by Screpy: talk to SEO data inside AI assistants",
           "sourceName": "Fresh Weights",
@@ -2643,18 +2852,10 @@
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         },
         {
-          "title": "WhatsUp: find the AI agent making your Mac run hot",
+          "title": "ZONOS3-Small: open 61B audio-language model for TTS, ASR and translation",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/whatsup-find-the-ai-agent-making-your-mac-run-hot",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"WhatsUp\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "Unitree UnifoLM-WBT-Dataset V3.0: 300+ hours of G1 whole-body manipulation data",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/unitree-unifolm-wbt-dataset-v3-0-300-hours-of-g1-whole-body",
-          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Unitree UnifoLM-WBT-Dataset V3.0\". It is one more way AI is becoming part of everyday work.",
+          "url": "https://freshweights.com/launch/zonos3-small-open-61b-audio-language-model-for-tts-asr-and-translation",
+          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"ZONOS3-Small\". You can simply speak to it instead of typing.",
           "webIq": false,
           "whyItMatters": ""
         }
@@ -2664,7 +2865,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-22T10:33:42Z",
+      "generatedAt": "2026-12-23T10:33:51Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -2798,27 +2999,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-22T10:33:42Z",
+    "checkedAt": "2026-12-23T10:33:51Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 8,
-          "sourceCap": 34
+          "alreadyStored": 6,
+          "sourceCap": 36
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -2828,12 +3029,12 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "ok",
         "entries": 20,
-        "added": 0,
+        "added": 1,
         "rejected": {
-          "alreadyStored": 4,
+          "alreadyStored": 3,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -2841,7 +3042,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -2853,7 +3054,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -2865,7 +3066,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-22T10:33:42Z",
+        "checkedAt": "2026-12-23T10:33:51Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
