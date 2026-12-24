@@ -1,8 +1,187 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-23T10:33:51Z",
+  "lastUpdated": "2026-12-24T10:44:37Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "17e743938dc4e936",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/unitree-g1-d-deployed-on-an-auto-parts-line-for-loading-and-unloading",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "Unitree G1-D deployed on an auto-parts line for loading and unloading",
+      "summary": "Unitree announced its G1-D dual-arm humanoid is deployed at an automotive interior-parts supplier for multi-workpiece loading and unloading, pairing a Code Agent for sequences, checks and retries with an embodied...",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"Unitree G1-D deployed on an auto-parts line for loading and unloading\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ec7c9a140e048691",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/uni-merge-v1-1-training-free-merging-of-specialist-models-with-license",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "Uni-merge v1.1: training-free merging of specialist models, with license audit",
+      "summary": "Model-merging toolkit for LLMs and MLLMs with 17 baselines, a calibration builder, a license-auditing merge planner and an Agent Skill.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Uni-merge v1.1\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "8d24575f29551134",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tinyasr-30-38-mib-int4-speech-models-for-75-languages-on-device",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "TinyASR: 30-38 MiB INT4 speech models for 75 languages, on-device everywhere",
+      "summary": "INT4 Zipformer packs of about 30-38 MiB per language across 75 languages, with streaming plus full-context second pass, punctuation, word timestamps, VAD and spoken-language ID.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"TinyASR\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "9f66a84a83e0a246",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/the-harness-one-agent-platform-spanning-robot-arms-guis-and-minecraft",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "The Harness: one agent platform spanning robot arms, GUIs and Minecraft",
+      "summary": "The Harness turns a foundation model into a policy for any embodiment, with decision order code, then learned policy, then LLM; model-written self-checking programs call bounded skills while a fixed safety shield...",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"The Harness\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "3051c40770f0eddd",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tensoraxiom-general-physics-foundation-model-for-industrial-simulation",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "TensorAxiom: general physics foundation model for industrial simulation",
+      "summary": "Physics foundation model pretrained on 8 classes of physical mechanisms, 100M+ simulation samples and 1M+ 3D geometries.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TensorAxiom\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "d789fc419c2e0b27",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/statefold-leads-swarms-cloud-computers-for-coding-agents-on-a-personal",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "Statefold Leads + Swarms: cloud computers for coding agents on a personal plan",
+      "summary": "Statefold relaunched on Product Hunt with Leads (standing-job threads) and Swarms (work split across up to 100 agents) running Claude Code, Codex and other coding agents in cloud sandboxes on a user's own...",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Statefold Leads + Swarms\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "8a9cb3f0f7beab47",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/solverstyle3d-upgrade-in-newton-rigid-deformable-coupling-for-robot",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "SolverStyle3D upgrade in Newton: rigid-deformable coupling for robot simulation",
+      "summary": "Newton's deformable-body solver, supplied by Style3D, gains bidirectional rigid-deformable coupling covering cloth, soft bodies, particles and rigid bodies in one chain, with a SynReal data platform alongside.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"SolverStyle3D upgrade in Newton\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "0fa5e6f51f7c9d4c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/skyfall-local-first-macos-computer-use-agent-planning-on-the-neural",
+      "publishedAt": "2026-12-24T00:00:00Z",
+      "addedAt": "2026-12-24T10:44:37Z",
+      "title": "Skyfall: local-first macOS computer-use agent planning on the Neural Engine",
+      "summary": "Menu-bar macOS agent that reads the screen via accessibility tree plus vision grounding, plans locally with a fine-tuned Gemma 4 E2B through LiteRT-LM, and proposes each action for approval.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Skyfall\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "computer-use",
+          "grounding"
+        ],
+        "whyItMatters": "Directly affects how AI answers are grounded in fresh web evidence.",
+        "rationale": "Matched Web IQ keywords: computer-use, grounding."
+      }
+    },
     {
       "id": "085233aa43be6097",
       "sourceId": "freshweights",
@@ -2800,17 +2979,25 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-23T10:33:51Z",
+      "generatedAt": "2026-12-24T10:44:37Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 33,
-      "webIqImpactCount": 5,
+      "totalItems": 41,
+      "webIqImpactCount": 6,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 32
+        "Fresh Weights": 40
       },
-      "summary": "33 AI items from 2 sources so far; 5 flagged for Web IQ impact.",
+      "summary": "41 AI items from 2 sources so far; 6 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Skyfall: local-first macOS computer-use agent planning on the Neural Engine",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/skyfall-local-first-macos-computer-use-agent-planning-on-the-neural",
+          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Skyfall\". You say what you want done on screen, and it does the clicking for you.",
+          "webIq": true,
+          "whyItMatters": "Directly affects how AI answers are grounded in fresh web evidence."
+        },
         {
           "title": "Skydive-Neo: open full-duplex voice agent that listens, sees the GUI and acts",
           "sourceName": "Fresh Weights",
@@ -2850,14 +3037,6 @@
           "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"mcp-kavach\". You can hand off busywork instead of doing every step yourself.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "ZONOS3-Small: open 61B audio-language model for TTS, ASR and translation",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/zonos3-small-open-61b-audio-language-model-for-tts-asr-and-translation",
-          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"ZONOS3-Small\". You can simply speak to it instead of typing.",
-          "webIq": false,
-          "whyItMatters": ""
         }
       ]
     },
@@ -2865,7 +3044,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-23T10:33:51Z",
+      "generatedAt": "2026-12-24T10:44:37Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -2999,27 +3178,28 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-23T10:33:51Z",
+    "checkedAt": "2026-12-24T10:44:37Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 6,
-          "sourceCap": 36
+          "alreadyStored": 1,
+          "privacyGuard": 1,
+          "sourceCap": 40
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -3029,12 +3209,12 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "ok",
         "entries": 20,
-        "added": 1,
+        "added": 0,
         "rejected": {
-          "alreadyStored": 3,
+          "alreadyStored": 4,
           "outsideWindow": 16
         },
         "message": "Public feed retrieved and parsed."
@@ -3042,7 +3222,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3054,7 +3234,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3066,7 +3246,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-23T10:33:51Z",
+        "checkedAt": "2026-12-24T10:44:37Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
