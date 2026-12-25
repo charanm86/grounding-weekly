@@ -1,8 +1,194 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-24T10:44:37Z",
+  "lastUpdated": "2026-12-25T10:53:19Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "b3968aa4be670c8a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xr-harness-robot-agent-protocol-lets-reasoning-models-discover-robot",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "XR-Harness: Robot Agent Protocol lets reasoning models discover robot capabilities at runtime",
+      "summary": "Open-source embodied agent framework unifying foundation-model reasoning, VLA execution and real-time device control in one closed loop.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"XR-Harness\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "agent",
+          "real-time"
+        ],
+        "whyItMatters": "Agents that use live web information increase demand for reliable grounding.",
+        "rationale": "Matched Web IQ keywords: agent, real-time."
+      }
+    },
+    {
+      "id": "82757c496cb23553",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/versal-cross-embodiment-robot-control-from-open-data-alone-with-a-non",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Versal: cross-embodiment robot control from open data alone, with a non-commercial catch",
+      "summary": "Embodied foundation model family with a Universal Action Interface, pretrained only on 21,446 hours of cleaned public robot demonstrations.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"Versal\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "9a447eccf5426dac",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/things-mcp-full-local-read-write-write-only-cloud-capture-for-ai",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Things MCP: full local read-write, write-only cloud capture for AI assistants",
+      "summary": "Official MCP support in Things 3.26 public beta: local Mac server with full access, cloud server that can add to-dos but cannot read existing ones.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Things MCP\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "f99858edc6176995",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/stylus-vector-editor-where-agents-edit-real-selectable-objects-on-a",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Stylus: vector editor where agents edit real selectable objects on a shared canvas",
+      "summary": "Desktop vector editor sharing one canvas with Codex and Claude via MCP; agent edits land as selectable, undoable objects in branched history.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stylus\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "1f596066e2605dcf",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/skyphone-voice-and-text-control-of-an-android-phone-through-a-realtime",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "skyphone: voice and text control of an Android phone through a realtime computer-use engine",
+      "summary": "Single-binary Rust CLI and apps stream an Android screen over WebRTC to a realtime computer-use engine executing taps, swipes and typing; also an MCP tool for screenshots and taps.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"skyphone\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "computer-use",
+          "mcp"
+        ],
+        "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs.",
+        "rationale": "Matched Web IQ keywords: computer-use, mcp."
+      }
+    },
+    {
+      "id": "880f6937bf4f341e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/roblox-build-describe-a-game-on-a-phone-a-lead-agent-dispatches",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Roblox Build: describe a game on a phone, a lead agent dispatches specialists to build it",
+      "summary": "Mobile Build tab turns a text description into a playable game as scripting, 3D scene and UI sub-agents assemble world, assets, music and animations in parallel.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Roblox Build\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fde22a0879b2fcb4",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/railway-express-every-coding-agent-gets-an-ephemeral-copy-of-a-full",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Railway Express: every coding agent gets an ephemeral copy of a full cloud stack",
+      "summary": "Virtual Production Environments give each agent sandbox-backed copies of API, worker, Redis and Postgres on a private network, with preview, telemetry and guardrails.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Railway Express\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e029c871cf03458a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/rabbit-os3-turns-the-r1-into-a-voice-remote-for-agents-on-connected",
+      "publishedAt": "2026-12-25T00:00:00Z",
+      "addedAt": "2026-12-25T10:53:19Z",
+      "title": "Rabbit OS3 turns the R1 into a voice remote for agents on connected computers",
+      "summary": "OS3 update lets the R1 drive agents running on up to 20 connected computers with local file and app access, with hosted plans or bring-your-own-key.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Rabbit OS3 turns the R1 into a voice remote for agents on connected computers\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "17e743938dc4e936",
       "sourceId": "freshweights",
@@ -2979,17 +3165,49 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-24T10:44:37Z",
+      "generatedAt": "2026-12-25T10:53:19Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 41,
-      "webIqImpactCount": 6,
+      "totalItems": 49,
+      "webIqImpactCount": 10,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 40
+        "Fresh Weights": 48
       },
-      "summary": "41 AI items from 2 sources so far; 6 flagged for Web IQ impact.",
+      "summary": "49 AI items from 2 sources so far; 10 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "XR-Harness: Robot Agent Protocol lets reasoning models discover robot capabilities at runtime",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/xr-harness-robot-agent-protocol-lets-reasoning-models-discover-robot",
+          "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"XR-Harness\". Robots can learn new jobs by watching instead of being programmed step by step.",
+          "webIq": true,
+          "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
+        },
+        {
+          "title": "Things MCP: full local read-write, write-only cloud capture for AI assistants",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/things-mcp-full-local-read-write-write-only-cloud-capture-for-ai",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Things MCP\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Stylus: vector editor where agents edit real selectable objects on a shared canvas",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/stylus-vector-editor-where-agents-edit-real-selectable-objects-on-a",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stylus\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "skyphone: voice and text control of an Android phone through a realtime computer-use engine",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/skyphone-voice-and-text-control-of-an-android-phone-through-a-realtime",
+          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"skyphone\". You say what you want done on screen, and it does the clicking for you.",
+          "webIq": true,
+          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
+        },
         {
           "title": "Skyfall: local-first macOS computer-use agent planning on the Neural Engine",
           "sourceName": "Fresh Weights",
@@ -3005,38 +3223,6 @@
           "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Skydive-Neo\". You can simply speak to it instead of typing.",
           "webIq": true,
           "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
-        },
-        {
-          "title": "SEO MCP by Screpy: talk to SEO data inside AI assistants",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/seo-mcp-by-screpy-talk-to-seo-data-inside-ai-assistants",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"SEO MCP by Screpy\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": true,
-          "whyItMatters": "Affects the web coverage and freshness that grounding depends on."
-        },
-        {
-          "title": "Reverse API Engineer: captured web traffic becomes a typed API client",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/reverse-api-engineer-captured-web-traffic-becomes-a-typed-api-client",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Reverse API Engineer\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": true,
-          "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
-        },
-        {
-          "title": "Morgen MCP: plan the day by asking Claude or ChatGPT",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/morgen-mcp-plan-the-day-by-asking-claude-or-chatgpt",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Morgen MCP\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "mcp-kavach: static scanner for MCP configs, skills and hidden injection",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/mcp-kavach-static-scanner-for-mcp-configs-skills-and-hidden-injection",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"mcp-kavach\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         }
       ]
     },
@@ -3044,7 +3230,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-24T10:44:37Z",
+      "generatedAt": "2026-12-25T10:53:19Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -3178,28 +3364,28 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-24T10:44:37Z",
+    "checkedAt": "2026-12-25T10:53:19Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 1,
+          "alreadyStored": 2,
           "privacyGuard": 1,
-          "sourceCap": 40
+          "sourceCap": 39
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -3209,20 +3395,20 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
         "rejected": {
-          "alreadyStored": 4,
-          "outsideWindow": 16
+          "alreadyStored": 3,
+          "outsideWindow": 17
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3234,7 +3420,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3246,7 +3432,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-24T10:44:37Z",
+        "checkedAt": "2026-12-25T10:53:19Z",
         "status": "ok",
         "entries": 80,
         "added": 0,

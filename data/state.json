@@ -1,8 +1,201 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-12-18",
-  "lastSuccessfulRefresh": "2026-12-18T09:54:43Z",
+  "currentEditionId": "2026-12-25",
+  "lastSuccessfulRefresh": "2026-12-25T10:53:29Z",
   "editions": [
+    {
+      "id": "2026-12-25",
+      "date": "2026-12-25",
+      "name": "Weekly briefing - 2026-12-25",
+      "origin": "collected",
+      "outcome": "stories",
+      "refreshedAt": "2026-12-25T10:53:29Z",
+      "windowStart": "2026-12-18T10:53:24Z",
+      "windowEnd": "2026-12-25T10:53:24Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2026-12-25T10:53:24Z",
+          "status": "ok",
+          "entries": 1492,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 11,
+            "outsideWindow": 1481
+          },
+          "bytes": 918604,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2026-12-25T10:53:24Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 4,
+            "invalidDate": 1,
+            "outsideWindow": 15
+          },
+          "bytes": 724248,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2026-12-25T10:53:24Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2026-12-25T10:53:24Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 10
+          },
+          "bytes": 161820,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2026-12-25T10:53:24Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 19,
+            "outsideWindow": 11
+          },
+          "bytes": 67125,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 919665,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 3,
+            "outsideWindow": 17
+          },
+          "bytes": 2630438,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 555376,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10,
+            "outsideWindow": 10
+          },
+          "bytes": 1171955,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 92789,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 31317,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2026-12-25T10:53:25Z",
+          "status": "ok",
+          "entries": 33,
+          "eligible": 1,
+          "selected": 1,
+          "rejected": {
+            "offTopic": 9,
+            "notNewPreprint": 23
+          },
+          "bytes": 73313,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": [
+        {
+          "id": "75c1065d5d57d74c",
+          "sourceId": "arxiv-ir",
+          "kind": "Research / preprint",
+          "topic": "Web grounding",
+          "publishedAt": "2026-12-25T05:00:00Z",
+          "title": "Clarification Timing under a Fixed Search Budget",
+          "excerpt": "arXiv:2612.41080v1 Announce Type: new Abstract: Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "grounded answer"
+          ],
+          "evidence": "Preprint; peer review not established",
+          "url": "https://arxiv.org/abs/2612.41080",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. A preprint is research, not a verified product capability or a claim of peer review."
+        }
+      ]
+    },
     {
       "id": "2026-12-18",
       "date": "2026-12-18",
