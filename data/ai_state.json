@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-25T10:53:19Z",
+  "lastUpdated": "2026-12-26T10:24:47Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "9da29c00457eac3b",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vercel-drives-without-a-sandbox-direct-file-access-for-persistent-agent",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "Vercel Drives without a Sandbox: direct file access for persistent agent storage",
+      "summary": "Vercel Drives can now be read and written via REST API, JavaScript and Python SDKs or CLI without starting a sandbox.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Vercel Drives without a Sandbox\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "13f590c19ec8677a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/trellis-2-turbo-mit-4-step-image-to-3d-weights-up-to-4-5x-faster-in",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "TRELLIS.2 Turbo: MIT 4-step image-to-3D weights up to 4.5x faster in ComfyUI",
+      "summary": "Voyager distilled Microsoft TRELLIS.2 shape stages to 4 steps, shipping MIT BF16 and INT8 weights that turn one image into a textured GLB.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"TRELLIS.2 Turbo\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "32f7a37ce74c4f55",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-cloud-ai-gateway-unifies-model-mcp-and-agent-governance",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "Tencent Cloud AI Gateway unifies model, MCP and agent governance",
+      "summary": "Unified gateway with centralized keys, desensitization, token accounting, OpenAI-Anthropic protocol conversion, OpenAPI-to-MCP generation and an AI registry.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent Cloud AI Gateway unifies model, MCP and agent governance\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "316fda42d483c753",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-cloud-agent-runtime-snapshot-forking-rl-sandboxes-at-minimax",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "Tencent Cloud Agent Runtime: snapshot-forking RL sandboxes at MiniMax scale",
+      "summary": "Twenty-plus sandbox optimizations disclosed Dec 25: 60 ms startup, 160k sandboxes per minute, snapshot forking to branch a training step, and task-image decoupling.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent Cloud Agent Runtime\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "9d1d44b350aae33c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/t3os-headless-ubuntu-that-turns-a-spare-pc-into-a-dedicated-coding",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "t3os: headless Ubuntu that turns a spare PC into a dedicated coding-agent worker",
+      "summary": "MIT early-alpha Ubuntu 26.04 Server setup for Claude Code, Codex and T3 Code, with per-thread virtual screens, sleep disabled and bash-first tooling.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"t3os\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "a75b8f3ec4ab57fa",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/pushary-for-partners-bring-users-back-when-an-agent-needs-their-ok",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "Pushary for Partners: bring users back when an agent needs their OK",
+      "summary": "Embeddable human-approval layer that pushes an in-product agent's question to the right user's phone, with optional reminder calls and an audit record.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Pushary for Partners\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "d12614d9f94fa83d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/openai-sound-generation-layered-stereo-audio-inside-chatgpt-and-codex",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "OpenAI Sound Generation: layered stereo audio inside ChatGPT and Codex",
+      "summary": "Paid ChatGPT and Codex users can generate and layer sound effects, ambience, instrumental music and synthetic speech from text prompts.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"OpenAI Sound Generation\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "05f4efc2b6bef15a",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/offdesk-run-a-team-of-ai-agents-on-your-own-computers",
+      "publishedAt": "2026-12-26T00:00:00Z",
+      "addedAt": "2026-12-26T10:24:47Z",
+      "title": "Offdesk: run a team of AI agents on your own computers",
+      "summary": "Open-source, self-hosted hub that coordinates role-based agents running the real Claude Code, Codex or Antigravity CLIs across a user's own machines.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Offdesk\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "b3968aa4be670c8a",
       "sourceId": "freshweights",
@@ -3165,17 +3343,25 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-25T10:53:19Z",
+      "generatedAt": "2026-12-26T10:24:47Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 49,
-      "webIqImpactCount": 10,
+      "totalItems": 57,
+      "webIqImpactCount": 11,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 48
+        "Fresh Weights": 56
       },
-      "summary": "49 AI items from 2 sources so far; 10 flagged for Web IQ impact.",
+      "summary": "57 AI items from 2 sources so far; 11 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Tencent Cloud AI Gateway unifies model, MCP and agent governance",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/tencent-cloud-ai-gateway-unifies-model-mcp-and-agent-governance",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent Cloud AI Gateway unifies model, MCP and agent governance\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
         {
           "title": "XR-Harness: Robot Agent Protocol lets reasoning models discover robot capabilities at runtime",
           "sourceName": "Fresh Weights",
@@ -3215,14 +3401,6 @@
           "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Skyfall\". You say what you want done on screen, and it does the clicking for you.",
           "webIq": true,
           "whyItMatters": "Directly affects how AI answers are grounded in fresh web evidence."
-        },
-        {
-          "title": "Skydive-Neo: open full-duplex voice agent that listens, sees the GUI and acts",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/skydive-neo-open-full-duplex-voice-agent-that-listens-sees-the-gui-and",
-          "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Skydive-Neo\". You can simply speak to it instead of typing.",
-          "webIq": true,
-          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
         }
       ]
     },
@@ -3230,7 +3408,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-25T10:53:19Z",
+      "generatedAt": "2026-12-26T10:24:47Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -3364,28 +3542,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-25T10:53:19Z",
+    "checkedAt": "2026-12-26T10:24:47Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 2,
-          "privacyGuard": 1,
-          "sourceCap": 39
+          "alreadyStored": 6,
+          "sourceCap": 36
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -3395,7 +3572,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -3408,7 +3585,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3420,7 +3597,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3432,7 +3609,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-25T10:53:19Z",
+        "checkedAt": "2026-12-26T10:24:47Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
