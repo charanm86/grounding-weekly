@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-26T10:24:47Z",
+  "lastUpdated": "2026-12-27T10:34:13Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "41ae6bcc43f4afab",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vercel-racing-club-race-drivers-written-by-eight-ai-models",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "Vercel Racing Club: race drivers written by eight AI models",
+      "summary": "Browser racing game where eight frontier models get ten-minute turns to write and revise a Rust driver compiled to WebAssembly from telemetry.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Vercel Racing Club\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "8dd624dd424db475",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vercel-ai-gateway-auto-routing-vercel-auto",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "Vercel AI Gateway Auto Routing (vercel/auto)",
+      "summary": "Public beta virtual model that routes each request to a difficulty-matched model while preserving warm prompt caches.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Vercel AI Gateway Auto Routing (vercel/auto)\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fec09377573becb0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/thinkrail-jetbrains-agentic-ide-with-worktree-isolated-agents",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "ThinkRail: JetBrains agentic IDE with worktree-isolated agents",
+      "summary": "Agentic IDE built on the Pi harness with isolated git-worktree workspaces per task, spec-driven development and living specs.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"ThinkRail\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "2be5916b42768218",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-xiaoyuan-personal-agent-test",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "Tencent Xiaoyuan personal agent test",
+      "summary": "Tencent began pushing Xiaoyuan standalone personal-assistant test invites inside Yuanbao, with a Macau App Store listing appearing the same day.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent Xiaoyuan personal agent test\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b9054295685517b0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/superintelligence-1-72-9m-reasoning-model-under-apache-2-0",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "Superintelligence-1: 72.9M reasoning model under Apache-2.0",
+      "summary": "Deep-thin 20-layer decoder trained on 20B tokens, with weights, GGUF builds and a custom vLLM plugin; self-reported 18.95% GSM8K pass@1.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Superintelligence-1\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "9bb0e8a503979d57",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/soop-supers-physical-ai-humanoid-that-films-livestreams",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "SOOP Supers: physical-AI humanoid that films livestreams",
+      "summary": "South Korean platform SOOP unveiled Supers at its Dec 26 Streamer Awards: a front-camera humanoid that films broadcasts and reacts to viewer donations with poses and dance.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"SOOP Supers\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fd965d68a9b40dff",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/solidcraft-open-source-parametric-3d-cad-for-a-human-and-a-coding-agent",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "SolidCraft: open-source parametric 3D CAD for a human and a coding agent",
+      "summary": "Free pure-Rust parametric CAD for desktop and web with a built-in MCP server and agent chat; an agent designs a part and a human tweaks dimensions on the same live model.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"SolidCraft\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "3c4a704cf143634f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/smooth-rust-windows-11-shell-that-watches-ai-plan-limits",
+      "publishedAt": "2026-12-27T00:00:00Z",
+      "addedAt": "2026-12-27T10:34:13Z",
+      "title": "Smooth: Rust Windows 11 shell that watches AI plan limits",
+      "summary": "GPL-3.0 native Rust replacement for taskbar, Start, Alt+Tab and quick settings, with a glass-island bar and live window previews.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Smooth\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "9da29c00457eac3b",
       "sourceId": "freshweights",
@@ -3343,17 +3521,25 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-26T10:24:47Z",
+      "generatedAt": "2026-12-27T10:34:13Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 57,
-      "webIqImpactCount": 11,
+      "totalItems": 65,
+      "webIqImpactCount": 12,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 56
+        "Fresh Weights": 64
       },
-      "summary": "57 AI items from 2 sources so far; 11 flagged for Web IQ impact.",
+      "summary": "65 AI items from 2 sources so far; 12 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "SolidCraft: open-source parametric 3D CAD for a human and a coding agent",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/solidcraft-open-source-parametric-3d-cad-for-a-human-and-a-coding-agent",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"SolidCraft\". You describe what you want and get it without needing to draw.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
         {
           "title": "Tencent Cloud AI Gateway unifies model, MCP and agent governance",
           "sourceName": "Fresh Weights",
@@ -3393,14 +3579,6 @@
           "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"skyphone\". You say what you want done on screen, and it does the clicking for you.",
           "webIq": true,
           "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
-        },
-        {
-          "title": "Skyfall: local-first macOS computer-use agent planning on the Neural Engine",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/skyfall-local-first-macos-computer-use-agent-planning-on-the-neural",
-          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Skyfall\". You say what you want done on screen, and it does the clicking for you.",
-          "webIq": true,
-          "whyItMatters": "Directly affects how AI answers are grounded in fresh web evidence."
         }
       ]
     },
@@ -3408,7 +3586,7 @@
       "id": "2026-W51",
       "label": "Week of 14 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-26T10:24:47Z",
+      "generatedAt": "2026-12-27T10:34:13Z",
       "windowStart": "2026-12-13T18:30:00Z",
       "windowEnd": "2026-12-20T18:30:00Z",
       "totalItems": 67,
@@ -3542,27 +3720,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-26T10:24:47Z",
+    "checkedAt": "2026-12-27T10:34:13Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 6,
-          "sourceCap": 36
+          "alreadyStored": 8,
+          "sourceCap": 34
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -3572,7 +3750,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -3585,7 +3763,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3597,7 +3775,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3609,7 +3787,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-26T10:24:47Z",
+        "checkedAt": "2026-12-27T10:34:13Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
