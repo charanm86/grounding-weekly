@@ -1,8 +1,406 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-27T10:34:13Z",
+  "lastUpdated": "2026-12-28T11:59:22Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "4224f43f76ab0d6e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/weight-diffusion-generate-humanoid-control-policies-by-diffusing-their",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Weight Diffusion: generate humanoid control policies by diffusing their weights",
+      "summary": "Autoencoder plus diffusion transformer generating Unitree G1 policy weights; code and datasets released Dec 27, MIT.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Weight Diffusion\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "4300277723cccb96",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-weknora-v0-9-3-knowledge-platform-adds-cost-metering-and-budgets",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Tencent WeKnora v0.9.3: knowledge platform adds cost metering and budgets",
+      "summary": "Tencent open-source LLM knowledge platform adds usage tracking, budget alerts and loop-breaking for agents. Why it matters: Production-grade cost governance in a 40k-star MIT platform, including fallback chat models.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent WeKnora v0.9.3\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "493a95f4d6b1c443",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-hy-3d-3-6-via-openrouter-s-3d-generation-api-alpha",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha",
+      "summary": "OpenRouter opened an alpha 3D API with Tencent Hunyuan HY 3D 3.6 as sole launch model. Why it matters: A production 3D generator behind the same key and invoice as hundreds of text, image and video models.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "16262077d822ae90",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/supersafe-constrained-rl-safety-layer-for-humanoid-motion-tracking",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "SuperSafe: constrained-RL safety layer for humanoid motion tracking",
+      "summary": "Berkeley policy tracks 40 motion clips on a Unitree G1 while dodging thrown objects. Why it matters: Dodge rates near 90% in simulation with a learned safe set as an explicit safety certificate.",
+      "eli5": "Imagine a lock and alarm system that keeps AI tools from doing unsafe things: that is the idea behind \"SuperSafe\". It helps people trust AI helpers with real work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "71d6c6ce670f15f5",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/subquad-inkling-2-mini-4m-zellige-extends-inkling-2-mini-to-4m-tokens",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "SubQuad-Inkling-2-Mini-4M: Zellige extends Inkling-2-Mini to 4M tokens with sparse attention",
+      "summary": "Zellige AI released merged Apache-2.0 weights extending Thinking Machines' Inkling-2-Mini from 1M to 4M tokens, plus a pure-Python sparse-attention plugin for stock vLLM on CUDA and ROCm and GGUF builds for...",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"SubQuad-Inkling-2-Mini-4M\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "c765182bda3af7ec",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/simon-coding-agents-synthesise-humanoid-motion-from-language-specs",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "SIMON: coding agents synthesise humanoid motion from language specs",
+      "summary": "An agent writes whole-body motion programs, verifies them in physics, and distils reusable skills. Why it matters: Solves 98.4% of 1,856 simulated scenes from language alone; 53 of 60 real-robot trials succeeded.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"SIMON\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ec421dad71c7f56c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/pingo-english-edge-150-kib-text-to-speech-for-a-classic-esp32",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Pingo English edge: 150 KiB text-to-speech for a classic ESP32",
+      "summary": "English TTS in about 150 KiB of weights, plain C, faster than real time on an ESP32 with no PSRAM. Why it matters: 24 kHz speech, two voices, trained from scratch in about two hours on one RTX 4070.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"Pingo English edge\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b6ef545c4dc82855",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/phycoder-tsinghua-and-manifold-ai-robot-use-model-hits-75-on-libero",
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Phycoder: Tsinghua and Manifold AI robot-use model hits 75% on LIBERO with 10x less RL compute",
+      "summary": "Phycoder, from Tsinghua University and Manifold AI, trains a Qwen3.8-27B base into a native robot-use agent with the SPARK reinforcement-learning framework: zero demonstrations, zero 3D tools, executable 6-DoF motion...",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"Phycoder\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "f383bec8f10d73ca",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://arxiv.org/abs/2612.37536",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "MemoraX W1",
+      "summary": "MemoraX AI trained dedicated 9B memory-writing models (MemoraX W1, built on Qwen3.5-9B) that decide what a long-term agent should save, since a detail dropped at write time cannot be recovered by better retrieval later.",
+      "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"MemoraX W1\". Answers come with sources, so you can check that they are true.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "retrieval"
+        ],
+        "whyItMatters": "Retrieval quality sets the ceiling for grounded-answer quality.",
+        "rationale": "Matched Web IQ keywords: retrieval."
+      }
+    },
+    {
+      "id": "be4946e8cc76efa7",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://arxiv.org/abs/2612.26372",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Online Context Distillation",
+      "summary": "Context distillation usually needs a separate training pipeline that produces an adapter, which then has to be managed and applied to the serving model.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Online Context Distillation\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "a969072da83fcf6e",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/the-harness-one-agent-harness-for-anything-that-acts-2612.39739",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "The Harness",
+      "summary": "Agents that act from pixels, whether on a robot arm or a desktop, usually rely on one model in one role. Trained action models are fast but narrow, while foundation models are general but slow, costly, and unsafe when every action waits on them.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"The Harness\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "027fb3f22f4c7517",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/skill2env-reinforcing-agents-with-collective-skills-2612.31936",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Skill2Env",
+      "summary": "Public Agent Skills already describe tasks people want automated, along with the workflow to follow and often a way to check success.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Skill2Env\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "79b8ca46ed20f324",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/skill-lock-in-silent-retirement-failures-in-self-evolving-llm-skill-libraries-2612.38463",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Skill Lock-In",
+      "summary": "AWS researchers show that self-evolving agents can keep harmful skills in their libraries because sparse use, optimistic judge feedback, and routing changes keep the measured harm too small to trigger removal.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Skill Lock-In\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "4c3cdd673b3f130d",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/self-induced-livelock-in-llm-agent-harnesses-2612.29384",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Self-Induced Livelock",
+      "summary": "Context compaction can trap a coding agent in a loop, since the summary drops a file the model needs, and rereading it triggers another compaction that drops a different file.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Self-Induced Livelock\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "0b376e579d2a8f50",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/intellect-4-2612.35428",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "INTELLECT-4",
+      "summary": "Prime Intellect’s technical report argues that open-weight models handle long-running agentic work well only when post-training data, environments, harnesses, and RL infrastructure are designed together.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"INTELLECT-4\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "805ab3b261561193",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/from-failures-to-evolution-behavioral-rubrics-for-self-evolving-agent-harnesses-2612.33053",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Rubric-Guided Harness Evolution",
+      "summary": "Automated harness evolution improves an agent without touching model weights, but existing methods go straight from execution evidence to harness edits. This paper proposes rubric-guided harness evolution (RHE), which adds a behavioral rubric in between.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Rubric-Guided Harness Evolution\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "bf54311ae2741d02",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/end-to-end-scaling-ladders-via-item-response-scaling-laws-2612.36051",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "End-to-End Scaling Ladders",
+      "summary": "Pretraining teams use ladders of small models to predict how large runs will go, but post-training rarely has an equivalent, even as it takes a growing share of compute and base models keep getting larger.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"End-to-End Scaling Ladders\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "762fb3179e70ffb3",
+      "sourceId": "dair-ai-papers",
+      "sourceName": "Top AI Papers of the Week - DAIR.AI",
+      "sourceKind": "Research digest",
+      "url": "https://academy.dair.ai/papers/decentralized-agent-swarms-how-do-agents-communicate-and-coordinate-2612.31265",
+      "publishedAt": "2026-12-27T16:11:33Z",
+      "addedAt": "2026-12-28T11:59:22Z",
+      "title": "Decentralized Agent Swarms",
+      "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration, but it is unclear when a swarm beats a single agent.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Decentralized Agent Swarms\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "41ae6bcc43f4afab",
       "sourceId": "freshweights",
@@ -3518,20 +3916,93 @@
   ],
   "digests": [
     {
+      "id": "2026-W53",
+      "label": "Week of 28 December 2026",
+      "complete": false,
+      "generatedAt": "2026-12-28T11:59:22Z",
+      "windowStart": "2026-12-27T18:30:00Z",
+      "windowEnd": "2027-01-03T18:30:00Z",
+      "totalItems": 8,
+      "webIqImpactCount": 0,
+      "bySource": {
+        "Fresh Weights": 8
+      },
+      "summary": "8 AI items from 1 sources so far; 0 flagged for Web IQ impact.",
+      "highlights": [
+        {
+          "title": "Weight Diffusion: generate humanoid control policies by diffusing their weights",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/weight-diffusion-generate-humanoid-control-policies-by-diffusing-their",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Weight Diffusion\". Apps built on it can become smarter, faster or cheaper.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Tencent WeKnora v0.9.3: knowledge platform adds cost metering and budgets",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/tencent-weknora-v0-9-3-knowledge-platform-adds-cost-metering-and-budgets",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent WeKnora v0.9.3\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/tencent-hy-3d-3-6-via-openrouter-s-3d-generation-api-alpha",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha\". You describe what you want and get it without needing to draw.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "SuperSafe: constrained-RL safety layer for humanoid motion tracking",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/supersafe-constrained-rl-safety-layer-for-humanoid-motion-tracking",
+          "eli5": "Imagine a lock and alarm system that keeps AI tools from doing unsafe things: that is the idea behind \"SuperSafe\". It helps people trust AI helpers with real work.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "SubQuad-Inkling-2-Mini-4M: Zellige extends Inkling-2-Mini to 4M tokens with sparse attention",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/subquad-inkling-2-mini-4m-zellige-extends-inkling-2-mini-to-4m-tokens",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"SubQuad-Inkling-2-Mini-4M\". Apps built on it can become smarter, faster or cheaper.",
+          "webIq": false,
+          "whyItMatters": ""
+        },
+        {
+          "title": "SIMON: coding agents synthesise humanoid motion from language specs",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/simon-coding-agents-synthesise-humanoid-motion-from-language-specs",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"SIMON\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": false,
+          "whyItMatters": ""
+        }
+      ]
+    },
+    {
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
-      "complete": false,
-      "generatedAt": "2026-12-27T10:34:13Z",
+      "complete": true,
+      "generatedAt": "2026-12-28T11:59:22Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
-      "totalItems": 65,
-      "webIqImpactCount": 12,
+      "totalItems": 75,
+      "webIqImpactCount": 13,
       "bySource": {
         "AI Enthusiasts by Feedough": 1,
-        "Fresh Weights": 64
+        "Fresh Weights": 64,
+        "Top AI Papers of the Week - DAIR.AI": 10
       },
-      "summary": "65 AI items from 2 sources so far; 12 flagged for Web IQ impact.",
+      "summary": "75 AI items from 3 sources; 13 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "MemoraX W1",
+          "sourceName": "Top AI Papers of the Week - DAIR.AI",
+          "url": "https://arxiv.org/abs/2612.37536",
+          "eli5": "Imagine a very fast librarian who finds the right web pages and shows where each answer came from: that is the idea behind \"MemoraX W1\". Answers come with sources, so you can check that they are true.",
+          "webIq": true,
+          "whyItMatters": "Retrieval quality sets the ceiling for grounded-answer quality."
+        },
         {
           "title": "SolidCraft: open-source parametric 3D CAD for a human and a coding agent",
           "sourceName": "Fresh Weights",
@@ -3571,14 +4042,6 @@
           "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stylus\". You can hand off busywork instead of doing every step yourself.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "skyphone: voice and text control of an Android phone through a realtime computer-use engine",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/skyphone-voice-and-text-control-of-an-android-phone-through-a-realtime",
-          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"skyphone\". You say what you want done on screen, and it does the clicking for you.",
-          "webIq": true,
-          "whyItMatters": "Agents acting on live web pages are both a new consumer and a competitor of web-grounding APIs."
         }
       ]
     },
@@ -3720,27 +4183,26 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-27T10:34:13Z",
+    "checkedAt": "2026-12-28T11:59:22Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 8,
-          "sourceCap": 34
+          "sourceCap": 42
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -3750,7 +4212,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -3763,7 +4225,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3775,7 +4237,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -3787,12 +4249,12 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-27T10:34:13Z",
+        "checkedAt": "2026-12-28T11:59:22Z",
         "status": "ok",
         "entries": 80,
-        "added": 0,
+        "added": 10,
         "rejected": {
-          "alreadyStored": 20,
+          "alreadyStored": 10,
           "outsideWindow": 60
         },
         "message": "Public feed retrieved; 8 \"Top AI Papers of the Week\" editions split into papers. LinkedIn's robots.txt prohibits automated access, so the identical weekly edition is read from DAIR.AI's public Substack feed."
