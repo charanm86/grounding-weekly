@@ -1,8 +1,187 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-28T11:59:22Z",
+  "lastUpdated": "2026-12-29T11:24:02Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "1d575502f787a9da",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/uncraq-29m-parameter-browser-model-that-removes-painting-craquelure",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "Uncraq: 29M-parameter browser model that removes painting craquelure",
+      "summary": "NAFNet fine-tune trained on synthetic crack patterns lifted from old paintings, running on-device via ONNX Runtime Web, WebGPU and WASM.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Uncraq\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "910d95f27b0c7d4e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tydflow-1-0-probabilistic-time-series-foundation-models-from-18m-to-316m",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "TydFlow-1.0: probabilistic time-series foundation models from 18M to 316M",
+      "summary": "Four pretrained multivariate forecasting models with multi-resolution patches up to 16,384 steps and non-crossing deciles, no per-dataset tuning.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TydFlow-1.0\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "05e892a082f349b2",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/turingq-quslim-1-0-quantum-enhanced-llm-compression-on-ordinary-gpus",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "TuringQ QuSlim 1.0: quantum-enhanced LLM compression on ordinary GPUs",
+      "summary": "Compression software combining expert-pruning search, capability recovery and multi-GPU placement, running on ordinary GPUs at inference time.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TuringQ QuSlim 1.0\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "6efcfb0480da9b47",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/terraweld-persistent-3d-gaussian-worlds-from-sparse-generated-panoramas",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "TerraWeld: persistent 3D Gaussian worlds from sparse generated panoramas",
+      "summary": "Tencent and university researchers reconstruct explorable 3D Gaussian scenes from 12 generated panoramas in about 317 seconds on one RTX 4090, aligning geometry first then welding texture detail location by location...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"TerraWeld\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "efcfe54fa851d6b0",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-workbuddy-code-wechat-mini-program-steer-coding-agents-from",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "Tencent WorkBuddy Code WeChat mini-program: steer coding agents from your phone",
+      "summary": "WeChat mini-program remote console for the desktop WorkBuddy Code IDE: dispatch tasks, steer or interrupt, approve permissions and view diffs from the phone while execution stays on the desktop.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Tencent WorkBuddy Code WeChat mini-program\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "949e29053c1b69ab",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-hunyuan-hypa-hy4-hypa-coding-agent-harnesses-drive-robots",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "Tencent Hunyuan Hypa + Hy4-Hypa: coding-agent harnesses drive robots through five tools",
+      "summary": "Physical-world agent framework driving robots via /spec, /status, /observe, /act, /finish through unchanged Claude Code/Codex harnesses, plus Hy4-Hypa post-trained on 300k general + 100k robot trajectories.",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"Tencent Hunyuan Hypa + Hy4-Hypa\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "dd19391b7890e0bb",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/t3-code-v0-1-18-one-open-source-app-to-run-every-coding-agent",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "T3 Code v0.1.18: one open-source app to run every coding agent",
+      "summary": "MIT-licensed control plane (pingdotgg/t3code, 116k stars) drives Claude Code, Codex, Cursor, OpenCode and other ACP agents from desktop, web and phone; v0.1.18 landed 26 Dec and topped Product Hunt developer tools on...",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"T3 Code v0.1.18\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "agent",
+          "web"
+        ],
+        "whyItMatters": "Agents that use live web information increase demand for reliable grounding.",
+        "rationale": "Matched Web IQ keywords: agent, web."
+      }
+    },
+    {
+      "id": "798842b90ffaa32f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/stepfun-step-code-desktop-hours-long-coding-workspace-with-parallel",
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "addedAt": "2026-12-29T11:24:02Z",
+      "title": "StepFun Step Code Desktop: hours-long coding workspace with parallel subagents",
+      "summary": "Desktop workspace integrated with Step 5: main session holds context while subagents edit files in parallel, one-command static-site publishing with rollback, /goal and /cron, free daily credits at launch.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"StepFun Step Code Desktop\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "4224f43f76ab0d6e",
       "sourceId": "freshweights",
@@ -3919,61 +4098,61 @@
       "id": "2026-W53",
       "label": "Week of 28 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-28T11:59:22Z",
+      "generatedAt": "2026-12-29T11:24:02Z",
       "windowStart": "2026-12-27T18:30:00Z",
       "windowEnd": "2027-01-03T18:30:00Z",
-      "totalItems": 8,
-      "webIqImpactCount": 0,
+      "totalItems": 16,
+      "webIqImpactCount": 1,
       "bySource": {
-        "Fresh Weights": 8
+        "Fresh Weights": 16
       },
-      "summary": "8 AI items from 1 sources so far; 0 flagged for Web IQ impact.",
+      "summary": "16 AI items from 1 sources so far; 1 flagged for Web IQ impact.",
       "highlights": [
         {
-          "title": "Weight Diffusion: generate humanoid control policies by diffusing their weights",
+          "title": "T3 Code v0.1.18: one open-source app to run every coding agent",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/weight-diffusion-generate-humanoid-control-policies-by-diffusing-their",
-          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Weight Diffusion\". Apps built on it can become smarter, faster or cheaper.",
+          "url": "https://freshweights.com/launch/t3-code-v0-1-18-one-open-source-app-to-run-every-coding-agent",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"T3 Code v0.1.18\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
+        },
+        {
+          "title": "Uncraq: 29M-parameter browser model that removes painting craquelure",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/uncraq-29m-parameter-browser-model-that-removes-painting-craquelure",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Uncraq\". Apps built on it can become smarter, faster or cheaper.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "Tencent WeKnora v0.9.3: knowledge platform adds cost metering and budgets",
+          "title": "TydFlow-1.0: probabilistic time-series foundation models from 18M to 316M",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tencent-weknora-v0-9-3-knowledge-platform-adds-cost-metering-and-budgets",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tencent WeKnora v0.9.3\". You can hand off busywork instead of doing every step yourself.",
+          "url": "https://freshweights.com/launch/tydflow-1-0-probabilistic-time-series-foundation-models-from-18m-to-316m",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TydFlow-1.0\". Apps built on it can become smarter, faster or cheaper.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha",
+          "title": "TuringQ QuSlim 1.0: quantum-enhanced LLM compression on ordinary GPUs",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tencent-hy-3d-3-6-via-openrouter-s-3d-generation-api-alpha",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Tencent HY 3D 3.6 via OpenRouter's 3D Generation API alpha\". You describe what you want and get it without needing to draw.",
+          "url": "https://freshweights.com/launch/turingq-quslim-1-0-quantum-enhanced-llm-compression-on-ordinary-gpus",
+          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TuringQ QuSlim 1.0\". Apps built on it can become smarter, faster or cheaper.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "SuperSafe: constrained-RL safety layer for humanoid motion tracking",
+          "title": "TerraWeld: persistent 3D Gaussian worlds from sparse generated panoramas",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/supersafe-constrained-rl-safety-layer-for-humanoid-motion-tracking",
-          "eli5": "Imagine a lock and alarm system that keeps AI tools from doing unsafe things: that is the idea behind \"SuperSafe\". It helps people trust AI helpers with real work.",
+          "url": "https://freshweights.com/launch/terraweld-persistent-3d-gaussian-worlds-from-sparse-generated-panoramas",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"TerraWeld\". You describe what you want and get it without needing to draw.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "SubQuad-Inkling-2-Mini-4M: Zellige extends Inkling-2-Mini to 4M tokens with sparse attention",
+          "title": "Tencent WorkBuddy Code WeChat mini-program: steer coding agents from your phone",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/subquad-inkling-2-mini-4m-zellige-extends-inkling-2-mini-to-4m-tokens",
-          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"SubQuad-Inkling-2-Mini-4M\". Apps built on it can become smarter, faster or cheaper.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "SIMON: coding agents synthesise humanoid motion from language specs",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/simon-coding-agents-synthesise-humanoid-motion-from-language-specs",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"SIMON\". Programmers spend less time typing and more time deciding what to build.",
+          "url": "https://freshweights.com/launch/tencent-workbuddy-code-wechat-mini-program-steer-coding-agents-from",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Tencent WorkBuddy Code WeChat mini-program\". Programmers spend less time typing and more time deciding what to build.",
           "webIq": false,
           "whyItMatters": ""
         }
@@ -3983,7 +4162,7 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-28T11:59:22Z",
+      "generatedAt": "2026-12-29T11:24:02Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
       "totalItems": 75,
@@ -4183,26 +4362,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-28T11:59:22Z",
+    "checkedAt": "2026-12-29T11:24:02Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "sourceCap": 42
+          "alreadyStored": 1,
+          "sourceCap": 41
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -4212,7 +4392,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -4225,7 +4405,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4237,7 +4417,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4249,12 +4429,12 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-28T11:59:22Z",
+        "checkedAt": "2026-12-29T11:24:02Z",
         "status": "ok",
         "entries": 80,
-        "added": 10,
+        "added": 0,
         "rejected": {
-          "alreadyStored": 10,
+          "alreadyStored": 20,
           "outsideWindow": 60
         },
         "message": "Public feed retrieved; 8 \"Top AI Papers of the Week\" editions split into papers. LinkedIn's robots.txt prohibits automated access, so the identical weekly edition is read from DAIR.AI's public Substack feed."
