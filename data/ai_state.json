@@ -1,8 +1,184 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-29T11:24:02Z",
+  "lastUpdated": "2026-12-30T10:59:10Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "71016268264d2568",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vidu-s3-vtuber-pose-driven-character-animation-lora-open-sourced-on",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Vidu-S3-VTuber: pose-driven character animation LoRA, open-sourced on ModelScope",
+      "summary": "In-context-control LoRA on ShengShu's Vidu-S3 Avatar-Mini, released 29 Dec: one character illustration plus a real-person motion video and audio produces a character following the motion with audio-driven lip sync...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Vidu-S3-VTuber\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "0a47ebf43a9d6a3d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/umber-finch-check-script-that-audits-claude-desktop-s-hidden-device",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Umber-Finch-check: script that audits Claude Desktop's hidden device check",
+      "summary": "A read-only Python script inspects local Claude Desktop records and logs to report whether the removed Umber Finch device-check module started, activated, or sent a report.",
+      "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Umber-Finch-check\". You say what you want done on screen, and it does the clicking for you.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "933d03a78c91da16",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/trinkets-free-coding-agent-skill-for-tiny-animated-svg-illustrations",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Trinkets: free coding-agent skill for tiny animated SVG illustrations",
+      "summary": "Free Claude Code and Codex skill that draws and animates tiny tactile SVG illustrations, with a browsable gallery and copyable prompts.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Trinkets\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "300bde3482f5fbc4",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tinydroid-android-11-apps-in-one-process-about-50-mb-of-ram",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Tinydroid: Android 11 apps in one process, about 50 MB of RAM",
+      "summary": "Tinydroid is a Wine-style compatibility layer that runs Android 11 apps in a single process on Windows, Linux and in the browser, without a virtual machine or kernel.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Tinydroid\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7c16429d9fb018be",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/stint-browser-rust-headless-browser-for-agents-no-chromium",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Stint Browser: Rust headless browser for agents, no Chromium",
+      "summary": "Stint Browser v0.1.0 pairs a Rust DOM and html5ever parser with V8 to load pages, run JavaScript and return text, Markdown, JSON or screenshots without Chromium.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stint Browser\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "76497483da1cf627",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/simprogrammer-llm-generated-programs-that-simulate-human-decisions",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "SimProgrammer: LLM-generated programs that simulate human decisions",
+      "summary": "ArXiv framework generating both a simulation environment and an optimized behavioral program from a task description, evaluated on seven decision tasks.",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"SimProgrammer\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "c26eb9050f77fd4d",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/samsung-spica-in-house-workplace-ai-agent-rolled-out-to-the-dx-division",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Samsung SPICA: in-house workplace AI agent rolled out to the DX division",
+      "summary": "Samsung Electronics began distributing SPICA (Samsung Productive Intelligent Co-work Agent) to Device eXperience division employees on 1 Dec, publicly confirmed 29 Dec: a desktop app and browser extension automating...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Samsung SPICA\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "1f9d1786d17dab68",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/rupert-proactive-personal-ai-agent-swarm-open-sourced-after-9-months-of",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "addedAt": "2026-12-30T10:59:10Z",
+      "title": "Rupert: proactive personal AI agent swarm, open-sourced after 9 months of family use",
+      "summary": "Apache-2.0 framework for a swarm of personal agents (Life, PM, Home, Otto, Exchange) that monitor connected data and reach out unprompted, each isolated in its own Google Cloud project.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Rupert\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "1d575502f787a9da",
       "sourceId": "freshweights",
@@ -4098,15 +4274,15 @@
       "id": "2026-W53",
       "label": "Week of 28 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-29T11:24:02Z",
+      "generatedAt": "2026-12-30T10:59:10Z",
       "windowStart": "2026-12-27T18:30:00Z",
       "windowEnd": "2027-01-03T18:30:00Z",
-      "totalItems": 16,
+      "totalItems": 24,
       "webIqImpactCount": 1,
       "bySource": {
-        "Fresh Weights": 16
+        "Fresh Weights": 24
       },
-      "summary": "16 AI items from 1 sources so far; 1 flagged for Web IQ impact.",
+      "summary": "24 AI items from 1 sources so far; 1 flagged for Web IQ impact.",
       "highlights": [
         {
           "title": "T3 Code v0.1.18: one open-source app to run every coding agent",
@@ -4117,42 +4293,42 @@
           "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
         },
         {
-          "title": "Uncraq: 29M-parameter browser model that removes painting craquelure",
+          "title": "Vidu-S3-VTuber: pose-driven character animation LoRA, open-sourced on ModelScope",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/uncraq-29m-parameter-browser-model-that-removes-painting-craquelure",
-          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"Uncraq\". Apps built on it can become smarter, faster or cheaper.",
+          "url": "https://freshweights.com/launch/vidu-s3-vtuber-pose-driven-character-animation-lora-open-sourced-on",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Vidu-S3-VTuber\". You describe what you want and get it without needing to draw.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "TydFlow-1.0: probabilistic time-series foundation models from 18M to 316M",
+          "title": "Umber-Finch-check: script that audits Claude Desktop's hidden device check",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tydflow-1-0-probabilistic-time-series-foundation-models-from-18m-to-316m",
-          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TydFlow-1.0\". Apps built on it can become smarter, faster or cheaper.",
+          "url": "https://freshweights.com/launch/umber-finch-check-script-that-audits-claude-desktop-s-hidden-device",
+          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Umber-Finch-check\". You say what you want done on screen, and it does the clicking for you.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "TuringQ QuSlim 1.0: quantum-enhanced LLM compression on ordinary GPUs",
+          "title": "Trinkets: free coding-agent skill for tiny animated SVG illustrations",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/turingq-quslim-1-0-quantum-enhanced-llm-compression-on-ordinary-gpus",
-          "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"TuringQ QuSlim 1.0\". Apps built on it can become smarter, faster or cheaper.",
+          "url": "https://freshweights.com/launch/trinkets-free-coding-agent-skill-for-tiny-animated-svg-illustrations",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Trinkets\". You describe what you want and get it without needing to draw.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "TerraWeld: persistent 3D Gaussian worlds from sparse generated panoramas",
+          "title": "Tinydroid: Android 11 apps in one process, about 50 MB of RAM",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/terraweld-persistent-3d-gaussian-worlds-from-sparse-generated-panoramas",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"TerraWeld\". You describe what you want and get it without needing to draw.",
+          "url": "https://freshweights.com/launch/tinydroid-android-11-apps-in-one-process-about-50-mb-of-ram",
+          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Tinydroid\". It is one more way AI is becoming part of everyday work.",
           "webIq": false,
           "whyItMatters": ""
         },
         {
-          "title": "Tencent WorkBuddy Code WeChat mini-program: steer coding agents from your phone",
+          "title": "Stint Browser: Rust headless browser for agents, no Chromium",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tencent-workbuddy-code-wechat-mini-program-steer-coding-agents-from",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Tencent WorkBuddy Code WeChat mini-program\". Programmers spend less time typing and more time deciding what to build.",
+          "url": "https://freshweights.com/launch/stint-browser-rust-headless-browser-for-agents-no-chromium",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stint Browser\". You can hand off busywork instead of doing every step yourself.",
           "webIq": false,
           "whyItMatters": ""
         }
@@ -4162,7 +4338,7 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-29T11:24:02Z",
+      "generatedAt": "2026-12-30T10:59:10Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
       "totalItems": 75,
@@ -4362,27 +4538,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-29T11:24:02Z",
+    "checkedAt": "2026-12-30T10:59:10Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 1,
-          "sourceCap": 41
+          "alreadyStored": 3,
+          "sourceCap": 39
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -4392,20 +4568,20 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
         "rejected": {
-          "alreadyStored": 3,
-          "outsideWindow": 17
+          "alreadyStored": 2,
+          "outsideWindow": 18
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4417,7 +4593,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4429,7 +4605,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-29T11:24:02Z",
+        "checkedAt": "2026-12-30T10:59:10Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
