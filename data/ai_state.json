@@ -1,8 +1,198 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-30T10:59:10Z",
+  "lastUpdated": "2026-12-31T11:20:51Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "6d8638ef4dfab626",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/yapshelf-local-second-brain-for-ai-chats-with-an-mcp-connector",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "YapShelf: local second brain for AI chats with an MCP connector",
+      "summary": "Free open-source Chrome extension that saves chats from seven AI sites locally, links related conversations, holds notes beside them, and exposes the library to AI apps through a local MCP connector.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"YapShelf\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "e6fbf37da3bc299e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/wet-pixels-agent-skill-for-pixel-art-with-live-3d-lighting-in-godot",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "Wet Pixels: agent skill for pixel art with live 3D lighting in Godot",
+      "summary": "MIT agent skill plus Python toolkit (v0.2.0-alpha.1) that draws, animates and exports sprite sheets with frame data; in Godot 4.8 the same pixels get real-time 3D lighting, weather and time of day.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Wet Pixels\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "agent",
+          "real-time"
+        ],
+        "whyItMatters": "Agents that use live web information increase demand for reliable grounding.",
+        "rationale": "Matched Web IQ keywords: agent, real-time."
+      }
+    },
+    {
+      "id": "1cecdb85a72e68ff",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vllm-omni-cloud-tpu-backend-flux-qwen-image-wan-and-ltx-2-on-ironwood",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "vLLM-Omni Cloud TPU backend: FLUX, Qwen-Image, Wan and LTX-2 on Ironwood",
+      "summary": "vllm-omni-torchtpu 0.34.0 runs vLLM-Omni diffusion pipelines and schedulers unmodified on TPU v7x, with Pallas attention kernels, opt-in compilation and up to 8 devices on one host.",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"vLLM-Omni Cloud TPU backend\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "85555a151db1e214",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/seaticket-open-source-ai-support-center-unifying-github-discord-and",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "SeaTicket: open-source AI support center unifying GitHub, Discord and email issues, trending on Show HN",
+      "summary": "Apache-2.0 support center from the Seafile team that syncs GitHub, Discord, Discourse and email into one workspace where an agent drafts replies for human approval.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"SeaTicket\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "63c45ec7dde5f231",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/realdetector-mcp-allow-hold-reject-verification-gate-and-injection",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "Realdetector MCP: ALLOW/HOLD/REJECT verification gate and injection firewall for agents",
+      "summary": "Hosted Streamable HTTP MCP server and REST API that verifies photos, video, audio and documents before an agent acts, returning deterministic verdicts with signed receipts.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Realdetector MCP\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "173bf9cbcc2e9fc2",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/phone-cli-one-cli-and-mcp-server-to-control-real-iphones-and-androids",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "phone-cli: one CLI and MCP server to control real iPhones and Androids",
+      "summary": "Single binary giving coding agents flat CLI commands and MCP tools for real iOS 27+ iPhones (no Xcode), Android devices and emulators, with accessibility-tree snapshots, generational refs and optional cloud phones...",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"phone-cli\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "9dce0dcf27b338f9",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/perplexity-cli-session-handoff-pick-up-claude-code-and-codex-sessions",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "Perplexity CLI session handoff: pick up Claude Code and Codex sessions with context",
+      "summary": "One command imports the latest Claude Code or Codex session into Perplexity CLI with history and context intact, after running perplexity update.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Perplexity CLI session handoff\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "perplexity"
+        ],
+        "whyItMatters": "Competitive signal from a search or grounding provider.",
+        "rationale": "Matched Web IQ keywords: perplexity."
+      }
+    },
+    {
+      "id": "8b4f584893166371",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/opendesign-mcp-coding-agents-search-200-000-ui-components-instead-of",
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "addedAt": "2026-12-31T11:20:51Z",
+      "title": "OpenDesign-MCP: coding agents search 200,000 UI components instead of writing their own",
+      "summary": "MIT MCP server indexing shadcn registries, 21st.dev, UIverse and 12,000 Swift packages so an agent can find, compare and install a ready-made component.",
+      "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"OpenDesign-MCP\". Programmers spend less time typing and more time deciding what to build.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "indexing",
+          "mcp"
+        ],
+        "whyItMatters": "Affects the web coverage and freshness that grounding depends on.",
+        "rationale": "Matched Web IQ keywords: indexing, mcp."
+      }
+    },
     {
       "id": "71016268264d2568",
       "sourceId": "freshweights",
@@ -4274,63 +4464,63 @@
       "id": "2026-W53",
       "label": "Week of 28 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-30T10:59:10Z",
+      "generatedAt": "2026-12-31T11:20:51Z",
       "windowStart": "2026-12-27T18:30:00Z",
       "windowEnd": "2027-01-03T18:30:00Z",
-      "totalItems": 24,
-      "webIqImpactCount": 1,
+      "totalItems": 32,
+      "webIqImpactCount": 7,
       "bySource": {
-        "Fresh Weights": 24
+        "Fresh Weights": 32
       },
-      "summary": "24 AI items from 1 sources so far; 1 flagged for Web IQ impact.",
+      "summary": "32 AI items from 1 sources so far; 7 flagged for Web IQ impact.",
       "highlights": [
         {
-          "title": "T3 Code v0.1.18: one open-source app to run every coding agent",
+          "title": "YapShelf: local second brain for AI chats with an MCP connector",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/t3-code-v0-1-18-one-open-source-app-to-run-every-coding-agent",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"T3 Code v0.1.18\". Programmers spend less time typing and more time deciding what to build.",
+          "url": "https://freshweights.com/launch/yapshelf-local-second-brain-for-ai-chats-with-an-mcp-connector",
+          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"YapShelf\". It is one more way AI is becoming part of everyday work.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
+        {
+          "title": "Wet Pixels: agent skill for pixel art with live 3D lighting in Godot",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/wet-pixels-agent-skill-for-pixel-art-with-live-3d-lighting-in-godot",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Wet Pixels\". You describe what you want and get it without needing to draw.",
           "webIq": true,
           "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
         },
         {
-          "title": "Vidu-S3-VTuber: pose-driven character animation LoRA, open-sourced on ModelScope",
+          "title": "Realdetector MCP: ALLOW/HOLD/REJECT verification gate and injection firewall for agents",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/vidu-s3-vtuber-pose-driven-character-animation-lora-open-sourced-on",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Vidu-S3-VTuber\". You describe what you want and get it without needing to draw.",
-          "webIq": false,
-          "whyItMatters": ""
+          "url": "https://freshweights.com/launch/realdetector-mcp-allow-hold-reject-verification-gate-and-injection",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Realdetector MCP\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         },
         {
-          "title": "Umber-Finch-check: script that audits Claude Desktop's hidden device check",
+          "title": "phone-cli: one CLI and MCP server to control real iPhones and Androids",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/umber-finch-check-script-that-audits-claude-desktop-s-hidden-device",
-          "eli5": "Imagine a helper that uses a computer for you, clicking and typing the way a person would: that is the idea behind \"Umber-Finch-check\". You say what you want done on screen, and it does the clicking for you.",
-          "webIq": false,
-          "whyItMatters": ""
+          "url": "https://freshweights.com/launch/phone-cli-one-cli-and-mcp-server-to-control-real-iphones-and-androids",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"phone-cli\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         },
         {
-          "title": "Trinkets: free coding-agent skill for tiny animated SVG illustrations",
+          "title": "Perplexity CLI session handoff: pick up Claude Code and Codex sessions with context",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/trinkets-free-coding-agent-skill-for-tiny-animated-svg-illustrations",
-          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Trinkets\". You describe what you want and get it without needing to draw.",
-          "webIq": false,
-          "whyItMatters": ""
+          "url": "https://freshweights.com/launch/perplexity-cli-session-handoff-pick-up-claude-code-and-codex-sessions",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Perplexity CLI session handoff\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Competitive signal from a search or grounding provider."
         },
         {
-          "title": "Tinydroid: Android 11 apps in one process, about 50 MB of RAM",
+          "title": "OpenDesign-MCP: coding agents search 200,000 UI components instead of writing their own",
           "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/tinydroid-android-11-apps-in-one-process-about-50-mb-of-ram",
-          "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Tinydroid\". It is one more way AI is becoming part of everyday work.",
-          "webIq": false,
-          "whyItMatters": ""
-        },
-        {
-          "title": "Stint Browser: Rust headless browser for agents, no Chromium",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/stint-browser-rust-headless-browser-for-agents-no-chromium",
-          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Stint Browser\". You can hand off busywork instead of doing every step yourself.",
-          "webIq": false,
-          "whyItMatters": ""
+          "url": "https://freshweights.com/launch/opendesign-mcp-coding-agents-search-200-000-ui-components-instead-of",
+          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"OpenDesign-MCP\". Programmers spend less time typing and more time deciding what to build.",
+          "webIq": true,
+          "whyItMatters": "Affects the web coverage and freshness that grounding depends on."
         }
       ]
     },
@@ -4338,7 +4528,7 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-30T10:59:10Z",
+      "generatedAt": "2026-12-31T11:20:51Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
       "totalItems": 75,
@@ -4538,27 +4728,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-30T10:59:10Z",
+    "checkedAt": "2026-12-31T11:20:51Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 3,
-          "sourceCap": 39
+          "alreadyStored": 5,
+          "sourceCap": 37
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -4568,7 +4758,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -4581,7 +4771,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4593,7 +4783,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4605,7 +4795,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-30T10:59:10Z",
+        "checkedAt": "2026-12-31T11:20:51Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
