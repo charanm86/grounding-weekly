@@ -1,8 +1,215 @@
 {
   "schemaVersion": 2,
-  "currentEditionId": "2026-12-25",
-  "lastSuccessfulRefresh": "2026-12-25T10:53:29Z",
+  "currentEditionId": "2027-01-01",
+  "lastSuccessfulRefresh": "2027-01-01T11:32:16Z",
   "editions": [
+    {
+      "id": "2027-01-01",
+      "date": "2027-01-01",
+      "name": "Weekly briefing - 2027-01-01",
+      "origin": "collected",
+      "outcome": "stories",
+      "refreshedAt": "2027-01-01T11:32:16Z",
+      "windowStart": "2026-12-25T11:32:14Z",
+      "windowEnd": "2027-01-01T11:32:14Z",
+      "coverage": [
+        {
+          "sourceId": "openai",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 1492,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 1492
+          },
+          "bytes": 918604,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "google",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 19,
+            "invalidDate": 1
+          },
+          "bytes": 724248,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "microsoft",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "blocked",
+          "entries": 0,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {},
+          "message": "Disallowed by the publisher's robots.txt."
+        },
+        {
+          "sourceId": "brave",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 10
+          },
+          "bytes": 161820,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "simon-willison",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 30,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 12,
+            "outsideWindow": 18
+          },
+          "bytes": 88490,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "one-useful-thing",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "outsideWindow": 20
+          },
+          "bytes": 919665,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "ahead-of-ai",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 2796866,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "interconnects",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 1,
+            "outsideWindow": 19
+          },
+          "bytes": 570636,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "latent-space",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 20,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 9,
+            "outsideWindow": 11
+          },
+          "bytes": 1180405,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "towards-ai",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 176616,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "data-science-collective",
+          "checkedAt": "2027-01-01T11:32:15Z",
+          "status": "ok",
+          "entries": 10,
+          "eligible": 0,
+          "selected": 0,
+          "rejected": {
+            "offTopic": 10
+          },
+          "bytes": 17741,
+          "message": "Public feed retrieved and parsed."
+        },
+        {
+          "sourceId": "arxiv-ir",
+          "checkedAt": "2027-01-01T11:32:16Z",
+          "status": "ok",
+          "entries": 34,
+          "eligible": 2,
+          "selected": 2,
+          "rejected": {
+            "offTopic": 15,
+            "notNewPreprint": 17
+          },
+          "bytes": 70598,
+          "message": "Public feed retrieved and parsed.",
+          "robotsNote": "No robots.txt published (HTTP 404/410)."
+        }
+      ],
+      "items": [
+        {
+          "id": "375089a8b45c562e",
+          "sourceId": "arxiv-ir",
+          "kind": "Research / preprint",
+          "topic": "Deep research",
+          "publishedAt": "2027-01-01T05:00:00Z",
+          "title": "GainRank: Marginal-Gain Reranking for Deep-Research Agents",
+          "excerpt": "arXiv:2612.49492v1 Announce Type: new Abstract: Deep-research agents need evidence that adds useful information as their searches progress. A relevant document may contribute little beyond previously visited...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "deep-research",
+            "research agents"
+          ],
+          "evidence": "Preprint; peer review not established",
+          "url": "https://arxiv.org/abs/2612.49492",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. A preprint is research, not a verified product capability or a claim of peer review."
+        },
+        {
+          "id": "e1549d912079faf4",
+          "sourceId": "arxiv-ir",
+          "kind": "Research / preprint",
+          "topic": "Agentic search",
+          "publishedAt": "2027-01-01T05:00:00Z",
+          "title": "Do search-augmented models cite their own developer's web properties more than the opponent on the same prompt? A paired analysis of the public Search Arena battles, March to May 2025",
+          "excerpt": "arXiv:2612.49366v1 Announce Type: new Abstract: Search-augmented language models cite web pages, and some of those pages belong to the model's own developer. We ask whether a model cites its developer's hosts more...",
+          "excerptLabel": "Publisher excerpt",
+          "matchedTerms": [
+            "search-augmented"
+          ],
+          "evidence": "Preprint; peer review not established",
+          "url": "https://arxiv.org/abs/2612.49366",
+          "caveat": "Publication time comes from the feed, not an independent article-date check. Automatic keyword selection can miss relevant items or include marginal ones. Short excerpts omit context; read the source. A preprint is research, not a verified product capability or a claim of peer review."
+        }
+      ]
+    },
     {
       "id": "2026-12-25",
       "date": "2026-12-25",

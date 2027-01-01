@@ -1,8 +1,189 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-31T11:20:51Z",
+  "lastUpdated": "2027-01-01T11:32:09Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "ce7bceb96c953dbb",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/yimu-v1-directable-real-time-avatar-video-from-an-image-a-15-second",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "YiMu v1: directable real-time avatar video from an image, a 15-second voice sample and timed instructions",
+      "summary": "YiMu v1 is a 4.15GB LoRA for MiniMax-H3 Ref2VA that generates synchronized speech and video (1344x768, 24fps) directed by chronological text instructions covering dialogue, pauses, gestures and scene changes.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"YiMu v1\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "4c1296e907ca8fbf",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/yangzhichuan-teleai-and-cmg-token-stream-video-transmission-at-under",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "Yangzhichuan: TeleAI and CMG token-stream video transmission at under one-tenth bandwidth",
+      "summary": "China Telecom's TeleAI with China Media Group launched Yangzhichuan, a media transmission system that encodes frames into lightweight token streams and reconstructs them with AI at the receiver, enabling real-time...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Yangzhichuan\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "920e11243272be31",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/xeevision-1-9b-9b-vision-model-cuts-4k-video-tokens-about-90-via",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "XeeVision-1-9B: 9B vision model cuts 4K video tokens about 90% via adaptive sampling",
+      "summary": "XeeAGI published the XeeVision-1-9B model card: a 9B vision-language model initialized from Qwen3.5-9B that allocates fine tiles to text and motion regions and coarse tiles to static areas, with selective frame...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"XeeVision-1-9B\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "46b815061a412b46",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/warp-tts-260kb-neural-speech-synthesis-in-webassembly",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "warp-tts: 260kb neural speech synthesis in WebAssembly",
+      "summary": "Show HN Dec 30: a 260kb neural TTS running in browser WebAssembly with SIMD, streaming text in and audio out for full-duplex use; author followed Dec 31 with warp-stt, a WASM kernel for a 17MB speech-to-text model...",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"warp-tts\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "ffad1cedde4d5e0b",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vitaura-halo-life-science-research-agent-with-virtual-cell-simulation",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "Vitaura Halo: life-science research agent with virtual-cell simulation and self-improvement loop",
+      "summary": "Baiyao Technology released Vitaura Halo, a recursive self-improvement research agent built on an AI Virtual Cell platform: hypothesize, virtual experiment, lab validation, optimize.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Vitaura Halo\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "research agent"
+        ],
+        "whyItMatters": "Deep-research agents are among the heaviest consumers of web grounding.",
+        "rationale": "Matched Web IQ keywords: research agent."
+      }
+    },
+    {
+      "id": "175c5e000880d71f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tencent-hy-hypa-coding-agent-harnesses-adapted-to-control-robots",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "Tencent Hy Hypa: coding-agent harnesses adapted to control robots",
+      "summary": "Hunyuan Physical Agent framework exposing simulated robots to unchanged coding-agent harnesses (Claude Code, Codex) through five interfaces: spec, status, observe, act, finish; Hy4-Hypa model post-trained on 300k...",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"Tencent Hy Hypa\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "7c45583ec793232f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/river-1-base-2-66t-open-weight-moe-52-8b-active-native-1m-context",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "River-1-Base: 2.66T open-weight MoE, 52.8B active, native 1M context",
+      "summary": "River AI released complete open weights for a 2.66T-parameter sparse MoE base model: 1,536 routed experts per layer, top-16, 235B Engram conditional memory, trained on 15.42T tokens by a 4-person team in about 60...",
+      "eli5": "Imagine giving an AI a notebook so it remembers what happened before: that is the idea behind \"River-1-Base\". You do not have to repeat yourself every time you start again.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e2f21c74d1188f8f",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/reelvolve-code-video-agents-that-recursively-evolve-their-own",
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "addedAt": "2027-01-01T11:32:09Z",
+      "title": "Reelvolve: code-video agents that recursively evolve their own production program",
+      "summary": "Tencent Online Video researchers propose Reelvolve: code-video agents stage scenes with 3D programs and render proxy videos to guide video foundation models, and the shared production program itself evolves through...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Reelvolve\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "agents",
+          "online"
+        ],
+        "whyItMatters": "Agents that use live web information increase demand for reliable grounding.",
+        "rationale": "Matched Web IQ keywords: agents, online."
+      }
+    },
     {
       "id": "6d8638ef4dfab626",
       "sourceId": "freshweights",
@@ -4464,16 +4645,32 @@
       "id": "2026-W53",
       "label": "Week of 28 December 2026",
       "complete": false,
-      "generatedAt": "2026-12-31T11:20:51Z",
+      "generatedAt": "2027-01-01T11:32:09Z",
       "windowStart": "2026-12-27T18:30:00Z",
       "windowEnd": "2027-01-03T18:30:00Z",
-      "totalItems": 32,
-      "webIqImpactCount": 7,
+      "totalItems": 40,
+      "webIqImpactCount": 9,
       "bySource": {
-        "Fresh Weights": 32
+        "Fresh Weights": 40
       },
-      "summary": "32 AI items from 1 sources so far; 7 flagged for Web IQ impact.",
+      "summary": "40 AI items from 1 sources so far; 9 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Vitaura Halo: life-science research agent with virtual-cell simulation and self-improvement loop",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/vitaura-halo-life-science-research-agent-with-virtual-cell-simulation",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Vitaura Halo\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Deep-research agents are among the heaviest consumers of web grounding."
+        },
+        {
+          "title": "Reelvolve: code-video agents that recursively evolve their own production program",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/reelvolve-code-video-agents-that-recursively-evolve-their-own",
+          "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"Reelvolve\". You describe what you want and get it without needing to draw.",
+          "webIq": true,
+          "whyItMatters": "Agents that use live web information increase demand for reliable grounding."
+        },
         {
           "title": "YapShelf: local second brain for AI chats with an MCP connector",
           "sourceName": "Fresh Weights",
@@ -4505,22 +4702,6 @@
           "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"phone-cli\". Programmers spend less time typing and more time deciding what to build.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "Perplexity CLI session handoff: pick up Claude Code and Codex sessions with context",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/perplexity-cli-session-handoff-pick-up-claude-code-and-codex-sessions",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"Perplexity CLI session handoff\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": true,
-          "whyItMatters": "Competitive signal from a search or grounding provider."
-        },
-        {
-          "title": "OpenDesign-MCP: coding agents search 200,000 UI components instead of writing their own",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/opendesign-mcp-coding-agents-search-200-000-ui-components-instead-of",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"OpenDesign-MCP\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": true,
-          "whyItMatters": "Affects the web coverage and freshness that grounding depends on."
         }
       ]
     },
@@ -4528,7 +4709,7 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": true,
-      "generatedAt": "2026-12-31T11:20:51Z",
+      "generatedAt": "2027-01-01T11:32:09Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
       "totalItems": 75,
@@ -4728,27 +4909,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2026-12-31T11:20:51Z",
+    "checkedAt": "2027-01-01T11:32:09Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 5,
-          "sourceCap": 37
+          "alreadyStored": 8,
+          "sourceCap": 34
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -4758,20 +4939,20 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
         "rejected": {
-          "alreadyStored": 2,
-          "outsideWindow": 18
+          "alreadyStored": 1,
+          "outsideWindow": 19
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4783,7 +4964,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4795,7 +4976,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2026-12-31T11:20:51Z",
+        "checkedAt": "2027-01-01T11:32:09Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
