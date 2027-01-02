@@ -1,8 +1,186 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2027-01-01T11:32:09Z",
+  "lastUpdated": "2027-01-02T10:39:10Z",
   "lastDigestAt": null,
   "items": [
+    {
+      "id": "26030de3a727007c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/wall-b-on-quanxta-q1-embodied-model-drives-a-partner-quadruped-in-live",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "WALL-B on Quanxta Q1: embodied model drives a partner quadruped in live power-grid maintenance",
+      "summary": "X Square Robot partnered with DEEP Robotics: its WALL-B embodied model drives the Quanxta Q1 quadruped mobile-manipulation robot in real power-industry field tests, opening cabinet doors, pressing buttons and turning...",
+      "eli5": "Imagine giving a robot a brain so it can learn to move and handle things: that is the idea behind \"WALL-B on Quanxta Q1\". Robots can learn new jobs by watching instead of being programmed step by step.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "04ef85f0c695c322",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/voicedive-local-first-voice-control-for-macos-with-cloud-reasoning",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "VoiceDive: local-first voice control for macOS with cloud reasoning fallback",
+      "summary": "Swift macOS app where speech recognition, OCR and spoken replies run locally; harder requests route to fast or slow models via OpenRouter, and it can move the mouse and type; 467 stars since Dec 31.",
+      "eli5": "Imagine teaching a computer to listen and talk back like a person: that is the idea behind \"VoiceDive\". You can simply speak to it instead of typing.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "622ef0282ced9b68",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/vllm-ascend-v0-34-0-model-runner-v2-only-recipes-for-eight-chinese",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "vLLM Ascend v0.34.0: Model Runner V2 only, recipes for eight Chinese flagships on Huawei Ascend",
+      "summary": "Stable release of the official Huawei Ascend plugin for vLLM, aligned with upstream v0.34.0, with validated recipes for DeepSeek-V4.1-Flash-1017, Kimi-K3.1-Pro, Step-5-Preview, GLM-5.3, GLM-5.3-Flash, Qwen3.5-397B...",
+      "eli5": "Imagine a new 'brain' that computers use to understand and write things: that is the idea behind \"vLLM Ascend v0.34.0\". Apps built on it can become smarter, faster or cheaper.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "d6318dee26129291",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/unslop-dashboard-claude-skill-that-redesigns-vibecoded-admin-screens",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "Unslop Dashboard: Claude skill that redesigns vibecoded admin screens",
+      "summary": "Claude skill encoding a Figma-derived design system that restyles an AI-made product screen layer by layer while preserving every name, number and date; 1,485 stars in about two days.",
+      "eli5": "Imagine a new AI tool or idea that helps people get things done faster: that is the idea behind \"Unslop Dashboard\". It is one more way AI is becoming part of everyday work.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "fa183a6abaa32f0c",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/trellis-3-unified-3d-generation-model-built-for-agent-workflows",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "TRELLIS.3: unified 3D generation model built for agent workflows",
+      "summary": "Microsoft 3.88B sparse Transformer generating geometry inside a specified 3D target region, so whole-shape generation, local edits, refinement and separate-part creation are one operation; up to 8 reference images...",
+      "eli5": "Imagine a robot artist that makes pictures or videos from your words: that is the idea behind \"TRELLIS.3\". You describe what you want and get it without needing to draw.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "e87ca32553d6b477",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/tico-open-source-company-harness-governing-human-and-agent-teams",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "Tico: open-source company harness governing human and agent teams",
+      "summary": "Apache-2.0 server, MCP and frontend holding tasks, threads, docs, approvals and files for a mixed human-agent team as an org chart with cascading goals and rules; agents run on team computers, the server runs no...",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tico\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": true,
+        "matchedKeywords": [
+          "mcp"
+        ],
+        "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs.",
+        "rationale": "Matched Web IQ keywords: mcp."
+      }
+    },
+    {
+      "id": "f3325dd05ef5032e",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/supermem-omni-native-super-hypergraph-memory-for-llm-agents",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "SuperMem: omni-native super-hypergraph memory for LLM agents",
+      "summary": "Binds each memory unit's text and native media in nested hyperedges with no extra LLM call, joint cross-modal recall, and consolidation that supersedes revisions without deleting; best average against 13 baselines on...",
+      "eli5": "Imagine giving an AI a notebook so it remembers what happened before: that is the idea behind \"SuperMem\". You do not have to repeat yourself every time you start again.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
+    {
+      "id": "b38b149fdae35863",
+      "sourceId": "freshweights",
+      "sourceName": "Fresh Weights",
+      "sourceKind": "Launch tracker",
+      "url": "https://freshweights.com/launch/sturdy-workflow-automation-with-sandboxed-runs-and-execution-replay",
+      "publishedAt": "2027-01-02T00:00:00Z",
+      "addedAt": "2027-01-02T10:39:10Z",
+      "title": "Sturdy: workflow automation with sandboxed runs and execution replay",
+      "summary": "Visual workflow builder with 80+ integrations, sandboxed isolation per run, step-by-step execution replay, and AI nodes on a user's own API key at zero markup.",
+      "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Sturdy\". You can hand off busywork instead of doing every step yourself.",
+      "transcript": {
+        "status": "not-applicable",
+        "language": null
+      },
+      "webIqImpact": {
+        "flagged": false,
+        "matchedKeywords": [],
+        "whyItMatters": "",
+        "rationale": "No Web IQ keyword matched."
+      }
+    },
     {
       "id": "ce7bceb96c953dbb",
       "sourceId": "freshweights",
@@ -4645,16 +4823,24 @@
       "id": "2026-W53",
       "label": "Week of 28 December 2026",
       "complete": false,
-      "generatedAt": "2027-01-01T11:32:09Z",
+      "generatedAt": "2027-01-02T10:39:10Z",
       "windowStart": "2026-12-27T18:30:00Z",
       "windowEnd": "2027-01-03T18:30:00Z",
-      "totalItems": 40,
-      "webIqImpactCount": 9,
+      "totalItems": 48,
+      "webIqImpactCount": 10,
       "bySource": {
-        "Fresh Weights": 40
+        "Fresh Weights": 48
       },
-      "summary": "40 AI items from 1 sources so far; 9 flagged for Web IQ impact.",
+      "summary": "48 AI items from 1 sources so far; 10 flagged for Web IQ impact.",
       "highlights": [
+        {
+          "title": "Tico: open-source company harness governing human and agent teams",
+          "sourceName": "Fresh Weights",
+          "url": "https://freshweights.com/launch/tico-open-source-company-harness-governing-human-and-agent-teams",
+          "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Tico\". You can hand off busywork instead of doing every step yourself.",
+          "webIq": true,
+          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
+        },
         {
           "title": "Vitaura Halo: life-science research agent with virtual-cell simulation and self-improvement loop",
           "sourceName": "Fresh Weights",
@@ -4694,14 +4880,6 @@
           "eli5": "Imagine a digital helper you hand a job to, which then works through the steps on its own: that is the idea behind \"Realdetector MCP\". You can hand off busywork instead of doing every step yourself.",
           "webIq": true,
           "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
-        },
-        {
-          "title": "phone-cli: one CLI and MCP server to control real iPhones and Androids",
-          "sourceName": "Fresh Weights",
-          "url": "https://freshweights.com/launch/phone-cli-one-cli-and-mcp-server-to-control-real-iphones-and-androids",
-          "eli5": "Imagine a helper that writes and fixes the instructions computers follow: that is the idea behind \"phone-cli\". Programmers spend less time typing and more time deciding what to build.",
-          "webIq": true,
-          "whyItMatters": "Changes how agents plug into search and data tools, including grounding APIs."
         }
       ]
     },
@@ -4709,7 +4887,7 @@
       "id": "2026-W52",
       "label": "Week of 21 December 2026",
       "complete": true,
-      "generatedAt": "2027-01-01T11:32:09Z",
+      "generatedAt": "2027-01-02T10:39:10Z",
       "windowStart": "2026-12-20T18:30:00Z",
       "windowEnd": "2026-12-27T18:30:00Z",
       "totalItems": 75,
@@ -4909,27 +5087,27 @@
     }
   ],
   "lastRun": {
-    "checkedAt": "2027-01-01T11:32:09Z",
+    "checkedAt": "2027-01-02T10:39:10Z",
     "successCount": 5,
     "failureCount": 1,
     "coverage": [
       {
         "sourceId": "freshweights",
         "sourceName": "Fresh Weights",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "ok",
         "entries": 50,
         "added": 8,
         "rejected": {
-          "alreadyStored": 8,
-          "sourceCap": 34
+          "alreadyStored": 1,
+          "sourceCap": 41
         },
         "message": "Public feed retrieved and parsed."
       },
       {
         "sourceId": "ruben-substack",
         "sourceName": "How to AI - Ruben Hassid",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "blocked",
         "entries": 0,
         "added": 0,
@@ -4939,7 +5117,7 @@
       {
         "sourceId": "feedough",
         "sourceName": "AI Enthusiasts by Feedough",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "ok",
         "entries": 20,
         "added": 0,
@@ -4952,7 +5130,7 @@
       {
         "sourceId": "two-minute-papers",
         "sourceName": "Two Minute Papers",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4964,7 +5142,7 @@
       {
         "sourceId": "no-priors",
         "sourceName": "No Priors",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "ok",
         "entries": 30,
         "added": 0,
@@ -4976,7 +5154,7 @@
       {
         "sourceId": "dair-ai-papers",
         "sourceName": "Top AI Papers of the Week - DAIR.AI",
-        "checkedAt": "2027-01-01T11:32:09Z",
+        "checkedAt": "2027-01-02T10:39:10Z",
         "status": "ok",
         "entries": 80,
         "added": 0,
